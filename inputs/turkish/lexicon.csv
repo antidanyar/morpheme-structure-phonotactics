@@ -1,0 +1,3198 @@
+key,base,deriv,alt,vacillator
+a:bat,a: b a t,a: b a: d ɯ,True,False
+a:dap,a: d a p,a: d a: b ɯ,True,False
+a:det,a: d e t,a: d e t i,False,False
+a:fat,a: f a t,a: f a t ɯ,False,False
+a:ferist,a: f e r i s t,a: f e r i s t i,False,False
+a:fet,a: f e t,a: f e t i,False,False
+a:fitap,a: f i t a p,a: f i t a: b ɯ,True,False
+a:henk,a: h e n k,a: h e n g i,True,False
+a:hit,a: h i t,a: h i t i,False,False
+a:jet,a: j e t,a: j e t i,False,False
+a:kɯbet,a: k ɯ b e t,a: k ɯ b e t i,False,False
+a:let,a: l e t,a: l e t i,False,False
+a:lʲat,a: lʲ a t,a: lʲ a t ɯ,False,False
+a:mak,a: m a k,a: m a ɯ,True,False
+a:rijet,a: r i j e t,a: r i j e t i,False,False
+a:sap,a: s a p,a: s a b ɯ,True,False
+a:tɯfet,a: t ɯ f e t,a: t ɯ f e t i,False,False
+a:za:lɯk,a: z a: l ɯ k,a: z a: l ɯ ɯ,True,False
+a:zap,a: z a p,a: z a: b ɯ,True,False
+a:ʃɯk,a: ʃ ɯ k,a ʃ ɯ ɯ,True,False
+aaʧ,a a ʧ,a a ʤ ɯ,True,False
+ablak,a b l a k,a b l a ɯ,True,False
+ablalɯk,a b l a l ɯ k,a b l a l ɯ ɯ,True,False
+abuksabuk,a b u k s a b u k,a b u k s a b u u,True,False
+abuksubuk,a b u k s u b u k,a b u k s u b u u,True,False
+abullabut,a b u l l a b u t,a b u l l a b u t u,False,False
+abɯhajat,a b ɯ h a j a t,a: b ɯ h a j a: t ɯ,False,False
+ada:let,a d a: l e t,a d a: l e t i,False,False
+adak,a d a k,a d a ɯ,True,False
+adaʤɯk,a d a ʤ ɯ k,a d a ʤ ɯ ɯ,True,False
+adet,a d e t,a d e d i,True,False
+afi:jet,a f i: j e t,a f i: j e t i,False,False
+aft,a f t,a f t ɯ,False,False
+agop,a g o p,a g o b u,True,False
+agʲaʧʧɯk,a gʲ a ʧ ʧ ɯ k,a gʲ a ʧ ʧ ɯ ɯ,True,False
+ahbap,a h b a p,a h b a: b ɯ,True,False
+ahfat,a h f a t,a h f a: d ɯ,True,False
+ahit,a h i t,a h i t i,False,False
+ahlʲak,a h lʲ a k,a h lʲ a: k ɯ,False,False
+ahmak,a h m a k,a h m a ɯ,True,False
+ahret,a h r e t,a h r e t i,False,False
+ahtapot,a h t a p o t,a h t a p o t u,False,False
+ahʃap,a h ʃ a p,a h ʃ a b ɯ,True,False
+aidat,a i d a t,a i d a: t ɯ,False,False
+aidijet,a i d i j e t,a i d i j e t i,False,False
+ait,a i t,a i t i,False,False
+ajak,a j a k,a j a ɯ,True,False
+ajaɯnaʧabuk,a j a ɯ n a ʧ a b u k,a j a ɯ n a ʧ a b u u,True,False
+ajdɯnʤɯlɯk,a j d ɯ n ʤ ɯ l ɯ k,a j d ɯ n ʤ ɯ l ɯ ɯ,True,False
+ajgɯt,a j g ɯ t,a j g ɯ t ɯ,False,False
+ajlak,a j l a k,a j l a ɯ,True,False
+ajlɯk,a j l ɯ k,a j l ɯ ɯ,True,False
+ajnijat,a j n i j a t,a j n i j a: t ɯ,False,False
+ajnijet,a j n i j e t,a j n i j e t i,False,False
+ajnɯlɯk,a j n ɯ l ɯ k,a j n ɯ l ɯ ɯ,True,False
+ajrɯk,a j r ɯ k,a j r ɯ ɯ,True,False
+ajrɯʃʧɯlɯk,a j r ɯ ʃ ʧ ɯ l ɯ k,a j r ɯ ʃ ʧ ɯ l ɯ ɯ,True,False
+ajsberg,a j s b e r g,a j s b e r g i,False,False
+ajɯk,a j ɯ k,a j ɯ ɯ,True,False
+ajɯklɯk,a j ɯ k l ɯ k,a j ɯ k l ɯ ɯ,True,False
+ajɯp,a j ɯ p,a j ɯ b ɯ,True,False
+ajɯrt,a j ɯ r t,a j ɯ r t ɯ,False,False
+ajɯrtaʧ,a j ɯ r t a ʧ,a j ɯ r t a ʤ ɯ,True,False
+ak,a k,a k ɯ,False,False
+aka:met,a k a: m e t,a k a: m e t i,False,False
+akak,a k a k,a k a ɯ,True,False
+akat,a k a t,a k a t ɯ,False,False
+akaʧ,a k a ʧ,a k a ʤ ɯ,True,False
+akik,a k i k,a k i i,True,False
+aklɯk,a k l ɯ k,a k l ɯ ɯ,True,False
+akort,a k o r t,a k o r d u,True,False
+akrep,a k r e p,a k r e b i,True,False
+akrilik,a k r i l i k,a k r i l i i,True,False
+aksak,a k s a k,a k s a ɯ,True,False
+aksaklɯk,a k s a k l ɯ k,a k s a k l ɯ ɯ,True,False
+aksɯrɯk,a k s ɯ r ɯ k,a k s ɯ r ɯ ɯ,True,False
+akɯndɯrɯk,a k ɯ n d ɯ r ɯ k,a k ɯ n d ɯ r ɯ ɯ,True,False
+akɯtaʧ,a k ɯ t a ʧ,a k ɯ t a ʤ ɯ,True,False
+alagejik,a l a g e j i k,a l a g e j i i,True,False
+alaʤak,a l a ʤ a k,a l a ʤ a ɯ,True,False
+alelaʤa:jip,a l e l a ʤ a: j i p,a l e l a ʤ a: j i b i,True,False
+allahlɯk,a l l a h l ɯ k,a l l a h l ɯ ɯ,True,False
+allɯk,a l l ɯ k,a l l ɯ ɯ,True,False
+almamazlɯk,a l m a m a z l ɯ k,a l m a m a z l ɯ ɯ,True,False
+almanak,a l m a n a k,a l m a n a k ɯ,False,False
+alt,a l t,a l t ɯ,False,False
+altlɯk,a l t l ɯ k,a l t l ɯ ɯ,True,False
+altyst,a l t y s t,a l t y s t y,False,False
+altɯnʤɯk,a l t ɯ n ʤ ɯ k,a l t ɯ n ʤ ɯ ɯ,True,False
+altɯparmak,a l t ɯ p a r m a k,a l t ɯ p a r m a ɯ,True,False
+alɯk,a l ɯ k,a l ɯ ɯ,True,False
+alɯnlɯk,a l ɯ n l ɯ k,a l ɯ n l ɯ ɯ,True,False
+alɯrlɯk,a l ɯ r l ɯ k,a l ɯ r l ɯ ɯ,True,False
+alɯʃɯk,a l ɯ ʃ ɯ k,a l ɯ ʃ ɯ ɯ,True,False
+alʧak,a l ʧ a k,a l ʧ a ɯ,True,False
+alʧaʤɯk,a l ʧ a ʤ ɯ k,a l ʧ a ʤ ɯ ɯ,True,False
+alʲa:met,a lʲ a: m e t,a lʲ a: m e t i,False,False
+alʲakart,a lʲ a k a r t,a lʲ a k a r t ɯ,False,False
+alʲakok,a lʲ a k o k,a lʲ a k o k u,False,False
+alʲaminyt,a lʲ a m i n y t,a lʲ a m i n y t y,False,False
+alʲlʲak,a lʲ lʲ a k,a lʲ lʲ a k ɯ,False,False
+alʲp,a lʲ p,a lʲ p i,False,False
+amaʧ,a m a ʧ,a m a ʤ ɯ,True,False
+ametist,a m e t i s t,a m e t i s t i,False,False
+amip,a m i p,a m i b i,True,False
+amjant,a m j a n t,a m j a n t ɯ,False,False
+ampersaat,a m p e r s a a t,a m p e r s a a t i,False,False
+ampirik,a m p i r i k,a m p i r i i,True,False
+amut,a m u t,a m u d u,True,False
+anajurt,a n a j u r t,a n a j u r d u,True,False
+anakronik,a n a k r o n i k,a n a k r o n i k i,False,False
+analitik,a n a l i t i k,a n a l i t i i,True,False
+analɯk,a n a l ɯ k,a n a l ɯ ɯ,True,False
+analʲok,a n a lʲ o k,a n a lʲ o u,True,False
+anasaat,a n a s a a t,a n a s a a t i,False,False
+anatyzyk,a n a t y z y k,a n a t y z y y,True,False
+anaʧ,a n a ʧ,a n a ʧ ɯ,False,False
+anekdot,a n e k d o t,a n e k d o t u,False,False
+angut,a n g u t,a n g u t u,False,False
+anket,a n k e t,a n k e t i,False,False
+anlaʃamamazlɯk,a n l a ʃ a m a m a z l ɯ k,a n l a ʃ a m a m a z l ɯ ɯ,True,False
+anlɯk,a n l ɯ k,a n l ɯ ɯ,True,False
+anorak,a n o r a k,a n o r a ɯ,True,False
+anot,a n o t,a n o d u,True,False
+ansefalit,a n s e f a l i t,a n s e f a l i t i,False,False
+ant,a n t,a n t ɯ,False,False
+antant,a n t a n t,a n t a n t ɯ,False,False
+antartik,a n t a r t i k,a n t a r t i k i,False,False
+antet,a n t e t,a n t e t i,False,False
+antik,a n t i k,a n t i i,True,False
+antilop,a n t i l o p,a n t i l o b u,True,False
+antimanjetik,a n t i m a n j e t i k,a n t i m a n j e t i i,True,False
+antrasit,a n t r a s i t,a n t r a s i t i,False,False
+antɯrakt,a n t ɯ r a k t,a n t ɯ r a k t ɯ,False,False
+anzarot,a n z a r o t,a n z a r o t u,False,False
+anɯt,a n ɯ t,a n ɯ t ɯ,False,False
+anʤak,a n ʤ a k,a n ʤ a ɯ,True,False
+aort,a o r t,a o r t u,False,False
+apandisit,a p a n d i s i t,a p a n d i s i t i,False,False
+aparat,a p a r a t,a p a r a t ɯ,False,False
+aparkat,a p a r k a t,a p a r k a t ɯ,False,False
+apaʧɯk,a p a ʧ ɯ k,a p a ʧ ɯ ɯ,True,False
+apdest,a p d e s t,a p d e s t i,False,False
+aplik,a p l i k,a p l i i,True,False
+apolet,a p o l e t,a p o l e t i,False,False
+aport,a p o r t,a p o r t u,False,False
+apsent,a p s e n t,a p s e n t i,False,False
+apsyrt,a p s y r t,a p s y r d y,True,False
+arabesk,a r a b e s k,a r a b e s k i,False,False
+araek,a r a e k,a r a e k i,False,False
+arakapak,a r a k a p a k,a r a k a p a ɯ,True,False
+arakesit,a r a k e s i t,a r a k e s i t i,False,False
+arap,a r a p,a r a b ɯ,True,False
+arasat,a r a s a t,a r a s a t ɯ,False,False
+ardɯʧ,a r d ɯ ʧ,a r d ɯ ʧ ɯ,False,False
+argonot,a r g o n o t,a r g o n o t u,False,False
+aritmetik,a r i t m e t i k,a r i t m e t i i,True,False
+ark,a r k,a r k ɯ,False,False
+arkaik,a r k a i k,a r k a i i,True,False
+arkeolog,a r k e o l o g,a r k e o l o u,False,False
+arktik,a r k t i k,a r k t i i,True,False
+armaʤɯlɯk,a r m a ʤ ɯ l ɯ k,a r m a ʤ ɯ l ɯ ɯ,True,False
+aromatik,a r o m a t i k,a r o m a t i i,True,False
+arpalɯk,a r p a l ɯ k,a r p a l ɯ ɯ,True,False
+arsenik,a r s e n i k,a r s e n i i,True,False
+art,a r t,a r d ɯ,True,False
+artirit,a r t i r i t,a r t i r i t i,False,False
+artist,a r t i s t,a r t i s t i,False,False
+asa:let,a s a: l e t,a s a: l e t i,False,False
+asalak,a s a l a k,a s a l a ɯ,True,False
+asbest,a s b e s t,a s b e s t i,False,False
+asfalt,a s f a l t,a s f a l t ɯ,False,False
+asidik,a s i d i k,a s i d i i,True,False
+asit,a s i t,a s i d i,True,False
+aslɯk,a s l ɯ k,a s l ɯ ɯ,True,False
+asterisk,a s t e r i s k,a s t e r i s k i,False,False
+astigmat,a s t i g m a t,a s t i g m a t ɯ,False,False
+asɯk,a s ɯ k,a s ɯ ɯ,True,False
+asɯlaʤak,a s ɯ l a ʤ a k,a s ɯ l a ʤ a ɯ,True,False
+ata:let,a t a: l e t,a t a: l e t i,False,False
+ata:vik,a t a: v i k,a t a: v i i,True,False
+atak,a t a k,a t a ɯ,True,False
+atalɯk,a t a l ɯ k,a t a l ɯ ɯ,True,False
+ateist,a t e i s t,a t e i s t i,False,False
+atik,a t i k,a t i i,True,False
+atlantik,a t l a n t i k,a t l a n t i i,True,False
+atɯk,a t ɯ k,a t ɯ ɯ,True,False
+aut,a u t,a u t u,False,False
+avadanlɯk,a v a d a n l ɯ k,a v a d a n l ɯ ɯ,True,False
+avanak,a v a n a k,a v a n a ɯ,True,False
+avangard,a v a n g a r d,a v a n g a r d ɯ,False,False
+avdet,a v d e t,a v d e t i,False,False
+avlak,a v l a k,a v l a ɯ,True,False
+avrat,a v r a t,a v r a d ɯ,True,False
+avukat,a v u k a t,a v k a t ɯ,False,False
+avunʧ,a v u n ʧ,a v u n ʧ u,False,False
+avuʧ,a v u ʧ,a v u ʤ u,True,False
+avʤɯlɯk,a v ʤ ɯ l ɯ k,a v ʤ ɯ l ɯ ɯ,True,False
+azak,a z a k,a z a k ɯ,False,False
+azamet,a z a m e t,a z a m e t i,False,False
+azap,a z a p,a z a: b ɯ,True,False
+azat,a z a t,a z a d ɯ,True,False
+azi:met,a z i: m e t,a z i: m e t i,False,False
+azlɯk,a z l ɯ k,a z l ɯ ɯ,True,False
+azot,a z o t,a z o t u,False,False
+azɯk,a z ɯ k,a z ɯ ɯ,True,False
+azɯnlɯk,a z ɯ n l ɯ k,a z ɯ n l ɯ ɯ,True,False
+azɯʤɯk,a z ɯ ʤ ɯ k,a z ɯ ʤ ɯ ɯ,True,False
+aɯrlɯk,a ɯ r l ɯ k,a ɯ r l ɯ ɯ,True,False
+aʃiret,a ʃ i r e t,a ʃ i r e t i,False,False
+aʃk,a ʃ k,a ʃ k ɯ,False,False
+aʤa:ip,a ʤ a: i p,a ʤ a: i b i,True,False
+aʤa:jip,a ʤ a: j i p,a ʤ a: j i b i,True,False
+aʤɯnaʤak,a ʤ ɯ n a ʤ a k,a ʤ ɯ n a ʤ a ɯ,True,False
+aʧ,a ʧ,a ʧ ɯ,False,False
+aʧaʤak,a ʧ a ʤ a k,a ʧ a ʤ a ɯ,True,False
+aʧlɯk,a ʧ l ɯ k,a ʧ l ɯ ɯ,True,False
+aʧɯk,a ʧ ɯ k,a ʧ ɯ ɯ,True,False
+ba:b,b a: b,b a: b ɯ,False,False
+ba:d,b a: d,b a: d ɯ,False,False
+ba:daʃɯk,b a: d a ʃ ɯ k,b a: d a ʃ ɯ ɯ,True,False
+ba:laʧ,b a: l a ʧ,b a: l a ʤ ɯ,True,False
+ba:lɯlɯk,b a: l ɯ l ɯ k,b a: l ɯ l ɯ ɯ,True,False
+ba:sybadelmevt,b a: s y b a d e l m e v t,b a: s y b a d e l m e v t i,False,False
+ba:sylba:delmevt,b a: s y l b a: d e l m e v t,b a: s y l b a: d e l m e v t i,False,False
+ba:ʤɯk,b a: ʤ ɯ k,b a: ʤ ɯ ɯ,True,False
+bab,b a b,b a: b ɯ,False,False
+bademʤik,b a d e m ʤ i k,b a d e m ʤ i i,True,False
+baht,b a h t,b a h t ɯ,False,False
+bajrak,b a j r a k,b a j r a ɯ,True,False
+bakalit,b a k a l i t,b a k a l i t i,False,False
+bakanak,b a k a n a k,b a k a n a ɯ,True,False
+baklijat,b a k l i j a t,b a k l i j a: t ɯ,False,False
+bakraʧ,b a k r a ʧ,b a k r a ʤ ɯ,True,False
+balad,b a l a d,b a l a d ɯ,False,False
+balast,b a l a s t,b a l a s t ɯ,False,False
+balistik,b a l i s t i k,b a l i s t i i,True,False
+baltɯk,b a l t ɯ k,b a l t ɯ ɯ,True,False
+balɯk,b a l ɯ k,b a l ɯ ɯ,True,False
+balʧɯk,b a l ʧ ɯ k,b a l ʧ ɯ ɯ,True,False
+bank,b a n k,b a n k ɯ,False,False
+banket,b a n k e t,b a n k e t i,False,False
+bant,b a n t,b a n d ɯ,True,False
+bap,b a p,b a p ɯ,False,False
+barbiturat,b a r b i t u r a t,b a r b i t u r a t ɯ,False,False
+barbut,b a r b u t,b a r b u t u,False,False
+bardak,b a r d a k,b a r d a ɯ,True,False
+bari:kat,b a r i: k a t,b a r i: k a d ɯ,True,False
+barok,b a r o k,b a r o u,True,False
+barsak,b a r s a k,b a r s a ɯ,True,False
+barut,b a r u t,b a r u t u,False,False
+barɯnak,b a r ɯ n a k,b a r ɯ n a ɯ,True,False
+basamak,b a s a m a k,b a s a m a ɯ,True,False
+basi:ret,b a s i: r e t,b a s i: r e t i,False,False
+basit,b a s i t,b a s i t i,False,False
+bask,b a s k,b a s k ɯ,False,False
+baskɯlʲarnet,b a s k ɯ lʲ a r n e t,b a s k ɯ lʲ a r n e t i,False,False
+basmakalɯp,b a s m a k a l ɯ p,b a s m a k a l ɯ b ɯ,True,False
+bastɯbaʤak,b a s t ɯ b a ʤ a k,b a s t ɯ b a ʤ a ɯ,True,False
+basɯk,b a s ɯ k,b a s ɯ ɯ,True,False
+basɯnʧ,b a s ɯ n ʧ,b a s ɯ n ʤ ɯ,True,False
+batak,b a t a k,b a t a ɯ,True,False
+batɯk,b a t ɯ k,b a t ɯ ɯ,True,False
+baɯrtlak,b a ɯ r t l a k,b a ɯ r t l a ɯ,True,False
+baɯt,b a ɯ t,b a ɯ t ɯ,False,False
+baɯʃɯk,b a ɯ ʃ ɯ k,b a ɯ ʃ ɯ ɯ,True,False
+baʃak,b a ʃ a k,b a ʃ a ɯ,True,False
+baʃparmak,b a ʃ p a r m a k,b a ʃ p a r m a ɯ,True,False
+baʤak,b a ʤ a k,b a ʤ a ɯ,True,False
+baʤanak,b a ʤ a n a k,b a ʤ a n a ɯ,True,False
+baʧ,b a ʧ,b a ʧ ɯ,False,False
+bedbaht,b e d b a h t,b e d b a h t ɯ,False,False
+beja:nat,b e j a: n a t,b e j a: n a: t ɯ,False,False
+bejinʤik,b e j i n ʤ i k,b e j i n ʤ i i,True,False
+bejit,b e j i t,b e j i t i,False,False
+bejt,b e j t,b e j t i,False,False
+bek,b e k,b e k i,False,False
+bekʲa:ret,b e kʲ a: r e t,b e kʲ a: r e t i,False,False
+belirimsizlik,b e l i r i m s i z l i k,b e l i r i m s i z l i i,True,False
+belirteʧ,b e l i r t e ʧ,b e l i r t e ʤ i,True,False
+bellek,b e l l e k,b e l l e i,True,False
+belʲa:gʲat,b e lʲ a: gʲ a t,b e lʲ a: gʲ a t i,False,False
+belʲahat,b e lʲ a h a t,b e lʲ a h a t i,False,False
+benek,b e n e k,b e n e i,True,False
+berahat,b e r a h a t,b e r a h a t ɯ,False,False
+berat,b e r a t,b e r a: t ɯ,False,False
+berbat,b e r b a t,b e r b a t ɯ,False,False
+bereket,b e r e k e t,b e r e k e t i,False,False
+bergamot,b e r g a m o t,b e r g a m o t u,False,False
+bermutat,b e r m u t a t,b e r m u t a: d ɯ,True,False
+berrak,b e r r a k,b e r r a ɯ,True,False
+beslek,b e s l e k,b e s l e i,True,False
+bet,b e t,b e t i,False,False
+bezek,b e z e k,b e z e i,True,False
+bezik,b e z i k,b e z i i,True,False
+beʃa:ret,b e ʃ a: r e t,b e ʃ a: r e t i,False,False
+beʃbɯjɯk,b e ʃ b ɯ j ɯ k,b e ʃ b ɯ j ɯ ɯ,True,False
+beʃibirlik,b e ʃ i b i r l i k,b e ʃ i b i r l i i,True,False
+beʃik,b e ʃ i k,b e ʃ i i,True,False
+bi:tab,b i: t a b,b i: t a: b ɯ,False,False
+bi:tap,b i: t a p,b i: t a: b ɯ,True,False
+biat,b i a t,b i a t ɯ,False,False
+bida:jet,b i d a: j e t,b i d a: j e t i,False,False
+bidat,b i d a t,b i d a t ɯ,False,False
+biedep,b i e d e p,b i e d e b i,True,False
+biftek,b i f t e k,b i f t e i,True,False
+bikarbonat,b i k a r b o n a t,b i k a r b o n a t ɯ,False,False
+bila:sebep,b i l a: s e b e p,b i l a: s e b e b i,True,False
+bila:yʤret,b i l a: y ʤ r e t,b i l a: y ʤ r e t i,False,False
+bildik,b i l d i k,b i l d i i,True,False
+bilek,b i l e k,b i l e i,True,False
+bilet,b i l e t,b i l e t i,False,False
+bilezik,b i l e z i k,b i l e z i i,True,False
+bilindik,b i l i n d i k,b i l i n d i i,True,False
+bilinʧ,b i l i n ʧ,b i l i n ʤ i,True,False
+bilittifak,b i l i t t i f a k,b i l i t t i f a: k ɯ,False,False
+biliʃtirak,b i l i ʃ t i r a k,b i l i ʃ t i r a ɯ,True,False
+bilmedik,b i l m e d i k,b i l m e d i i,True,False
+bilʲa:kajdyʃart,b i lʲ a: k a j d y ʃ a r t,b i lʲ a: k a j d y ʃ a r t ɯ,False,False
+bilʲa:mu:ʤip,b i lʲ a: m u: ʤ i p,b i lʲ a: m u: ʤ i b i,True,False
+bimetalik,b i m e t a l i k,b i m e t a l i i,True,False
+binek,b i n e k,b i n e i,True,False
+binlik,b i n l i k,b i n l i i,True,False
+biriʤik,b i r i ʤ i k,b i r i ʤ i i,True,False
+birkaʧ,b i r k a ʧ,b i r k a ʧ ɯ,False,False
+birleʃik,b i r l e ʃ i k,b i r l e ʃ i i,True,False
+birlik,b i r l i k,b i r l i i,True,False
+birseslilik,b i r s e s l i l i k,b i r s e s l i l i i,True,False
+birørnek,b i r ø r n e k,b i r ø r n e i,True,False
+birʧok,b i r ʧ o k,b i r ʧ o u,True,False
+bisiklet,b i s i k l e t,b i s i k l e t i,False,False
+biskyvit,b i s k y v i t,b i s k y v i t i,False,False
+bit,b i t,b i t i,False,False
+bitik,b i t i k,b i t i i,True,False
+bitiʃik,b i t i ʃ i k,b i t i ʃ i i,True,False
+bitiʃiklik,b i t i ʃ i k l i k,b i t i ʃ i k l i i,True,False
+bizmut,b i z m u t,b i z m u t u,False,False
+bizzat,b i z z a t,b i z z a t ɯ,False,False
+blʲanket,b lʲ a n k e t,b lʲ a n k e t i,False,False
+bojkot,b o j k o t,b o j k o t u,False,False
+bojut,b o j u t,b o j u t u,False,False
+bok,b o k,b o k u,False,False
+boksit,b o k s i t,b o k s i t i,False,False
+bolʃevik,b o l ʃ e v i k,b o l ʃ e v i i,True,False
+bonʤuk,b o n ʤ u k,b o n ʤ u u,True,False
+borasit,b o r a s i t,b o r a s i t i,False,False
+borʧ,b o r ʧ,b o r ʤ u,True,False
+bot,b o t,b o t u,False,False
+botanik,b o t a n i k,b o t a n i i,True,False
+bouk,b o u k,b o u k u,False,False
+bozuk,b o z u k,b o z u u,True,False
+boʃnak,b o ʃ n a k,b o ʃ n a ɯ,True,False
+boʤurgat,b o ʤ u r g a t,b o ʤ u r g a t ɯ,False,False
+brik,b r i k,b r i i,True,False
+briket,b r i k e t,b r i k e t i,False,False
+briʧ,b r i ʧ,b r i ʧ i,False,False
+brovnik,b r o v n i k,b r o v n i i,True,False
+bu:selik,b u: s e l i k,b u: s e l i i,True,False
+budist,b u d i s t,b u d i s t i,False,False
+bujot,b u j o t,b u j o t u,False,False
+bujruk,b u j r u k,b u j r u u,True,False
+buket,b u k e t,b u k e t i,False,False
+bulamaʧ,b u l a m a ʧ,b u l a m a ʧ ɯ,False,False
+buldok,b u l d o k,b u l d o u,True,False
+buldumʤuk,b u l d u m ʤ u k,b u l d u m ʤ u u,True,False
+bullak,b u l l a k,b u l l a ɯ,True,False
+bulunʧ,b u l u n ʧ,b u l u n ʤ u,True,False
+bulut,b u l u t,b u l u t u,False,False
+bunak,b u n a k,b u n a ɯ,True,False
+burgaʤɯk,b u r g a ʤ ɯ k,b u r g a ʤ ɯ ɯ,True,False
+burlesk,b u r l e s k,b u r l e s k i,False,False
+burʧ,b u r ʧ,b u r ʤ u,True,False
+but,b u t,b u t u,False,False
+butik,b u t i k,b u t i i,True,False
+buut,b u u t,b u u t u,False,False
+buʧuk,b u ʧ u k,b u ʧ u u,True,False
+byjyk,b y j y k,b y j y y,True,False
+byjyteʧ,b y j y t e ʧ,b y j y t e ʧ i,False,False
+byjyʤek,b y j y ʤ e k,b y j y ʤ e i,True,False
+bykyk,b y k y k,b y k y y,True,False
+bylent,b y l e n t,b y l e n d i,True,False
+byryt,b y r y t,b y r y t y,False,False
+byst,b y s t,b y s t y,False,False
+byzyk,b y z y k,b y z y y,True,False
+bøbrek,b ø b r e k,b ø b r e i,True,False
+bølyk,b ø l y k,b ø l y y,True,False
+børek,b ø r e k,b ø r e i,True,False
+bøʤek,b ø ʤ e k,b ø ʤ e i,True,False
+bɯdɯk,b ɯ d ɯ k,b ɯ d ɯ ɯ,True,False
+bɯjɯk,b ɯ j ɯ k,b ɯ j ɯ ɯ,True,False
+bɯlʲok,b ɯ lʲ o k,b ɯ lʲ o u,True,False
+bɯrifing,b ɯ r i f i n g,b ɯ r i f i n g i,False,False
+bɯzdɯk,b ɯ z d ɯ k,b ɯ z d ɯ ɯ,True,False
+bɯʧak,b ɯ ʧ a k,b ɯ ʧ a ɯ,True,False
+da:lɯk,d a: l ɯ k,d a: l ɯ ɯ,True,False
+da:lɯʧ,d a: l ɯ ʧ,d a: l ɯ ʧ ɯ,False,False
+da:mat,d a: m a t,d a: m a: d ɯ,True,False
+da:vet,d a: v e t,d a: v e t i,False,False
+daarʤɯk,d a a r ʤ ɯ k,d a a r ʤ ɯ ɯ,True,False
+dajak,d a j a k,d a j a ɯ,True,False
+dajanɯk,d a j a n ɯ k,d a j a n ɯ ɯ,True,False
+dakik,d a k i k,d a k i i,True,False
+dalak,d a l a k,d a l a ɯ,True,False
+daldɯraʧ,d a l d ɯ r a ʧ,d a l d ɯ r a ʧ ɯ,False,False
+dalgɯʧ,d a l g ɯ ʧ,d a l g ɯ ʤ ɯ,True,False
+daljarak,d a l j a r a k,d a l j a r a ɯ,True,False
+dalkavuk,d a l k a v u k,d a l k a v u u,True,False
+dalʲa:let,d a lʲ a: l e t,d a lʲ a: l e t i,False,False
+damak,d a m a k,d a m a ɯ,True,False
+damat,d a m a t,d a m a: d ɯ,True,False
+damdazlak,d a m d a z l a k,d a m d a z l a ɯ,True,False
+damlaʤɯk,d a m l a ʤ ɯ k,d a m l a ʤ ɯ ɯ,True,False
+damping,d a m p i n g,d a m p i n g i,False,False
+dangalak,d a n g a l a k,d a n g a l a ɯ,True,False
+dansing,d a n s i n g,d a n s i n g i,False,False
+danɯʃɯk,d a n ɯ ʃ ɯ k,d a n ɯ ʃ ɯ ɯ,True,False
+dapdaraʤɯk,d a p d a r a ʤ ɯ k,d a p d a r a ʤ ɯ ɯ,True,False
+daraʤɯk,d a r a ʤ ɯ k,d a r a ʤ ɯ ɯ,True,False
+darb,d a r b,d a r b ɯ,False,False
+darlɯk,d a r l ɯ k,d a r l ɯ ɯ,True,False
+darp,d a r p,d a r b ɯ,True,False
+dazlak,d a z l a k,d a z l a ɯ,True,False
+de:nek,d e: n e k,d e: n e i,True,False
+dedik,d e d i k,d e d i i,True,False
+deha:let,d e h a: l e t,d e h a: l e t i,False,False
+dehʃet,d e h ʃ e t,d e h ʃ e t i,False,False
+dek,d e k,d e k i,False,False
+dekartʧɯlɯk,d e k a r t ʧ ɯ l ɯ k,d e k a r t ʧ ɯ l ɯ ɯ,True,False
+dela:let,d e l a: l e t,d e l a: l e t i,False,False
+delgeʧ,d e l g e ʧ,d e l g e ʧ i,False,False
+delik,d e l i k,d e l i i,True,False
+delikdeʃik,d e l i k d e ʃ i k,d e l i k d e ʃ i i,True,False
+delikʤik,d e l i k ʤ i k,d e l i k ʤ i i,True,False
+delilik,d e l i l i k,d e l i l i i,True,False
+delʲa:let,d e lʲ a: l e t,d e lʲ a: l e t i,False,False
+demagog,d e m a g o g,d e m a g o g u,False,False
+demet,d e m e t,d e m e t i,False,False
+demeʧ,d e m e ʧ,d e m e ʧ i,False,False
+demlik,d e m l i k,d e m l i i,True,False
+denajet,d e n a j e t,d e n a j e t i,False,False
+denek,d e n e k,d e n e i i,True,False
+denet,d e n e t,d e n e t i,False,False
+denk,d e n k,d e n g i,True,False
+derbent,d e r b e n t,d e r b e n t i,False,False
+derdest,d e r d e s t,d e r d e s t i,False,False
+dernek,d e r n e k,d e r n e i,True,False
+dert,d e r t,d e r d i,True,False
+dertop,d e r t o p,d e r t o p u,False,False
+derʧ,d e r ʧ,d e r ʤ i,True,False
+despot,d e s p o t,d e s p o t u,False,False
+devlet,d e v l e t,d e v l e t i,False,False
+devrik,d e v r i k,d e v r i i,True,False
+dibek,d i b e k,d i b e i,True,False
+didaktik,d i d a k t i k,d i d a k t i i,True,False
+didik,d i d i k,d i d i i,True,False
+dielektirik,d i e l e k t i r i k,d i e l e k t i r i i,True,False
+dija:net,d i j a: n e t,d i j a: n e t i,False,False
+dijabet,d i j a b e t,d i j a b e t i,False,False
+dijalekt,d i j a l e k t,d i j a l e k t i,False,False
+dik,d i k,d i k i,False,False
+dikit,d i k i t,d i k i t i,False,False
+dikkat,d i k k a t,d i k k a t i,False,False
+diklik,d i k l i k,d i k l i i,True,False
+dilʤik,d i l ʤ i k,d i l ʤ i i,True,False
+dimdik,d i m d i k,d i m d i i,True,False
+dimjat,d i m j a t,d i m j a t ɯ,False,False
+dinamik,d i n a m i k,d i n a m i i,True,False
+dinʧ,d i n ʧ,d i n ʧ i,False,False
+dioksit,d i o k s i t,d i o k s i d i,True,False
+dipnot,d i p n o t,d i p n o t u,False,False
+dipʧik,d i p ʧ i k,d i p ʧ i i,True,False
+dira:jet,d i r a: j e t,d i r a: j e t i,False,False
+direk,d i r e k,d i r e i,True,False
+dirilik,d i r i l i k,d i r i l i i,True,False
+diripling,d i r i p l i n g,d i r i p l i n g i,False,False
+dirlik,d i r l i k,d i r l i i,True,False
+dirsek,d i r s e k,d i r s e i,True,False
+dizlik,d i z l i k,d i z l i i,True,False
+diʃiʤik,d i ʃ i ʤ i k,d i ʃ i ʤ i i,True,False
+diʃlek,d i ʃ l e k,d i ʃ l e i,True,False
+dok,d o k,d o k u,False,False
+dokunulmazlɯk,d o k u n u l m a z l ɯ k,d o k u n u l m a z l ɯ ɯ,True,False
+dolambaʧ,d o l a m b a ʧ,d o l a m b a ʧ ɯ,False,False
+dolap,d o l a p,d o l a b ɯ,True,False
+dominant,d o m i n a n t,d o m i n a n t ɯ,False,False
+donkiʃotluk,d o n k i ʃ o t l u k,d o n k i ʃ o t l u u,True,False
+donuk,d o n u k,d o n u u,True,False
+dopink,d o p i n k,d o p i n g i,True,False
+dost,d o s t,d o s t u,False,False
+doʧ,d o ʧ,d o ʧ u,False,False
+doʧent,d o ʧ e n t,d o ʧ e n t i,False,False
+dretnot,d r e t n o t,d r e t n o t u,False,False
+dudak,d u d a k,d u d a ɯ,True,False
+dujunʧ,d u j u n ʧ,d u j u n ʤ u,True,False
+dulluk,d u l l u k,d u l l u u,True,False
+dut,d u t,d u t u,False,False
+duvak,d u v a k,d u v a ɯ,True,False
+dydyk,d y d y k,d y d y y,True,False
+dyet,d y e t,d y e t i,False,False
+dyjek,d y j e k,d y j e i,True,False
+dyk,d y k,d y k y,False,False
+dymbelek,d y m b e l e k,d y m b e l e i,True,False
+dymtek,d y m t e k,d y m t e i,True,False
+dynja:lɯk,d y n j a: l ɯ k,d y n j a: l ɯ ɯ,True,False
+dyryst,d y r y s t,d y r y s t y,False,False
+dyymʤyk,d y y m ʤ y k,d y y m ʤ y y,True,False
+dyzajak,d y z a j a k,d y z a j a ɯ,True,False
+dyzlyk,d y z l y k,d y z l y y,True,False
+dyʃyk,d y ʃ y k,d y ʃ y y,True,False
+døkyksaʧɯk,d ø k y k s a ʧ ɯ k,d ø k y k s a ʧ ɯ ɯ,True,False
+dønek,d ø n e k,d ø n e i,True,False
+dønemeʧ,d ø n e m e ʧ,d ø n e m e ʤ i,True,False
+dønyk,d ø n y k,d ø n y y,True,False
+dørdajak,d ø r d a j a k,d ø r d a j a ɯ,True,False
+dørt,d ø r t,d ø r d y,True,False
+dørtajak,d ø r t a j a k,d ø r t a j a ɯ,True,False
+døʃek,d ø ʃ e k,d ø ʃ e i,True,False
+dɯmdɯzlak,d ɯ m d ɯ z l a k,d ɯ m d ɯ z l a ɯ,True,False
+dɯretnot,d ɯ r e t n o t,d ɯ r e t n o t u,False,False
+dɯzlak,d ɯ z l a k,d ɯ z l a ɯ,True,False
+ebat,e b a t,e b a: d ɯ,True,False
+ebed,e b e d,e b e d i,False,False
+ebusuut,e b u s u u t,e b u s u u d u,True,False
+edat,e d a t,e d a t ɯ,False,False
+edep,e d e p,e d e b i,True,False
+edevat,e d e v a t,e d e v a: t ɯ,False,False
+edip,e d i p,e d i b i,True,False
+efekt,e f e k t,e f e k t i,False,False
+efelek,e f e l e k,e f e l e i,True,False
+efrat,e f r a t,e f r a: d ɯ,True,False
+egoist,e g o i s t,e g o i s t i,False,False
+ehemmijet,e h e m m i j e t,e h e m m i j e t i,False,False
+ehlijet,e h l i j e t,e h l i j e t i,False,False
+eik,e i k,e i i,True,False
+eit,e i t,e i t i,False,False
+eja:let,e j a: l e t,e j a: l e t i,False,False
+ejyp,e j y p,e j y b y,True,False
+ek,e k,e k i,False,False
+ekalʲlʲijet,e k a lʲ lʲ i j e t,e k a lʲ lʲ i j e t i,False,False
+ekbaɯrsak,e k b a ɯ r s a k,e k b a ɯ r s a ɯ,True,False
+ekenek,e k e n e k,e k e n e i,True,False
+ekip,e k i p,e k i b i,True,False
+eklektik,e k l e k t i k,e k l e k t i i,True,False
+ekliptik,e k l i p t i k,e k l i p t i i,True,False
+ekmek,e k m e k,e k m e i,True,False
+eksik,e k s i k,e k s i i,True,False
+ekzistansjalist,e k z i s t a n s j a l i s t,e k z i s t a n s j a l i s t i,False,False
+elajak,e l a j a k,e l a j a ɯ,True,False
+elastik,e l a s t i k,e l a s t i i,True,False
+elbet,e l b e t,e l b e t i,False,False
+elek,e l e k,e l e i,True,False
+elektirik,e l e k t i r i k,e l e k t i r i i,True,False
+element,e l e m e n t,e l e m e n t i,False,False
+elhak,e l h a k,e l h a k ɯ,False,False
+eliaʧɯk,e l i a ʧ ɯ k,e l i a ʧ ɯ ɯ,True,False
+elit,e l i t,e l i t i,False,False
+ema:net,e m a: n e t,e m a: n e t i,False,False
+ema:ret,e m a: r e t,e m a: r e t i,False,False
+emnijet,e m n i j e t,e m n i j e t i,False,False
+emzik,e m z i k,e m z i i,True,False
+engerek,e n g e r e k,e n g e r e i,True,False
+enginlik,e n g i n l i k,e n g i n l i i,True,False
+enik,e n i k,e n i i,True,False
+enystynlyk,e n y s t y n l y k,e n y s t y n l y y,True,False
+erat,e r a t,e r a: t ɯ,False,False
+erbap,e r b a p,e r b a: b ɯ,True,False
+erdemlik,e r d e m l i k,e r d e m l i i,True,False
+erek,e r e k,e r e i,True,False
+ergeʧ,e r g e ʧ,e r g e ʧ i,False,False
+erik,e r i k,e r i i,True,False
+erinʧ,e r i n ʧ,e r i n ʧ i,False,False
+erk,e r k,e r k i,False,False
+erkek,e r k e k,e r k e i,True,False
+erlik,e r l i k,e r l i i,True,False
+erzak,e r z a k,e r z a ɯ,True,False
+esa:ret,e s a: r e t,e s a: r e t i,False,False
+esbap,e s b a p,e s b a: b ɯ,True,False
+eshab,e s h a b,e s h a b ɯ,False,False
+estek,e s t e k,e s t e i,True,False
+estetik,e s t e t i k,e s t e t i i,True,False
+esvap,e s v a p,e s v a b ɯ,True,False
+et,e t,e t i,False,False
+etek,e t e k,e t e i,True,False
+etik,e t i k,e t i i,True,False
+etiket,e t i k e t,e t i k e t i,False,False
+etnik,e t n i k,e t n i i,True,False
+etyt,e t y t,e t y d y,True,False
+evet,e v e t,e v e t i,False,False
+evlevijet,e v l e v i j e t,e v l e v i j e t i,False,False
+evlʲa:dijelik,e v lʲ a: d i j e l i k,e v lʲ a: d i j e l i i,True,False
+evlʲat,e v lʲ a t,e v lʲ a: d ɯ,True,False
+evrak,e v r a k,e v r a: k ɯ,False,False
+ezijet,e z i j e t,e z i j e t i,False,False
+ezik,e z i k,e z i i,True,False
+eʃajak,e ʃ a j a k,e ʃ a j a ɯ,True,False
+eʃarp,e ʃ a r p,e ʃ a r b ɯ,True,False
+eʃek,e ʃ e k,e ʃ e i,True,False
+eʃelek,e ʃ e l e k,e ʃ e l e i,True,False
+eʃetkenlik,e ʃ e t k e n l i k,e ʃ e t k e n l i i,True,False
+eʃik,e ʃ i k,e ʃ i i,True,False
+eʃit,e ʃ i t,e ʃ i t i,False,False
+eʒdat,e ʒ d a t,e ʒ d a: d ɯ,True,False
+fa:renhajt,f a: r e n h a j t,f a: r e n h a j t ɯ,False,False
+fagot,f a g o t,f a g o t u,False,False
+fajdaʤɯlɯk,f a j d a ʤ ɯ l ɯ k,f a j d a ʤ ɯ l ɯ ɯ,True,False
+fajik,f a j i k,f a j i i,True,False
+fajvoklok,f a j v o k l o k,f a j v o k l o k u,False,False
+fakat,f a k a t,f a k a t ɯ,False,False
+farenʒit,f a r e n ʒ i t,f a r e n ʒ i t i,False,False
+fark,f a r k,f a r k ɯ,False,False
+farmakolog,f a r m a k o l o g,f a r m a k o l o u,False,False
+fatalist,f a t a l i s t,f a t a l i s t i,False,False
+fazilet,f a z i l e t,f a z i l e t i,False,False
+faʃist,f a ʃ i s t,f a ʃ i s t i,False,False
+fek,f e k,f e k i,False,False
+feldispat,f e l d i s p a t,f e l d i s p a t ɯ,False,False
+felek,f e l e k,f e l e i,True,False
+felemenk,f e l e m e n k,f e l e m e n g i,True,False
+fellek,f e l l e k,f e l l e i,True,False
+felʧ,f e l ʧ,f e l ʤ i,True,False
+felʲa:ket,f e lʲ a: k e t,f e lʲ a: k e t i,False,False
+feminist,f e m i n i s t,f e m i n i s t i,False,False
+fend,f e n d,f e n d i,False,False
+fera:gʲat,f e r a: gʲ a t,f e r a: gʲ a t i,False,False
+fera:set,f e r a: s e t,f e r a: s e t i,False,False
+feribot,f e r i b o t,f e r i b o t u,False,False
+ferik,f e r i k,f e r i k i,False,False
+ferjat,f e r j a t,f e r j a: d ɯ,True,False
+ferment,f e r m e n t,f e r m e n t i,False,False
+fert,f e r t,f e r d i,True,False
+fetret,f e t r e t,f e t r e t i,False,False
+fevk,f e v k,f e v k i,False,False
+feʤaat,f e ʤ a a t,f e ʤ a a t i,False,False
+fi:lijat,f i: l i j a t,f i: l i j a: t ɯ,False,False
+fiat,f i a t,f i a t ɯ,False,False
+fihrist,f i h r i s t,f i h r i s t i,False,False
+fijat,f i j a t,f i j a t ɯ,False,False
+fijong,f i j o n g,f i j o n g u,False,False
+fijonk,f i j o n k,f i j o n g u,True,False
+fijort,f i j o r t,f i j o r t u,False,False
+filenʧ,f i l e n ʧ,f i l e n ʤ i,True,False
+filit,f i l i t,f i l i t i,False,False
+filolog,f i l o l o g,f i l o l o u,False,False
+filørt,f i l ø r t,f i l ø r t y,False,False
+fing,f i n g,f i n g i,False,False
+fink,f i n k,f i n g i,True,False
+firak,f i r a k,f i r a ɯ,True,False
+fisk,f i s k,f i s k i,False,False
+fit,f i t,f i t i,False,False
+fizik,f i z i k,f i z i i,True,False
+fiʃek,f i ʃ e k,f i ʃ e i,True,False
+flyt,f l y t,f l y t y,False,False
+fob,f o b,f o b u,False,False
+fok,f o k,f o k u,False,False
+folk,f o l k,f o l k u,False,False
+formalist,f o r m a l i s t,f o r m a l i s t i,False,False
+formalɯk,f o r m a l ɯ k,f o r m a l ɯ ɯ,True,False
+forvet,f o r v e t,f o r v e t i,False,False
+foseptik,f o s e p t i k,f o s e p t i i,True,False
+fosfat,f o s f a t,f o s f a t ɯ,False,False
+fotoelektirik,f o t o e l e k t i r i k,f o t o e l e k t i r i i,True,False
+fotoʒenik,f o t o ʒ e n i k,f o t o ʒ e n i i,True,False
+fuhʃijat,f u h ʃ i j a t,f u h ʃ i j a: t ɯ,False,False
+fyg,f y g,f y g y,False,False
+fylyt,f y l y t,f y l y t y,False,False
+fytuhat,f y t u h a t,f y t u h a t ɯ,False,False
+fytyrist,f y t y r i s t,f y t y r i s t i,False,False
+fytyvvet,f y t y v v e t,f y t y v v e t i,False,False
+fɯkɯrdak,f ɯ k ɯ r d a k,f ɯ k ɯ r d a ɯ,True,False
+fɯlʲok,f ɯ lʲ o k,f ɯ lʲ o u,True,False
+fɯrak,f ɯ r a k,f ɯ r a ɯ,True,False
+fɯrank,f ɯ r a n k,f ɯ r a n k ɯ,False,False
+fɯrat,f ɯ r a t,f ɯ r a t ɯ,False,False
+fɯrenk,f ɯ r e n k,f ɯ r e n g i,True,False
+fɯresk,f ɯ r e s k,f ɯ r e s k i,False,False
+fɯrsat,f ɯ r s a t,f ɯ r s a t ɯ,False,False
+fɯrt,f ɯ r t,f ɯ r t ɯ,False,False
+fɯrɯldak,f ɯ r ɯ l d a k,f ɯ r ɯ l d a ɯ,True,False
+fɯstɯk,f ɯ s t ɯ k,f ɯ s t ɯ ɯ,True,False
+fɯtrat,f ɯ t r a t,f ɯ t r a t ɯ,False,False
+fɯtɯk,f ɯ t ɯ k,f ɯ t ɯ ɯ,True,False
+fɯʃkɯrɯk,f ɯ ʃ k ɯ r ɯ k,f ɯ ʃ k ɯ r ɯ ɯ,True,False
+ga:jet,g a: j e t,g a: j e t i,False,False
+ga:libijet,g a: l i b i j e t,g a: l i b i j e t i,False,False
+ga:lip,g a: l i p,g a: l i b i,True,False
+ga:sɯb,g a: s ɯ b,g a: s ɯ b ɯ,False,False
+ga:sɯp,g a: s ɯ p,g a: s ɯ b ɯ,True,False
+gaasɯp,g a a s ɯ p,g a a s ɯ b ɯ,True,False
+gaflet,g a f l e t,g a f l e t i,False,False
+gaip,g a i p,g a i b i,True,False
+gajbu:bet,g a j b u: b e t,g a j b u: b e t i,False,False
+galat,g a l a t,g a l a t ɯ,False,False
+gambot,g a m b o t,g a m b o t u,False,False
+gang,g a n g,g a n g ɯ,False,False
+gani:met,g a n i: m e t,g a n i: m e t i,False,False
+gara:bet,g a r a: b e t,g a r a: b e t i,False,False
+gara:jip,g a r a: j i p,g a r a: j i b i,True,False
+garaip,g a r a i p,g a r a i b i,True,False
+garb,g a r b,g a r b ɯ,False,False
+gardɯrop,g a r d ɯ r o p,g a r d ɯ r o b u,True,False
+garip,g a r i p,g a r i b i,True,False
+gark,g a r k,g a r k ɯ,False,False
+garp,g a r p,g a r b i,True,False
+gasp,g a s p,g a s b ɯ,True,False
+gavot,g a v o t,g a v o t u,False,False
+gazap,g a z a p,g a z a b ɯ,True,False
+gazep,g a z e p,g a z e b i,True,False
+geberik,g e b e r i k,g e b e r i i,True,False
+gedik,g e d i k,g e d i i,True,False
+gejik,g e j i k,g e j i i,True,False
+gelenek,g e l e n e k,g e l e n e i,True,False
+geleʤek,g e l e ʤ e k,g e l e ʤ e i,True,False
+gelgeʧ,g e l g e ʧ,g e l g e ʧ i,False,False
+gelinʤik,g e l i n ʤ i k,g e l i n ʤ i i,True,False
+genetik,g e n e t i k,g e n e t i i,True,False
+genʤeʤik,g e n ʤ e ʤ i k,g e n ʤ e ʤ i i,True,False
+genʧ,g e n ʧ,g e n ʤ i,True,False
+gepgenʧ,g e p g e n ʧ,g e p g e n ʧ i,False,False
+gerdek,g e r d e k,g e r d e i,True,False
+gerek,g e r e k,g e r e i,True,False
+gereklik,g e r e k l i k,g e r e k l i i,True,False
+gereʧ,g e r e ʧ,g e r e ʤ i,True,False
+gerʧek,g e r ʧ e k,g e r ʧ e i,True,False
+gevrek,g e v r e k,g e v r e i,True,False
+gevʃek,g e v ʃ e k,g e v ʃ e i,True,False
+geʧ,g e ʧ,g e ʧ i,False,False
+geʧit,g e ʧ i t,g e ʧ i d i,True,False
+geʧmelik,g e ʧ m e l i k,g e ʧ m e l i i,True,False
+giderajak,g i d e r a j a k,g i d e r a j a ɯ,True,False
+gidiʃat,g i d i ʃ a t,g i d i ʃ a: t ɯ,False,False
+gijinik,g i j i n i k,g i j i n i i,True,False
+girdap,g i r d a p,g i r d a b ɯ,True,False
+girift,g i r i f t,g i r i f t i,False,False
+girit,g i r i t,g i r i t i,False,False
+giriʃik,g i r i ʃ i k,g i r i ʃ i i,True,False
+gofret,g o f r e t,g o f r e t i,False,False
+gonk,g o n k,g o n g u,True,False
+gotik,g o t i k,g o t i i,True,False
+goʃist,g o ʃ i s t,g o ʃ i s t i,False,False
+goʤuk,g o ʤ u k,g o ʤ u u,True,False
+grotesk,g r o t e s k,g r o t e s k i,False,False
+gudu:bet,g u d u: b e t,g u d u: b e t i,False,False
+guguk,g u g u k,g u g u u,True,False
+gugurik,g u g u r i k,g u g u r i i,True,False
+gurbet,g u r b e t,g u r b e t i,False,False
+gurup,g u r u p,g u r u b u,True,False
+gut,g u t,g u t u,False,False
+gydyk,g y d y k,g y d y y,True,False
+gyleʤek,g y l e ʤ e k,g y l e ʤ e i,True,False
+gyllaʧ,g y l l a ʧ,g y l l a ʤ ɯ,True,False
+gylynʧ,g y l y n ʧ,g y l y n ʧ y,False,False
+gylyʤyk,g y l y ʤ y k,g y l y ʤ y y,True,False
+gymryk,g y m r y k,g y m r y y,True,False
+gynlyk,g y n l y k,g y n l y y,True,False
+gyvenʧ,g y v e n ʧ,g y v e n ʤ i,True,False
+gøbek,g ø b e k,g ø b e i,True,False
+gømlek,g ø m l e k,g ø m l e i,True,False
+gønʧ,g ø n ʧ,g ø n ʧ y,False,False
+gørenek,g ø r e n e k,g ø r e n e i,True,False
+gørgeʧ,g ø r g e ʧ,g ø r g e ʧ i,False,False
+gørmelik,g ø r m e l i k,g ø r m e l i i,True,False
+gørmemezlik,g ø r m e m e z l i k,g ø r m e m e z l i i,True,False
+gøstermelik,g ø s t e r m e l i k,g ø s t e r m e l i i,True,False
+gøt,g ø t,g ø t y,False,False
+gøzlyk,g ø z l y k,g ø z l y y,True,False
+gøʧ,g ø ʧ,g ø ʧ y,False,False
+gɯjap,g ɯ j a p,g ɯ j a: b ɯ,True,False
+gɯk,g ɯ k,g ɯ k ɯ,False,False
+gɯrafik,g ɯ r a f i k,g ɯ r a f i i,True,False
+gɯranit,g ɯ r a n i t,g ɯ r a n i t i,False,False
+gɯrek,g ɯ r e k,g ɯ r e k i,False,False
+gɯriniʧ,g ɯ r i n i ʧ,g ɯ r i n i ʧ i,False,False
+gɯrip,g ɯ r i p,g ɯ r i b i,True,False
+gɯrit,g ɯ r i t,g ɯ r i t i,False,False
+gɯrtlak,g ɯ r t l a k,g ɯ r t l a ɯ,True,False
+gɯrønland,g ɯ r ø n l a n d,g ɯ r ø n l a n d ɯ,False,False
+gɯʤɯk,g ɯ ʤ ɯ k,g ɯ ʤ ɯ ɯ,True,False
+ha:k,h a: k,h a: k ɯ,False,False
+ha:ki:kʲat,h a: k i: kʲ a t,h a: k i: kʲ a t i,False,False
+ha:kimijet,h a: k i m i j e t,h a: k i m i j e t i,False,False
+ha:let,h a: l e t,h a: l e t i,False,False
+ha:liharp,h a: l i h a r p,h a: l i h a r b ɯ,True,False
+ha:neharap,h a: n e h a r a p,h a: n e h a r a b ɯ,True,False
+ha:riʧ,h a: r i ʧ,h a: r i ʤ i,True,False
+ha:ʤet,h a: ʤ e t,h a: ʤ e t i,False,False
+haba:set,h a b a: s e t,h a b a: s e t i,False,False
+had,h a d,h a d d i,False,False
+haftalɯk,h a f t a l ɯ k,h a f t a l ɯ ɯ,True,False
+haja:let,h a j a: l e t,h a j a: l e t i,False,False
+hajat,h a j a t,h a j a: t ɯ,False,False
+hajret,h a j r e t,h a j r e t i,False,False
+hajsijet,h a j s i j e t,h a j s i j e t i,False,False
+hajvanat,h a j v a n a t,h a j v a n a t ɯ,False,False
+hakkanijet,h a k k a n i j e t,h a k k a n i j e t i,False,False
+hakʲa:ret,h a kʲ a: r e t,h a kʲ a: r e t i,False,False
+halajɯk,h a l a j ɯ k,h a l a j ɯ ɯ,True,False
+halat,h a l a t,h a l a t ɯ,False,False
+halep,h a l e p,h a l e b i,True,False
+haliʧ,h a l i ʧ,h a l i ʧ i,False,False
+halk,h a l k,h a l k ɯ,False,False
+hallaʧ,h a l l a ʧ,h a l l a ʤ ɯ,True,False
+halt,h a l t,h a l t ɯ,False,False
+halvet,h a l v e t,h a l v e t i,False,False
+halʲuk,h a lʲ u k,h a lʲ u u,True,False
+hama:set,h a m a: s e t,h a m a: s e t i,False,False
+hamak,h a m a k,h a m a ɯ,True,False
+hamarat,h a m a r a t,h a m a r a t ɯ,False,False
+hamd,h a m d,h a m d ɯ,False,False
+hamhalat,h a m h a l a t,h a m h a l a t ɯ,False,False
+hamijet,h a m i j e t,h a m i j e t i,False,False
+hamlɯk,h a m l ɯ k,h a m l ɯ ɯ,True,False
+hamt,h a m t,h a m d ɯ,True,False
+handikap,h a n d i k a p,h a n d i k a p ɯ,False,False
+hap,h a p,h a p ɯ,False,False
+hapʃɯrɯk,h a p ʃ ɯ r ɯ k,h a p ʃ ɯ r ɯ ɯ,True,False
+hara:ret,h a r a: r e t,h a r a: r e t i,False,False
+harabat,h a r a b a t,h a r a b a: t ɯ,False,False
+harap,h a r a p,h a r a: b ɯ,True,False
+haraʧ,h a r a ʧ,h a r a ʤ ɯ,True,False
+hareket,h a r e k e t,h a r e k e t i,False,False
+harekʲa:t,h a r e kʲ a: t,h a r e kʲ a: t ɯ,False,False
+harp,h a r p,h a r b i,True,False
+hart,h a r t,h a r t ɯ,False,False
+harʧ,h a r ʧ,h a r ʤ ɯ,True,False
+hasbelhi:ʤap,h a s b e l h i: ʤ a p,h a s b e l h i: ʤ a: b ɯ,True,False
+hasep,h a s e p,h a s e b i,True,False
+haslet,h a s l e t,h a s l e t i,False,False
+hasret,h a s r e t,h a s r e t i,False,False
+hassa:sijet,h a s s a: s i j e t,h a s s a: s i j e t i,False,False
+hasut,h a s u t,h a s u d u,True,False
+hat,h a t,h a t ɯ,False,False
+hatip,h a t i p,h a t i b i,True,False
+hattat,h a t t a t,h a t t a t ɯ,False,False
+hattɯhareket,h a t t ɯ h a r e k e t,h a t t ɯ h a r e k e t i,False,False
+havut,h a v u t,h a v u t u,False,False
+havuʧ,h a v u ʧ,h a v u ʤ u,True,False
+havɯrkɯraft,h a v ɯ r k ɯ r a f t,h a v ɯ r k ɯ r a f t ɯ,False,False
+hazret,h a z r e t,h a z r e t i,False,False
+hazɯrʤevap,h a z ɯ r ʤ e v a p,h a z ɯ r ʤ e v a: b ɯ,True,False
+haʃarat,h a ʃ a r a t,h a ʃ a r a t ɯ,False,False
+haʃmet,h a ʃ m e t,h a ʃ m e t i,False,False
+haʤ,h a ʤ,h a ʤ ɯ,False,False
+haʤamat,h a ʤ a m a t,h a ʤ a m a t ɯ,False,False
+haʤi:vat,h a ʤ i: v a t,h a ʤ i: v a t ɯ,False,False
+haʤivat,h a ʤ i v a t,h a ʤ i v a t ɯ,False,False
+haʧ,h a ʧ,h a ʧ ɯ,False,False
+hejbet,h e j b e t,h e j b e t i,False,False
+hejet,h e j e t,h e j e t i,False,False
+hejhat,h e j h a t,h e j h a t ɯ,False,False
+helenistik,h e l e n i s t i k,h e l e n i s t i i,True,False
+helʲak,h e lʲ a k,h e lʲ a k i,False,False
+hema:henk,h e m a: h e n k,h e m a: h e n k i,False,False
+hemaroit,h e m a r o i t,h e m a r o i t i,False,False
+hep,h e p,h e p i,False,False
+herjerdelik,h e r j e r d e l i k,h e r j e r d e l i i,True,False
+hersek,h e r s e k,h e r s e i,True,False
+herʤymerʧ,h e r ʤ y m e r ʧ,h e r ʤ y m e r ʤ i,True,False
+herʧiba:da:bat,h e r ʧ i b a: d a: b a t,h e r ʧ i b a: d a: b a: d ɯ,True,False
+hesap,h e s a p,h e s a: b ɯ,True,False
+hezimet,h e z i m e t,h e z i m e t i,False,False
+hi:tap,h i: t a p,h i: t a: b ɯ,True,False
+hida:jet,h i d a: j e t,h i d a: j e t i,False,False
+hiddet,h i d d e t,h i d d e t i,False,False
+hija:net,h i j a: n e t,h i j a: n e t i,False,False
+hikmet,h i k m e t,h i k m e t i,False,False
+hilkat,h i l k a t,h i l k a t ɯ,False,False
+hilʲa:fet,h i lʲ a: f e t,h i lʲ a: f e t i,False,False
+himmet,h i m m e t,h i m m e t i,False,False
+hint,h i n t,h i n d i,True,False
+hinterlant,h i n t e r l a n t,h i n t e r l a n d ɯ,True,False
+hipermetrop,h i p e r m e t r o p,h i p e r m e t r o b u,True,False
+hitap,h i t a p,h i t a: b ɯ,True,False
+hitit,h i t i t,h i t i t i,False,False
+hizip,h i z i p,h i z i b i,True,False
+hizmet,h i z m e t,h i z m e t i,False,False
+hiʃt,h i ʃ t,h i ʃ t i,False,False
+hiʤap,h i ʤ a p,h i ʤ a b ɯ,True,False
+hiʤret,h i ʤ r e t,h i ʤ r e t i,False,False
+hiʧ,h i ʧ,h i ʧ i,False,False
+hojrat,h o j r a t,h o j r a t ɯ,False,False
+holdink,h o l d i n k,h o l d i n g i,True,False
+hortlak,h o r t l a k,h o r t l a ɯ,True,False
+hortzort,h o r t z o r t,h o r t z o r t u,False,False
+hotbehot,h o t b e h o t,h o t b e h o t u,False,False
+hoʃnut,h o ʃ n u t,h o ʃ n u t u,False,False
+hoʃsohbet,h o ʃ s o h b e t,h o ʃ s o h b e t i,False,False
+hoʃt,h o ʃ t,h o ʃ t u,False,False
+hububat,h u b u b a t,h u b u b a: t ɯ,False,False
+hudut,h u d u t,h u d u: d u,True,False
+hukuk,h u k u k,h u k u: k u,False,False
+huruʧ,h u r u ʧ,h u r u ʤ u,True,False
+hurʧ,h u r ʧ,h u r ʤ u,True,False
+husu:met,h u s u: m e t,h u s u: m e t i,False,False
+huʃu:net,h u ʃ u: n e t,h u ʃ u: n e t i,False,False
+hyda:jina:bit,h y d a: j i n a: b i t,h y d a: j i n a: b i t i,False,False
+hyky:met,h y k y: m e t,h y k y: m e t i,False,False
+hymanist,h y m a n i s t,h y m a n i s t i,False,False
+hynnap,h y n n a p,h y n n a b ɯ,True,False
+hyrmet,h y r m e t,h y r m e t i,False,False
+hyrrijet,h y r r i j e t,h y r r i j e t i,False,False
+hythyt,h y t h y t,h y t h y t y,False,False
+hyvijet,h y v i j e t,h y v i j e t i,False,False
+hødyk,h ø d y k,h ø d y y,True,False
+højyk,h ø j y k,h ø j y y,True,False
+hørgyʧ,h ø r g y ʧ,h ø r g y ʧ y,False,False
+høst,h ø s t,h ø s t y,False,False
+høt,h ø t,h ø t y,False,False
+hɯnk,h ɯ n k,h ɯ n k ɯ,False,False
+hɯnʤahɯnʧ,h ɯ n ʤ a h ɯ n ʧ,h ɯ n ʤ a h ɯ n ʤ ɯ,True,False
+hɯrdavat,h ɯ r d a v a t,h ɯ r d a v a t ɯ,False,False
+hɯrt,h ɯ r t,h ɯ r t ɯ,False,False
+hɯrvat,h ɯ r v a t,h ɯ r v a t ɯ,False,False
+hɯʧkɯrɯk,h ɯ ʧ k ɯ r ɯ k,h ɯ ʧ k ɯ r ɯ ɯ,True,False
+i:rat,i: r a t,i: r a: d ɯ,True,False
+i:tikad,i: t i k a d,i: t i k a: d ɯ,False,False
+i:timat,i: t i m a t,i: t i m a: d ɯ,True,False
+i:zaʧ,i: z a ʧ,i: z a: ʤ ɯ,True,False
+i:ʤap,i: ʤ a p,i: ʤ a: b ɯ,True,False
+i:ʤat,i: ʤ a t,i: ʤ a: d ɯ,True,False
+iba:det,i b a: d e t,i b a: d e t i,False,False
+iba:ret,i b a: r e t,i b a: r e t i,False,False
+ibibik,i b i b i k,i b i b i i,True,False
+ibik,i b i k,i b i i,True,False
+ibret,i b r e t,i b r e t i,False,False
+ibrik,i b r i k,i b r i i,True,False
+id,i d,i d i,False,False
+identik,i d e n t i k,i d e n t i i,True,False
+ideolok,i d e o l o k,i d e o l o u,True,False
+ifa:kat,i f a: k a t,i f a: k a t i,False,False
+iffet,i f f e t,i f f e t i,False,False
+ifrat,i f r a t,i f r a: t ɯ,False,False
+ifrit,i f r i t,i f r i t i,False,False
+ifsat,i f s a t,i f s a t ɯ,False,False
+iftarlɯk,i f t a r l ɯ k,i f t a r l ɯ ɯ,True,False
+iha:net,i h a: n e t,i h a: n e t i,False,False
+ihkak,i h k a k,i h k a: k ɯ,False,False
+ihraʧ,i h r a ʧ,i h r a: ʤ ɯ,True,False
+ihtijat,i h t i j a t,i h t i j a t ɯ,False,False
+ihtijaʧ,i h t i j a ʧ,i h t i j a: ʤ ɯ,True,False
+ihtilat,i h t i l a t,i h t i l a t ɯ,False,False
+ihtilaʧ,i h t i l a ʧ,i h t i l a: ʤ ɯ,True,False
+ihtilʲat,i h t i lʲ a t,i h t i lʲ a: t ɯ,False,False
+ika:met,i k a: m e t,i k a: m e t i,False,False
+ikilik,i k i l i k,i k i l i i,True,False
+ikirʤik,i k i r ʤ i k,i k i r ʤ i i,True,False
+iktisab,i k t i s a b,i k t i s a: b ɯ,False,False
+iktisap,i k t i s a p,i k t i s a: b ɯ,True,False
+iktisat,i k t i s a t,i k t i s a: d ɯ,True,False
+ilaʧ,i l a ʧ,i l a ʤ ɯ,True,False
+ilgeʧ,i l g e ʧ,i l g e ʧ i,False,False
+ilhak,i l h a k,i l h a k ɯ,False,False
+iliʃik,i l i ʃ i k,i l i ʃ i i,True,False
+ilk,i l k,i l k i,False,False
+illet,i l l e t,i l l e t i,False,False
+illijet,i l l i j e t,i l l i j e t i,False,False
+ilmik,i l m i k,i l m i i,True,False
+iltifat,i l t i f a t,i l t i f a: t ɯ,False,False
+iltihak,i l t i h a k,i l t i h a k ɯ,False,False
+iltihap,i l t i h a p,i l t i h a: b ɯ,True,False
+imbat,i m b a t,i m b a t ɯ,False,False
+imbat inbat,i m b a t i n b a t,i m b a t ɯ,False,False
+imbik,i m b i k,i m b i i,True,False
+imbisat,i m b i s a t,i m b i s a t ɯ,False,False
+imik,i m i k,i m i i,True,False
+imsak,i m s a k,i m s a ɯ,True,False
+imtizaʧ,i m t i z a ʧ,i m t i z a: ʤ ɯ,True,False
+ina:jet,i n a: j e t,i n a: j e t i,False,False
+inak,i n a k,i n a ɯ,True,False
+inat,i n a t,i n a d ɯ,True,False
+inbisat,i n b i s a t,i n b i s a: t ɯ,False,False
+inek,i n e k,i n e i,True,False
+inik,i n i k,i n i i,True,False
+inkɯ:lʲap,i n k ɯ: lʲ a p,i n k ɯ: lʲ a: b ɯ,True,False
+inkɯlap,i n k ɯ l a p,i n k ɯ l a: b ɯ,True,False
+inorganik,i n o r g a n i k,i n o r g a n i i,True,False
+insanbiʧimʤilik,i n s a n b i ʧ i m ʤ i l i k,i n s a n b i ʧ i m ʤ i l i i,True,False
+insijak,i n s i j a k,i n s i j a: k ɯ,False,False
+intaʧ,i n t a ʧ,i n t a: ʤ ɯ,True,False
+intelekt,i n t e l e k t,i n t e l e k t i,False,False
+intibak,i n t i b a k,i n t i b a: k ɯ,False,False
+intihabat,i n t i h a b a t,i n t i h a b a t ɯ,False,False
+intihap,i n t i h a p,i n t i h a: b ɯ,True,False
+intisap,i n t i s a p,i n t i s a: b ɯ,True,False
+inzibat,i n z i b a t,i n z i b a: t ɯ,False,False
+inʃaat,i n ʃ a a t,i n ʃ a a t ɯ,False,False
+inʤik,i n ʤ i k,i n ʤ i i,True,False
+inʧ,i n ʧ,i n ʧ i,False,False
+ip,i p,i p i,False,False
+ipek,i p e k,i p e i,True,False
+iplik,i p l i k,i p l i i,True,False
+iplikʧik,i p l i k ʧ i k,i p l i k ʧ i i,True,False
+ipotek,i p o t e k,i p o t e i,True,False
+ipotetik,i p o t e t i k,i p o t e t i i,True,False
+ipʧik,i p ʧ i k,i p ʧ i i,True,False
+iradeʤilik,i r a d e ʤ i l i k,i r a d e ʤ i l i i,True,False
+irmik,i r m i k,i r m i i,True,False
+irtibat,i r t i b a t,i r t i b a: t ɯ,False,False
+irtifak,i r t i f a k,i r t i f a: k ɯ,False,False
+irtikʲap,i r t i kʲ a p,i r t i kʲ a: b ɯ,True,False
+isa:bet,i s a: b e t,i s a: b e t i,False,False
+isilik,i s i l i k,i s i l i i,True,False
+iskelet,i s k e l e t,i s k e l e t i,False,False
+iskorbit,i s k o r b i t,i s k o r b i t i,False,False
+iskorpit,i s k o r p i t,i s k o r p i t i,False,False
+iskoʧ,i s k o ʧ,i s k o ʧ u,False,False
+iskʲat,i s kʲ a t,i s kʲ a t ɯ,False,False
+ismet,i s m e t,i s m e t i,False,False
+isnat,i s n a t,i s n a: d ɯ,True,False
+ispanjolet,i s p a n j o l e t,i s p a n j o l e t i,False,False
+ispat,i s p a t,i s p a: t ɯ,False,False
+ispenʧ,i s p e n ʧ,i s p e n ʤ i,True,False
+ispermeʧet,i s p e r m e ʧ e t,i s p e r m e ʧ e t i,False,False
+istatistik,i s t a t i s t i k,i s t a t i s t i i,True,False
+istavrit,i s t a v r i t,i s t a v r i t i,False,False
+istek,i s t e k,i s t e i,True,False
+istenʧ,i s t e n ʧ,i s t e n ʤ i,True,False
+istep,i s t e p,i s t e p i,False,False
+istiap,i s t i a p,i s t i a b ɯ,True,False
+istibdat,i s t i b d a t,i s t i b d a: d ɯ,True,False
+istidat,i s t i d a t,i s t i d a: d ɯ,True,False
+istihlʲak,i s t i h lʲ a k,i s t i h lʲ a: k i,False,False
+istihraʧ,i s t i h r a ʧ,i s t i h r a: ʤ ɯ,True,False
+istika:met,i s t i k a: m e t,i s t i k a: m e t i,False,False
+istiktap,i s t i k t a p,i s t i k t a: b ɯ,True,False
+istimbot,i s t i m b o t,i s t i m b o t u,False,False
+istimdat,i s t i m d a t,i s t i m d a: d ɯ,True,False
+istimlʲak,i s t i m lʲ a k,i s t i m lʲ a: k i,False,False
+istimzaʧ,i s t i m z a ʧ,i s t i m z a: ʤ ɯ,True,False
+istinat,i s t i n a t,i s t i n a: d ɯ,True,False
+istintak,i s t i n t a k,i s t i n t a: k ɯ,False,False
+istintaʧ,i s t i n t a ʧ,i s t i n t a: ʤ ɯ,True,False
+istira:hat,i s t i r a: h a t,i s t i r a: h a t ɯ,False,False
+istirap,i s t i r a p,i s t i r a: b ɯ,True,False
+istirdat,i s t i r d a t,i s t i r d a: d ɯ,True,False
+istiʤvap,i s t i ʤ v a p,i s t i ʤ v a: b ɯ,True,False
+istiʧvap,i s t i ʧ v a p,i s t i ʧ v a: b ɯ,True,False
+isveʧ,i s v e ʧ,i s v e ʧ i,False,False
+itaat,i t a a t,i t a a t i,False,False
+italik,i t a l i k,i t a l i i,True,False
+iti:jat,i t i: j a t,i t i: j a: d ɯ,True,False
+itijat,i t i j a t,i t i j a: d ɯ,True,False
+itlik,i t l i k,i t l i i,True,False
+ittifak,i t t i f a k,i t t i f a ɯ,True,False
+ittihat,i t t i h a t,i t t i h a: d ɯ,True,False
+izaʧ,i z a ʧ,i z a: ʤ ɯ,True,False
+izbandut,i z b a n d u t,i z b a n d u t u,False,False
+izdivaʧ,i z d i v a ʧ,i z d i v a: ʤ ɯ,True,False
+izmarit,i z m a r i t,i z m a r i t i,False,False
+izmit,i z m i t,i z m i t i,False,False
+iznik,i z n i k,i z n i i,True,False
+izzet,i z z e t,i z z e t i,False,False
+iʃa:ret,i ʃ a: r e t,i ʃ a: r e t i,False,False
+iʃgyʧ,i ʃ g y ʧ,i ʃ g y ʤ y,True,False
+iʃlek,i ʃ l e k,i ʃ l e i,True,False
+iʃlet,i ʃ l e t,i ʃ l e t i,False,False
+iʃret,i ʃ r e t,i ʃ r e t i,False,False
+iʃtijak,i ʃ t i j a k,i ʃ t i j a k ɯ,False,False
+iʃtinap,i ʃ t i n a p,i ʃ t i n a: b ɯ,True,False
+iʃtirak,i ʃ t i r a k,i ʃ t i r a: k ɯ,False,False
+iʤa:bet,i ʤ a: b e t,i ʤ a: b e t i,False,False
+iʤa:t,i ʤ a: t,i ʤ a: d ɯ,True,False
+iʤa:zet,i ʤ a: z e t,i ʤ a: z e t i,False,False
+iʤap,i ʤ a p,i ʤ a: b ɯ,True,False
+iʤat,i ʤ a t,i ʤ a: d ɯ,True,False
+iʤraat,i ʤ r a a t,i ʤ r a a t ɯ,False,False
+iʧ,i ʧ,i ʧ i,False,False
+iʧek,i ʧ e k,i ʧ e i,True,False
+iʧekapanɯk,i ʧ e k a p a n ɯ k,i ʧ e k a p a n ɯ ɯ,True,False
+iʧerik,i ʧ e r i k,i ʧ e r i i,True,False
+iʧerlek,i ʧ e r l e k,i ʧ e r l e i,True,False
+iʧevlilik,i ʧ e v l i l i k,i ʧ e v l i l i i,True,False
+iʧeʤek,i ʧ e ʤ e k,i ʧ e ʤ e i,True,False
+iʧgeʧit,i ʧ g e ʧ i t,i ʧ g e ʧ i t i,False,False
+iʧit,i ʧ i t,i ʧ i t i,False,False
+iʧkapak,i ʧ k a p a k,i ʧ k a p a ɯ,True,False
+iʧlik,i ʧ l i k,i ʧ l i i,True,False
+iʧtihad,i ʧ t i h a d,i ʧ t i h a: d ɯ,False,False
+iʧtihat,i ʧ t i h a t,i ʧ t i h a: d ɯ,True,False
+iʧtinap,i ʧ t i n a p,i ʧ t i n a: b ɯ,True,False
+ja:d,j a: d,j a: d ɯ,False,False
+jad,j a d,j a: d ɯ,False,False
+jahut,j a h u t,j a h u t u,False,False
+jajɯk,j a j ɯ k,j a j ɯ ɯ,True,False
+jak,j a k,j a k ɯ,False,False
+jakaʤak,j a k a ʤ a k,j a k a ʤ a ɯ,True,False
+jaklaʃɯk,j a k l a ʃ ɯ k,j a k l a ʃ ɯ ɯ,True,False
+jakɯnʤaʤɯk,j a k ɯ n ʤ a ʤ ɯ k,j a k ɯ n ʤ a ʤ ɯ ɯ,True,False
+jakɯt,j a k ɯ t,j a k ɯ t ɯ,False,False
+jakɯʃɯk,j a k ɯ ʃ ɯ k,j a k ɯ ʃ ɯ ɯ,True,False
+jalak,j a l a k,j a l a ɯ,True,False
+jalpak,j a l p a k,j a l p a ɯ,True,False
+jalɯtɯk,j a l ɯ t ɯ k,j a l ɯ t ɯ ɯ,True,False
+jamak,j a m a k,j a m a ɯ,True,False
+jamaʧ,j a m a ʧ,j a m a ʤ ɯ,True,False
+jamuk,j a m u k,j a m u u,True,False
+janak,j a n a k,j a n a ɯ,True,False
+janaʃɯk,j a n a ʃ ɯ k,j a n a ʃ ɯ ɯ,True,False
+jandɯk,j a n d ɯ k,j a n d ɯ ɯ,True,False
+janɯk,j a n ɯ k,j a n ɯ ɯ,True,False
+janɯt,j a n ɯ t,j a n ɯ t ɯ,False,False
+japalak,j a p a l a k,j a p a l a ɯ,True,False
+japmaʤɯk,j a p m a ʤ ɯ k,j a p m a ʤ ɯ ɯ,True,False
+japrak,j a p r a k,j a p r a ɯ,True,False
+japɯnʤak,j a p ɯ n ʤ a k,j a p ɯ n ʤ a ɯ,True,False
+japɯt,j a p ɯ t,j a p ɯ t ɯ,False,False
+jarak,j a r a k,j a r a ɯ,True,False
+jaraʃɯk,j a r a ʃ ɯ k,j a r a ʃ ɯ ɯ,True,False
+jarɯbuʧuk,j a r ɯ b u ʧ u k,j a r ɯ b u ʧ u k u,False,False
+jarɯk,j a r ɯ k,j a r ɯ ɯ,True,False
+jarɯʧap,j a r ɯ ʧ a p,j a r ɯ ʧ a p ɯ,False,False
+jasak,j a s a k,j a s a ɯ,True,False
+jastɯk,j a s t ɯ k,j a s t ɯ ɯ,True,False
+jat,j a t,j a t ɯ,False,False
+jatak,j a t a k,j a t a ɯ,True,False
+jatalak,j a t a l a k,j a t a l a ɯ,True,False
+jatɯk,j a t ɯ k,j a t ɯ ɯ,True,False
+javʃak,j a v ʃ a k,j a v ʃ a ɯ,True,False
+jazaʧ,j a z a ʧ,j a z a ʤ ɯ,True,False
+jazɯk,j a z ɯ k,j a z ɯ ɯ,True,False
+jaʃmak,j a ʃ m a k,j a ʃ m a ɯ,True,False
+jedek,j e d e k,j e d e i,True,False
+jek,j e k,j e k i,False,False
+jeknesak,j e k n e s a k,j e k n e s a ɯ,True,False
+jekrenk,j e k r e n k,j e k r e n g i,True,False
+jekvyʤut,j e k v y ʤ u t,j e k v y ʤ u d u,True,False
+jemek,j e m e k,j e m e i,True,False
+jemlik,j e m l i k,j e m l i i,True,False
+jengeʧ,j e n g e ʧ,j e n g e ʧ i,False,False
+jenik,j e n i k,j e n i i,True,False
+jenilik,j e n i l i k,j e n i l i i,True,False
+jenisømyrgeʤilik,j e n i s ø m y r g e ʤ i l i k,j e n i s ø m y r g e ʤ i l i i,True,False
+jerleʃik,j e r l e ʃ i k,j e r l e ʃ i i,True,False
+jetenek,j e t e n e k,j e t e n e i,True,False
+jezit,j e z i t,j e z i d i,True,False
+jiit,j i i t,j i i d i,True,False
+jijeʤek,j i j e ʤ e k,j i j e ʤ e i,True,False
+jitik,j i t i k,j i t i i,True,False
+jo:ruk,j o: r u k,j o: r u u,True,False
+jok,j o k,j o k u,False,False
+jokluk,j o k l u k,j o k l u u,True,False
+jolluk,j o l l u k,j o l l u u,True,False
+jourt,j o u r t,j o u r t u,False,False
+jumak,j u m a k,j u m a ɯ,True,False
+jumruajak,j u m r u a j a k,j u m r u a j a ɯ,True,False
+jumruk,j u m r u k,j u m r u u,True,False
+jumuk,j u m u k,j u m u u,True,False
+jumurʤak,j u m u r ʤ a k,j u m u r ʤ a ɯ,True,False
+jumuʃak,j u m u ʃ a k,j u m u ʃ a ɯ,True,False
+jurt,j u r t,j u r d u,True,False
+jusjuvarlak,j u s j u v a r l a k,j u s j u v a r l a ɯ,True,False
+jusufʧuk,j u s u f ʧ u k,j u s u f ʧ u u,True,False
+juvarlak,j u v a r l a k,j u v a r l a ɯ,True,False
+jyksek,j y k s e k,j y k s e i,True,False
+jyksyk,j y k s y k,j y k s y y,True,False
+jyrek,j y r e k,j y r e i,True,False
+jyryrlyk,j y r y r l y k,j y r y r l y y,True,False
+jyzgeʧ,j y z g e ʧ,j y z g e ʧ i,False,False
+jyzlylyk,j y z l y l y k,j y z l y l y y,True,False
+jyzyk,j y z y k,j y z y y,True,False
+jyʤelik,j y ʤ e l i k,j y ʤ e l i i,True,False
+jøk,j ø k,j ø k y,False,False
+jɯllɯk,j ɯ l l ɯ k,j ɯ l l ɯ ɯ,True,False
+jɯlɯk,j ɯ l ɯ k,j ɯ l ɯ ɯ,True,False
+jɯlɯʃɯk,j ɯ l ɯ ʃ ɯ k,j ɯ l ɯ ʃ ɯ ɯ,True,False
+jɯrtmaʧ,j ɯ r t m a ʧ,j ɯ r t m a ʤ ɯ,True,False
+jɯɯnak,j ɯ ɯ n a k,j ɯ ɯ n a ɯ,True,False
+ka:bilijet,k a: b i l i j e t,k a: b i l i j e t i,False,False
+kababulut,k a b a b u l u t,k a b a b u l u t u,False,False
+kabahat,k a b a h a t,k a b a h a t i,False,False
+kabak,k a b a k,k a b a ɯ,True,False
+kabakulak,k a b a k u l a k,k a b a k u l a ɯ,True,False
+kabalak,k a b a l a k,k a b a l a ɯ,True,False
+kabalɯk,k a b a l ɯ k,k a b a l ɯ ɯ,True,False
+kabarɯk,k a b a r ɯ k,k a b a r ɯ ɯ,True,False
+kabarʤɯk,k a b a r ʤ ɯ k,k a b a r ʤ ɯ ɯ,True,False
+kabuk,k a b u k,k a b u u,True,False
+kajak,k a j a k,k a j a ɯ,True,False
+kajaʧ,k a j a ʧ,k a j a ʤ ɯ,True,False
+kajdɯrak,k a j d ɯ r a k,k a j d ɯ r a ɯ,True,False
+kajnak,k a j n a k,k a j n a ɯ,True,False
+kajnaʃɯk,k a j n a ʃ ɯ k,k a j n a ʃ ɯ ɯ,True,False
+kajpak,k a j p a k,k a j p a ɯ,True,False
+kajɯk,k a j ɯ k,k a j ɯ ɯ,True,False
+kajɯp,k a j ɯ p,k a j ɯ b ɯ,True,False
+kajɯt,k a j ɯ t,k a j ɯ d ɯ,True,False
+kak,k a k,k a k ɯ,False,False
+kakɯrdak,k a k ɯ r d a k,k a k ɯ r d a ɯ,True,False
+kalabalɯk,k a l a b a l ɯ k,k a l a b a l ɯ ɯ,True,False
+kalafat,k a l a f a t,k a l a f a t ɯ,False,False
+kaldɯraʧ,k a l d ɯ r a ʧ,k a l d ɯ r a ʤ ɯ,True,False
+kaledoskop,k a l e d o s k o p,k a l e d o s k o p u,False,False
+kalk,k a l k,k a l k ɯ,False,False
+kalkɯk,k a l k ɯ k,k a l k ɯ ɯ,True,False
+kalp,k a l p,k a l b i,True,False
+kalpak,k a l p a k,k a l p a ɯ,True,False
+kaltak,k a l t a k,k a l t a ɯ,True,False
+kalɯp,k a l ɯ p,k a l ɯ b ɯ,True,False
+kalɯt,k a l ɯ t,k a l ɯ t ɯ,False,False
+kamarot,k a m a r o t,k a m a r o t u,False,False
+kamp,k a m p,k a m p ɯ,False,False
+kamɯʃʧɯk,k a m ɯ ʃ ʧ ɯ k,k a m ɯ ʃ ʧ ɯ ɯ,True,False
+kanaat,k a n a a t,k a n a a t i,False,False
+kanat,k a n a t,k a n a d ɯ,True,False
+kant,k a n t,k a n t ɯ,False,False
+kantat,k a n t a t,k a n t a t ɯ,False,False
+kanɯt,k a n ɯ t,k a n ɯ t ɯ,False,False
+kanʤɯk,k a n ʤ ɯ k,k a n ʤ ɯ ɯ,True,False
+kap,k a p,k a b ɯ,True,False
+kapak,k a p a k,k a p a ɯ,True,False
+kapanɯk,k a p a n ɯ k,k a p a n ɯ ɯ,True,False
+kapkaʤak,k a p k a ʤ a k,k a p k a ʤ a ɯ,True,False
+kapkaʧ,k a p k a ʧ,k a p k a ʤ ɯ,True,False
+kaput,k a p u t,k a p u t u,False,False
+kapʧɯk,k a p ʧ ɯ k,k a p ʧ ɯ ɯ,True,False
+kara:bet,k a r a: b e t,k a r a: b e t i,False,False
+kara:jip,k a r a: j i p,k a r a: j i b i,True,False
+karakulak,k a r a k u l a k,k a r a k u l a ɯ,True,False
+karalejlek,k a r a l e j l e k,k a r a l e j l e i,True,False
+karanlɯk,k a r a n l ɯ k,k a r a n l ɯ ɯ,True,False
+karmakarɯʃɯk,k a r m a k a r ɯ ʃ ɯ k,k a r m a k a r ɯ ʃ ɯ ɯ,True,False
+karnɯjarɯk,k a r n ɯ j a r ɯ k,k a r n ɯ j a r ɯ ɯ,True,False
+karpit,k a r p i t,k a r p i t i,False,False
+karsak,k a r s a k,k a r s a ɯ,True,False
+kart,k a r t,k a r t ɯ,False,False
+karɯnʤɯk,k a r ɯ n ʤ ɯ k,k a r ɯ n ʤ ɯ ɯ,True,False
+karɯʃtɯraʤak,k a r ɯ ʃ t ɯ r a ʤ a k,k a r ɯ ʃ t ɯ r a ʤ a ɯ,True,False
+karɯʃɯk,k a r ɯ ʃ ɯ k,k a r ɯ ʃ ɯ ɯ,True,False
+karʃɯlɯk,k a r ʃ ɯ l ɯ k,k a r ʃ ɯ l ɯ ɯ,True,False
+karʃɯt,k a r ʃ ɯ t,k a r ʃ ɯ t ɯ,False,False
+kasap,k a s a p,k a s a b ɯ,True,False
+kaset,k a s e t,k a s e t i,False,False
+kasket,k a s k e t,k a s k e t i,False,False
+kasnak,k a s n a k,k a s n a ɯ,True,False
+kast,k a s t,k a s t ɯ,False,False
+kastanjet,k a s t a n j e t,k a s t a n j e t i,False,False
+kasvet,k a s v e t,k a s v e t i,False,False
+kasɯk,k a s ɯ k,k a s ɯ ɯ,True,False
+kasɯnʧ,k a s ɯ n ʧ,k a s ɯ n ʤ ɯ,True,False
+kat,k a t,k a t ɯ,False,False
+katarakt,k a t a r a k t,k a t a r a k t ɯ,False,False
+katgyt,k a t g y t,k a t g y t y,False,False
+katijet,k a t i j e t,k a t i j e t i,False,False
+katillik,k a t i l l i k,k a t i l l i i,True,False
+katolik,k a t o l i k,k a t o l i i,True,False
+katɯk,k a t ɯ k,k a t ɯ ɯ,True,False
+katɯlɯk,k a t ɯ l ɯ k,k a t ɯ l ɯ ɯ,True,False
+katɯʃɯk,k a t ɯ ʃ ɯ k,k a t ɯ ʃ ɯ ɯ,True,False
+kauʧuk,k a u ʧ u k,k a u ʧ u u,True,False
+kavat,k a v a t,k a v a t ɯ,False,False
+kavraʧ,k a v r a ʧ,k a v r a ʧ ɯ,False,False
+kavruk,k a v r u k,k a v r u u,True,False
+kavuk,k a v u k,k a v u u,True,False
+kavʃak,k a v ʃ a k,k a v ʃ a ɯ,True,False
+kazanʧ,k a z a n ʧ,k a z a n ʤ ɯ,True,False
+kazemat,k a z e m a t,k a z e m a: t ɯ,False,False
+kazu:let,k a z u: l e t,k a z u: l e t i,False,False
+kazurat,k a z u r a t,k a z u r a t ɯ,False,False
+kazɯk,k a z ɯ k,k a z ɯ ɯ,True,False
+kaʃalot,k a ʃ a l o t,k a ʃ a l o t u,False,False
+kaʃɯk,k a ʃ ɯ k,k a ʃ ɯ ɯ,True,False
+kaʧ,k a ʧ,k a ʧ ɯ,False,False
+kaʧak,k a ʧ a k,k a ʧ a ɯ,True,False
+kaʧamak,k a ʧ a m a k,k a ʧ a m a ɯ,True,False
+kaʧgøʧ,k a ʧ g ø ʧ,k a ʧ g ø ʧ y,False,False
+kaʧɯk,k a ʧ ɯ k,k a ʧ ɯ ɯ,True,False
+kebap,k e b a p,k e b a b ɯ,True,False
+kefa:let,k e f a: l e t,k e f a: l e t i,False,False
+kefa:ret,k e f a: r e t,k e f a: r e t i,False,False
+keha:net,k e h a: n e t,k e h a: n e t i,False,False
+kejfijet,k e j f i j e t,k e j f i j e t i,False,False
+kejk,k e j k,k e j k i,False,False
+kekik,k e k i k,k e k i i,True,False
+keklik,k e k l i k,k e k l i i,True,False
+kelajnak,k e l a j n a k,k e l a j n a ɯ,True,False
+kelebek,k e l e b e k,k e l e b e i,True,False
+kelek,k e l e k,k e l e i,True,False
+kellik,k e l l i k,k e l l i i,True,False
+kelp,k e l p,k e l b i,True,False
+kemalist,k e m a l i s t,k e m a l i s t i,False,False
+kemanʤɯlɯk,k e m a n ʤ ɯ l ɯ k,k e m a n ʤ ɯ l ɯ ɯ,True,False
+kement,k e m e n t,k e m e n d i,True,False
+kemijet,k e m i j e t,k e m i j e t i,False,False
+kemik,k e m i k,k e m i i,True,False
+kemmijet,k e m m i j e t,k e m m i j e t i,False,False
+kenet,k e n e t,k e n e t i,False,False
+kent,k e n t,k e n t i,False,False
+kep,k e p,k e p i,False,False
+kepek,k e p e k,k e p e i,True,False
+kepenek,k e p e n e k,k e p e n e i,True,False
+kepenk,k e p e n k,k e p e n g i,True,False
+kepʧekulak,k e p ʧ e k u l a k,k e p ʧ e k u l a ɯ,True,False
+kera:het,k e r a: h e t,k e r a: h e t i,False,False
+kera:met,k e r a: m e t,k e r a: m e t i,False,False
+kerahat,k e r a h a t,k e r a h a t i,False,False
+keramik,k e r a m i k,k e r a m i i,True,False
+kerat,k e r a t,k e r a t ɯ,False,False
+kerevet,k e r e v e t,k e r e v e t i,False,False
+kerevit,k e r e v i t,k e r e v i d i,True,False
+kerpiʧ,k e r p i ʧ,k e r p i ʤ i,True,False
+kertik,k e r t i k,k e r t i i,True,False
+kesa:fet,k e s a: f e t,k e s a: f e t i,False,False
+kesenek,k e s e n e k,k e s e n e i,True,False
+kesik,k e s i k,k e s i i,True,False
+kesit,k e s i t,k e s i t i,False,False
+kesp,k e s p,k e s p i,False,False
+kesret,k e s r e t,k e s r e t i,False,False
+kesta:neʤik,k e s t a: n e ʤ i k,k e s t a: n e ʤ i i,True,False
+ket,k e t,k e t i,False,False
+kezzap,k e z z a p,k e z z a p ɯ,False,False
+keʃkek,k e ʃ k e k,k e ʃ k e k i,False,False
+keʧap,k e ʧ a p,k e ʧ a p ɯ,False,False
+kibrit,k i b r i t,k i b r i t i,False,False
+kifa:jet,k i f a: j e t,k i f a: j e t i,False,False
+kikirik,k i k i r i k,k i k i r i i,True,False
+kilit,k i l i t,k i l i d i,True,False
+kimdenlik,k i m d e n l i k,k i m d e n l i i,True,False
+kimseʤik,k i m s e ʤ i k,k i m s e ʤ i i,True,False
+kinematik,k i n e m a t i k,k i n e m a t i i,True,False
+kip,k i p,k i p i,False,False
+kiremit,k i r e m i t,k i r e m i d i,True,False
+kireʧ,k i r e ʧ,k i r e ʤ i,True,False
+kirpik,k i r p i k,k i r p i i,True,False
+kispet,k i s p e t,k i s p e t i,False,False
+kist,k i s t,k i s t i,False,False
+kitap,k i t a p,k i t a b ɯ,True,False
+kobalt,k o b a l t,k o b a l t ɯ,False,False
+kod,k o d,k o d u,False,False
+kojaʤak,k o j a ʤ a k,k o j a ʤ a ɯ,True,False
+kok,k o k,k o k u,False,False
+kokart,k o k a r t,k o k a r t ɯ,False,False
+koket,k o k e t,k o k e t i,False,False
+kokoreʧ,k o k o r e ʧ,k o k o r e ʧ i,False,False
+kokot,k o k o t,k o k o t u,False,False
+kolik,k o l i k,k o l i i,True,False
+kolluk,k o l l u k,k o l l u u,True,False
+koltuk,k o l t u k,k o l t u u,True,False
+komandit,k o m a n d i t,k o m a n d i t i,False,False
+komik,k o m i k,k o m i i,True,False
+komut,k o m u t,k o m u t u,False,False
+konjak,k o n j a k,k o n j a ɯ,True,False
+kont,k o n t,k o n t u,False,False
+kontak,k o n t a k,k o n t a ɯ,True,False
+kontluk,k o n t l u k,k o n t l u u,True,False
+kontrat,k o n t r a t,k o n t r a t ɯ,False,False
+kontɯrplʲak,k o n t ɯ r p lʲ a k,k o n t ɯ r p lʲ a ɯ,True,False
+konuk,k o n u k,k o n u u,True,False
+konut,k o n u t,k o n u t u,False,False
+konʧ,k o n ʧ,k o n ʤ u,True,False
+kopenhag,k o p e n h a g,k o p e n h a g ɯ,False,False
+kopuk,k o p u k,k o p u u,True,False
+kordiplomatik,k o r d i p l o m a t i k,k o r d i p l o m a t i i,True,False
+korint,k o r i n t,k o r i n t i,False,False
+korkak,k o r k a k,k o r k a ɯ,True,False
+kornet,k o r n e t,k o r n e t i,False,False
+kort,k o r t,k o r t u,False,False
+korvet,k o r v e t,k o r v e t i,False,False
+kostak,k o s t a k,k o s t a ɯ,True,False
+kot,k o t,k o t u,False,False
+kotlet,k o t l e t,k o t l e t i,False,False
+kovuk,k o v u k,k o v u u,True,False
+kozalak,k o z a l a k,k o z a l a ɯ,True,False
+kozmetik,k o z m e t i k,k o z m e t i i,True,False
+koʧ,k o ʧ,k o ʧ u,False,False
+kroket,k r o k e t,k r o k e t i,False,False
+kudret,k u d r e t,k u d r e t i,False,False
+kuintet,k u i n t e t,k u i n t e t i,False,False
+kujruk,k u j r u k,k u j r u u,True,False
+kujudat,k u j u d a t,k u j u d a: d ɯ,True,False
+kujut,k u j u t,k u j u d u,True,False
+kukuʧ,k u k u ʧ,k u k u ʧ u,False,False
+kulak,k u l a k,k u l a k ɯ,False,False
+kulaʧ,k u l a ʧ,k u l a ʤ ɯ,True,False
+kulluk,k u l l u k,k u l l u u,True,False
+kulunʧ,k u l u n ʧ,k u l u n ʤ u,True,False
+kulyp,k u l y p,k u l y b y,True,False
+kundak,k u n d a k,k u n d a ɯ,True,False
+kunt,k u n t,k u n t u,False,False
+kup,k u p,k u p u,False,False
+kurak,k u r a k,k u r a ɯ,True,False
+kurb,k u r b,k u r b u,False,False
+kurba:ʤɯk,k u r b a: ʤ ɯ k,k u r b a: ʤ ɯ k ɯ,False,False
+kursak,k u r s a k,k u r s a ɯ,True,False
+kurt,k u r t,k u r d u,True,False
+kuruluk,k u r u l u k,k u r u l u u,True,False
+kurut,k u r u t,k u r u t u,False,False
+kusmuk,k u s m u k,k u s m u u,True,False
+kutup,k u t u p,k u t b u,True,False
+kuvartet,k u v a r t e t,k u v a r t e t i,False,False
+kuvejt,k u v e j t,k u v e j t i,False,False
+kuvvet,k u v v e t,k u v v e t i,False,False
+kuzuʤuk,k u z u ʤ u k,k u z u ʤ u u,True,False
+kuʃak,k u ʃ a k,k u ʃ a ɯ,True,False
+kuʃanɯk,k u ʃ a n ɯ k,k u ʃ a n ɯ ɯ,True,False
+kuʃet,k u ʃ e t,k u ʃ e t i,False,False
+kuʤak,k u ʤ a k,k u ʤ a ɯ,True,False
+kybik,k y b i k,k y b i i,True,False
+kykyrt,k y k y r t,k y k y r t y,False,False
+kylfet,k y l f e t,k y l f e t i,False,False
+kylot,k y l o t,k y l o t u,False,False
+kylt,k y l t,k y l t y,False,False
+kymbet,k y m b e t,k y m b e t i,False,False
+kymebulut,k y m e b u l u t,k y m e b u l u t u,False,False
+kynk,k y n k,k y n k y,False,False
+kyp,k y p,k y b y,True,False
+kyrek,k y r e k,k y r e i,True,False
+kyrk,k y r k,k y r k y,False,False
+kyrt,k y r t,k y r d y,True,False
+kyskytyk,k y s k y t y k,k y s k y t y y,True,False
+kyttedek,k y t t e d e k,k y t t e d e i,True,False
+kytyk,k y t y k,k y t y y,True,False
+kytyp,k y t y p,k y t y b y,True,False
+kyvet,k y v e t,k y v e t i,False,False
+kyʃat,k y ʃ a t,k y ʃ a d ɯ,True,False
+kyʧyk,k y ʧ y k,k y ʧ y y,True,False
+kyʧyʤyk,k y ʧ y ʤ y k,k y ʧ y ʤ y y,True,False
+køk,k ø k,k ø k y,False,False
+køpek,k ø p e k,k ø p e i,True,False
+køpryʤyk,k ø p r y ʤ y k,k ø p r y ʤ y y,True,False
+køpyk,k ø p y k,k ø p y y,True,False
+kørpeʤik,k ø r p e ʤ i k,k ø r p e ʤ i i,True,False
+køstebek,k ø s t e b e k,k ø s t e b e i,True,False
+køstek,k ø s t e k,k ø s t e i,True,False
+køʃebent,k ø ʃ e b e n t,k ø ʃ e b e n t i,False,False
+køʧek,k ø ʧ e k,k ø ʧ e i,True,False
+kɯja:fet,k ɯ j a: f e t,k ɯ j a: f e t i,False,False
+kɯja:met,k ɯ j a: m e t,k ɯ j a: m e t i,False,False
+kɯjak,k ɯ j a k,k ɯ j a ɯ,True,False
+kɯjmet,k ɯ j m e t,k ɯ j m e t i,False,False
+kɯjmɯk,k ɯ j m ɯ k,k ɯ j m ɯ ɯ,True,False
+kɯjɯk,k ɯ j ɯ k,k ɯ j ɯ ɯ,True,False
+kɯkɯrdak,k ɯ k ɯ r d a k,k ɯ k ɯ r d a ɯ,True,False
+kɯlasik,k ɯ l a s i k,k ɯ l a s i i,True,False
+kɯlik,k ɯ l i k,k ɯ l i i,True,False
+kɯlinik,k ɯ l i n i k,k ɯ l i n i i,True,False
+kɯliring,k ɯ l i r i n g,k ɯ l i r i n g i,False,False
+kɯlkujruk,k ɯ l k u j r u k,k ɯ l k u j r u u,True,False
+kɯlɯbɯk,k ɯ l ɯ b ɯ k,k ɯ l ɯ b ɯ ɯ,True,False
+kɯlɯk,k ɯ l ɯ k,k ɯ l ɯ ɯ,True,False
+kɯlɯʧ,k ɯ l ɯ ʧ,k ɯ l ɯ ʤ ɯ,True,False
+kɯlʧɯk,k ɯ l ʧ ɯ k,k ɯ l ʧ ɯ ɯ,True,False
+kɯlʲarnet,k ɯ lʲ a r n e t,k ɯ lʲ a r n e t i,False,False
+kɯnnap,k ɯ n n a p,k ɯ n n a p ɯ,False,False
+kɯra:t,k ɯ r a: t,k ɯ r a: t ɯ,False,False
+kɯraft,k ɯ r a f t,k ɯ r a f t ɯ,False,False
+kɯramp,k ɯ r a m p,k ɯ r a m p ɯ,False,False
+kɯrank,k ɯ r a n k,k ɯ r a n k ɯ,False,False
+kɯrat,k ɯ r a t,k ɯ r a t ɯ,False,False
+kɯravat,k ɯ r a v a t,k ɯ r a v a t ɯ,False,False
+kɯraʤak,k ɯ r a ʤ a k,k ɯ r a ʤ a ɯ,True,False
+kɯrbaʧ,k ɯ r b a ʧ,k ɯ r b a ʤ ɯ,True,False
+kɯrep,k ɯ r e p,k ɯ r e p i,False,False
+kɯriket,k ɯ r i k e t,k ɯ r i k e t i,False,False
+kɯrk,k ɯ r k,k ɯ r k ɯ,False,False
+kɯrlangɯʧ,k ɯ r l a n g ɯ ʧ,k ɯ r l a n g ɯ ʤ ɯ,True,False
+kɯrlɯk,k ɯ r l ɯ k,k ɯ r l ɯ ɯ,True,False
+kɯrpɯk,k ɯ r p ɯ k,k ɯ r p ɯ ɯ,True,False
+kɯrɯlaʤak,k ɯ r ɯ l a ʤ a k,k ɯ r ɯ l a ʤ a ɯ,True,False
+kɯrɯʃɯk,k ɯ r ɯ ʃ ɯ k,k ɯ r ɯ ʃ ɯ ɯ,True,False
+kɯskanʧ,k ɯ s k a n ʧ,k ɯ s k a n ʤ ɯ,True,False
+kɯskaʧ,k ɯ s k a ʧ,k ɯ s k a ʤ ɯ,True,False
+kɯskɯvrak,k ɯ s k ɯ v r a k,k ɯ s k ɯ v r a ɯ,True,False
+kɯsmet,k ɯ s m e t,k ɯ s m e t i,False,False
+kɯsrak,k ɯ s r a k,k ɯ s r a ɯ,True,False
+kɯstak,k ɯ s t a k,k ɯ s t a ɯ,True,False
+kɯsɯk,k ɯ s ɯ k,k ɯ s ɯ ɯ,True,False
+kɯsɯt,k ɯ s ɯ t,k ɯ s ɯ t ɯ,False,False
+kɯt,k ɯ t,k ɯ t ɯ,False,False
+kɯtkʲanaat,k ɯ t kʲ a n a a t,k ɯ t kʲ a n a a t i,False,False
+kɯtlɯk,k ɯ t l ɯ k,k ɯ t l ɯ ɯ,True,False
+kɯtɯk,k ɯ t ɯ k,k ɯ t ɯ ɯ,True,False
+kɯvanʧ,k ɯ v a n ʧ,k ɯ v a n ʤ ɯ,True,False
+kɯvrak,k ɯ v r a k,k ɯ v r a ɯ,True,False
+kɯvrɯk,k ɯ v r ɯ k,k ɯ v r ɯ ɯ,True,False
+kɯzak,k ɯ z a k,k ɯ z a ɯ,True,False
+kɯzaklɯk,k ɯ z a k l ɯ k,k ɯ z a k l ɯ ɯ,True,False
+kɯzalak,k ɯ z a l a k,k ɯ z a l a ɯ,True,False
+kɯzamɯk,k ɯ z a m ɯ k,k ɯ z a m ɯ ɯ,True,False
+kɯzɯʃɯk,k ɯ z ɯ ʃ ɯ k,k ɯ z ɯ ʃ ɯ ɯ,True,False
+kɯʃt,k ɯ ʃ t,k ɯ ʃ t ɯ,False,False
+kɯʧ,k ɯ ʧ,k ɯ ʧ ɯ,False,False
+kʲa:tip,kʲ a: t i p,kʲ a: t i b i,True,False
+kʲa:ɯt,kʲ a: ɯ t,kʲ a: ɯ d ɯ,True,False
+kʲab,kʲ a b,kʲ a: b ɯ,False,False
+kʲatip,kʲ a t i p,kʲ a t i b i,True,False
+kʲaɯt,kʲ a ɯ t,kʲ a ɯ d ɯ,True,False
+la:net,l a: n e t,l a: n e t i,False,False
+labirent,l a b i r e n t,l a b i r e n t i,False,False
+laborant,l a b o r a n t,l a b o r a n t ɯ,False,False
+langɯrt,l a n g ɯ r t,l a n g ɯ r t ɯ,False,False
+leb,l e b,l e b i,False,False
+leba:lep,l e b a: l e p,l e b a: l e b i,True,False
+lejlʲak,l e j lʲ a k,l e j lʲ a ɯ,True,False
+lep,l e p,l e b i,True,False
+leta:fet,l e t a: f e t,l e t a: f e t i,False,False
+levent,l e v e n t,l e v e n d i,True,False
+levrek,l e v r e k,l e v r e i,True,False
+lezzet,l e z z e t,l e z z e t i,False,False
+lig,l i g,l i g i,False,False
+lija:kat,l i j a: k a t,l i j a: k a t ɯ,False,False
+limit,l i m i t,l i m i t i,False,False
+linguist,l i n g u i s t,l i n g u i s t i,False,False
+linjit,l i n j i t,l i n j i d i,True,False
+link,l i n k,l i n k i,False,False
+linʧ,l i n ʧ,l i n ʧ i,False,False
+liret,l i r e t,l i r e t i,False,False
+lirik,l i r i k,l i r i k i,False,False
+lobut,l o b u t,l o b u t u,False,False
+lokavt,l o k a v t,l o k a v t ɯ,False,False
+lop,l o p,l o p u,False,False
+loppadak,l o p p a d a k,l o p p a d a ɯ,True,False
+lopʧuk,l o p ʧ u k,l o p ʧ u u,True,False
+lord,l o r d,l o r d u,False,False
+loʒistik,l o ʒ i s t i k,l o ʒ i s t i i,True,False
+lup,l u p,l u p u,False,False
+lygʲat,l y gʲ a t,l y gʲ a t ɯ,False,False
+lyp,l y p,l y p y,False,False
+lyzu:ʤet,l y z u: ʤ e t,l y z u: ʤ e t i,False,False
+løkopɯlast,l ø k o p ɯ l a s t,l ø k o p ɯ l a s t ɯ,False,False
+lʲa:jɯk,lʲ a: j ɯ k,lʲ a: j ɯ ɯ,True,False
+lʲa:kajt,lʲ a: k a j t,lʲ a: k a j d ɯ,True,False
+lʲa:net,lʲ a: n e t,lʲ a: n e t i,False,False
+lʲa:ʤivert,lʲ a: ʤ i v e r t,lʲ a: ʤ i v e r d i,True,False
+lʲabirent,lʲ a b i r e n t,lʲ a b i r e n t i,False,False
+lʲaik,lʲ a i k,lʲ a i k i,False,False
+lʲajik,lʲ a j i k,lʲ a j i k i,False,False
+lʲak,lʲ a k,lʲ a k ɯ,False,False
+lʲakap,lʲ a k a p,lʲ a k a: b ɯ,True,False
+lʲaklʲak,lʲ a k lʲ a k,lʲ a k lʲ a ɯ,True,False
+lʲappadak,lʲ a p p a d a k,lʲ a p p a d a ɯ,True,False
+lʲarenʒit,lʲ a r e n ʒ i t,lʲ a r e n ʒ i t i,False,False
+lʲastik,lʲ a s t i k,lʲ a s t i i,True,False
+lʲaʤivert,lʲ a ʤ i v e r t,lʲ a ʤ i v e r t i,False,False
+lʲubijat,lʲ u b i j a t,lʲ u b i j a t ɯ,False,False
+lʲugat,lʲ u g a t,lʲ u g a t ɯ,False,False
+lʲut,lʲ u t,lʲ u t u,False,False
+ma:ba:jit,m a: b a: j i t,m a: b a: j i d i,True,False
+ma:bat,m a: b a t,m a: b a: d ɯ,True,False
+ma:fevk,m a: f e v k,m a: f e v k i,False,False
+ma:firet,m a: f i r e t,m a: f i r e t i,False,False
+ma:hijet,m a: h i j e t,m a: h i j e t i,False,False
+ma:lijet,m a: l i j e t,m a: l i j e t i,False,False
+ma:lʲu:mat,m a: lʲ u: m a t,m a: lʲ u: m a t ɯ,False,False
+ma:lʲubijet,m a: lʲ u b i j e t,m a: lʲ u b i j e t i,False,False
+ma:lʲumat,m a: lʲ u m a t,m a: lʲ u m a: t ɯ,False,False
+ma:lʲumijet,m a: lʲ u m i j e t,m a: lʲ u m i j e t i,False,False
+ma:lʲup,m a: lʲ u p,m a: lʲ u b u,True,False
+ma:melek,m a: m e l e k,m a: m e l e i,True,False
+ma:rɯp,m a: r ɯ p,m a: r ɯ b ɯ,True,False
+ma:zeret,m a: z e r e t,m a: z e r e t i,False,False
+ma:ʃuk,m a: ʃ u k,m a: ʃ u u,True,False
+mabut,m a b u t,m a b u d u,True,False
+madik,m a d i k,m a d i i,True,False
+maha:ret,m a h a: r e t,m a h a: r e t i,False,False
+mahfijet,m a h f i j e t,m a h f i j e t i,False,False
+mahlʲuk,m a h lʲ u k,m a h lʲ u u,True,False
+mahlʲut,m a h lʲ u t,m a h lʲ u t u,False,False
+mahrek,m a h r e k,m a h r e k i,False,False
+mahreʧ,m a h r e ʧ,m a h r e ʤ i,True,False
+mahruk,m a h r u k,m a h r u u,True,False
+mahrut,m a h r u t,m a h r u t u,False,False
+mahsup,m a h s u p,m a h s u b u,True,False
+mahʤup,m a h ʤ u p,m a h ʤ u b u,True,False
+mahʧu:bijet,m a h ʧ u: b i j e t,m a h ʧ u: b i j e t i,False,False
+maijet,m a i j e t,m a i j e t i,False,False
+maiʃet,m a i ʃ e t,m a i ʃ e t i,False,False
+majtap,m a j t a p,m a j t a b ɯ,True,False
+maket,m a k e t,m a k e t i,False,False
+makinist,m a k i n i s t,m a k i n i s t i,False,False
+maksat,m a k s a t,m a k s a d ɯ,True,False
+maksut,m a k s u t,m a k s u d u,True,False
+malazgirt,m a l a z g i r t,m a l a z g i r t i,False,False
+malperest,m a l p e r e s t,m a l p e r e s t i,False,False
+malt,m a l t,m a l t ɯ,False,False
+mamut,m a m u t,m a m u t u,False,False
+manjetik,m a n j e t i k,m a n j e t i i,True,False
+mansub,m a n s u b,m a n s u b u,False,False
+mansɯp,m a n s ɯ p,m a n s ɯ b ɯ,True,False
+mantɯk,m a n t ɯ k,m a n t ɯ ɯ,True,False
+manʤɯnɯk,m a n ʤ ɯ n ɯ k,m a n ʤ ɯ n ɯ ɯ,True,False
+margarit,m a r g a r i t,m a r g a r i t i,False,False
+marifet,m a r i f e t,m a r i f e t i,False,False
+mark,m a r k,m a r k ɯ,False,False
+marmelat,m a r m e l a t,m a r m e l a d ɯ,True,False
+marsɯk,m a r s ɯ k,m a r s ɯ ɯ,True,False
+mart,m a r t,m a r t ɯ,False,False
+mask,m a s k,m a s k ɯ,False,False
+maskot,m a s k o t,m a s k o t u,False,False
+maslahat,m a s l a h a t,m a s l a h a t ɯ,False,False
+mat,m a t,m a t ɯ,False,False
+matematik,m a t e m a t i k,m a t e m a t i i,True,False
+materjalist,m a t e r j a l i s t,m a t e r j a l i s t i,False,False
+matlup,m a t l u p,m a t l u b u,True,False
+matrak,m a t r a k,m a t r a ɯ,True,False
+mazarrat,m a z a r r a t,m a z a r r a t ɯ,False,False
+mazbut,m a z b u t,m a z b u t u,False,False
+mazot,m a z o t,m a z o t u,False,False
+maʃatlɯk,m a ʃ a t l ɯ k,m a ʃ a t l ɯ ɯ,True,False
+maʃrɯk,m a ʃ r ɯ k,m a ʃ r ɯ ɯ,True,False
+maʧ,m a ʧ,m a ʧ ɯ,False,False
+med,m e d,m e d i,False,False
+meha:bet,m e h a: b e t,m e h a: b e t i,False,False
+mehanik mihanik,m e h a n i k m i h a n i k,m e h a n i k i,False,False
+mehenk,m e h e n k,m e h e n k i,False,False
+mehmetʧik,m e h m e t ʧ i k,m e h m e t ʧ i i,True,False
+mehtap,m e h t a p,m e h t a b ɯ,True,False
+mejmenet,m e j m e n e t,m e j m e n e t i,False,False
+mek,m e k,m e k i,False,False
+mekanik,m e k a n i k,m e k a n i i,True,False
+mekik,m e k i k,m e k i i,True,False
+mektep,m e k t e p,m e k t e b i,True,False
+mektup,m e k t u p,m e k t u b u,True,False
+mela:net,m e l a: n e t,m e l a: n e t i,False,False
+melbusat,m e l b u s a t,m e l b u s a: t ɯ,False,False
+melek,m e l e k,m e l e i,True,False
+melekʲat,m e l e kʲ a t,m e l e kʲ a: t ɯ,False,False
+mema:lik,m e m a: l i k,m e m a: l i i,True,False
+memat,m e m a t,m e m a: t ɯ,False,False
+memleket,m e m l e k e t,m e m l e k e t i,False,False
+mena:kip,m e n a: k i p,m e n a: k i b i,True,False
+mendirek,m e n d i r e k,m e n d i r e i,True,False
+menenʒit,m e n e n ʒ i t,m e n e n ʒ i t i,False,False
+menfaat,m e n f a a t,m e n f a a t i,False,False
+menkubijet,m e n k u b i j e t,m e n k u b i j e t i,False,False
+menkup,m e n k u p,m e n k u b u,True,False
+mensubijet,m e n s u b i j e t,m e n s u b i j e t i,False,False
+mensup,m e n s u p,m e n s u b u,True,False
+mensuʤat,m e n s u ʤ a t,m e n s u ʤ a: t ɯ,False,False
+mera:kip,m e r a: k i p,m e r a: k i b i,True,False
+mera:lɯk,m e r a: l ɯ k,m e r a: l ɯ ɯ,True,False
+mera:tip,m e r a: t i p,m e r a: t i b i,True,False
+merak,m e r a k,m e r a: k ɯ,False,False
+meret,m e r e t,m e r e t i,False,False
+merha:met,m e r h a: m e t,m e r h a: m e t i,False,False
+merijet,m e r i j e t,m e r i j e t i,False,False
+merkep,m e r k e p,m e r k e b i,True,False
+mertek,m e r t e k,m e r t e i,True,False
+merʤek,m e r ʤ e k,m e r ʤ e i,True,False
+mesa:lik,m e s a: l i k,m e s a: l i i,True,False
+mesa:mat,m e s a: m a t,m e s a: m a: t ɯ,False,False
+meserret,m e s e r r e t,m e s e r r e t i,False,False
+meskenet,m e s k e n e t,m e s k e n e t i,False,False
+meskʲut,m e s kʲ u t,m e s kʲ u t u,False,False
+meslek,m e s l e k,m e s l e i,True,False
+mesnet,m e s n e t,m e s n e d i,True,False
+mest,m e s t,m e s t i,False,False
+mesʤit,m e s ʤ i t,m e s ʤ i d i,True,False
+meta:lip,m e t a: l i p,m e t a: l i b i,True,False
+meta:net,m e t a: n e t,m e t a: n e t i,False,False
+metamorfik,m e t a m o r f i k,m e t a m o r f i i,True,False
+metelik,m e t e l i k,m e t e l i i,True,False
+metod,m e t o d,m e t o d u,False,False
+metrik,m e t r i k,m e t r i i,True,False
+metruk,m e t r u k,m e t r u u,True,False
+mevait,m e v a i t,m e v a i t i,False,False
+mevat,m e v a t,m e v a: d ɯ,True,False
+mevkut,m e v k u t,m e v k u t u,False,False
+mevlʲut,m e v lʲ u t,m e v lʲ u d u,True,False
+mevsuk,m e v s u k,m e v s u u,True,False
+mevt,m e v t,m e v t i,False,False
+mevʤudat,m e v ʤ u d a t,m e v ʤ u d a: t ɯ,False,False
+mevʤut,m e v ʤ u t,m e v ʤ u t u,False,False
+mezellet,m e z e l l e t,m e z e l l e t i,False,False
+mezgit,m e z g i t,m e z g i t i,False,False
+mezhep,m e z h e p,m e z h e b i,True,False
+mezijet,m e z i j e t,m e z i j e t i,False,False
+mezʤ,m e z ʤ,m e z ʤ i,False,False
+meʃakkʲat,m e ʃ a k kʲ a t,m e ʃ a k kʲ a t i,False,False
+meʃhut,m e ʃ h u t,m e ʃ h u t u,False,False
+meʃk,m e ʃ k,m e ʃ k i,False,False
+meʃkʲuk,m e ʃ kʲ u k,m e ʃ kʲ u k u,False,False
+meʃrep,m e ʃ r e p,m e ʃ r e b i,True,False
+meʃrubat,m e ʃ r u b a t,m e ʃ r u b a: t ɯ,False,False
+meʃruhat,m e ʃ r u h a t,m e ʃ r u h a t ɯ,False,False
+meʃveret,m e ʃ v e r e t,m e ʃ v e r e t i,False,False
+meʤit,m e ʤ i t,m e ʤ i d i,True,False
+meʤlup,m e ʤ l u p,m e ʤ l u b u,True,False
+meʤzup,m e ʤ z u p,m e ʤ z u b u,True,False
+meʧ,m e ʧ,m e ʧ i,False,False
+mi:lʲat,m i: lʲ a t,m i: lʲ a d ɯ,True,False
+miat,m i a t,m i a d ɯ,True,False
+mihenk,m i h e n k,m i h e n g i,True,False
+mihnet,m i h n e t,m i h n e t i,False,False
+mihrak,m i h r a k,m i h r a: k ɯ,False,False
+mihrap,m i h r a p,m i h r a: b ɯ,True,False
+mijat,m i j a t,m i j a: d ɯ,True,False
+mijop,m i j o p,m i j o b u,True,False
+mikrop,m i k r o p,m i k r o b u,True,False
+mikʲap,m i kʲ a p,m i kʲ a b ɯ,True,False
+millet,m i l l e t,m i l l e t i,False,False
+mimik,m i m i k,m i m i i,True,False
+minakop,m i n a k o p,m i n a k o b u,True,False
+miniʤik,m i n i ʤ i k,m i n i ʤ i i,True,False
+mink,m i n k,m i n k i,False,False
+minna:ʤɯk,m i n n a: ʤ ɯ k,m i n n a: ʤ ɯ ɯ,True,False
+minnet,m i n n e t,m i n n e t i,False,False
+misak,m i s a k,m i s a: k ɯ,False,False
+misket,m i s k e t,m i s k e t i,False,False
+mistik,m i s t i k,m i s t i i,True,False
+miting,m i t i n g,m i t i n g i,False,False
+mizaʧ,m i z a ʧ,m i z a: ʤ ɯ,True,False
+mokamp,m o k a m p,m o k a m p ɯ,False,False
+moment,m o m e n t,m o m e n t i,False,False
+mongoloit,m o n g o l o i t,m o n g o l o i t i,False,False
+monobɯlok,m o n o b ɯ l o k,m o n o b ɯ l o k u,False,False
+morg,m o r g,m o r g u,False,False
+moruk,m o r u k,m o r u u,True,False
+motopomp,m o t o p o m p,m o t o p o m p u,False,False
+mozaik,m o z a i k,m o z a i i,True,False
+mozalak,m o z a l a k,m o z a l a ɯ,True,False
+mu:lʲak,m u: lʲ a k,m u: lʲ a ɯ,True,False
+mu:tat,m u: t a t,m u: t a: d ɯ,True,False
+mu:tekit,m u: t e k i t,m u: t e k i d i,True,False
+mu:temet,m u: t e m e t,m u: t e m e d i,True,False
+mu:zip,m u: z i p,m u: z i b i,True,False
+mu:ʤip,m u: ʤ i p,m u: ʤ i b i,True,False
+mu:ʤit,m u: ʤ i t,m u: ʤ i d i,True,False
+mua:tap,m u a: t a p,m u a: t a b ɯ,True,False
+muabbet,m u a b b e t,m u a b b e t i,False,False
+muaffak,m u a f f a k,m u a f f a ɯ,True,False
+muafɯk,m u a f ɯ k,m u a f ɯ ɯ,True,False
+muahhit,m u a h h i t,m u a h h i t i,False,False
+muakkip,m u a k k i p,m u a k k i b i,True,False
+muakkʲat,m u a k kʲ a t,m u a k kʲ a t i,False,False
+muallʲak,m u a l lʲ a k,m u a l lʲ a k ɯ,False,False
+mualʲlʲak,m u a lʲ lʲ a k,m u a lʲ lʲ a ɯ,True,False
+muamelat,m u a m e l a t,m u a m e l a: t ɯ,False,False
+muannit,m u a n n i t,m u a n n i d i,True,False
+muasip,m u a s i p,m u a s i b i,True,False
+muavenet,m u a v e n e t,m u a v e n e t i,False,False
+muazzep,m u a z z e p,m u a z z e b i,True,False
+muaʃeret,m u a ʃ e r e t,m u a ʃ e r e t i,False,False
+mugajeret,m u g a j e r e t,m u g a j e r e t i,False,False
+muha:sebat,m u h a: s e b a t,m u h a: s e b a t ɯ,False,False
+muha:sip,m u h a: s i p,m u h a: s i b i,True,False
+muha:ʤeret,m u h a: ʤ e r e t,m u h a: ʤ e r e t i,False,False
+muhakkak,m u h a k k a k,m u h a k k a ɯ,True,False
+muhalefet,m u h a l e f e t,m u h a l e f e t i,False,False
+muhammet,m u h a m m e t,m u h a m m e d i,True,False
+muharrik,m u h a r r i k,m u h a r r i k i,False,False
+muhatap,m u h a t a p,m u a t a b ɯ,True,False
+muhik,m u h i k,m u h i k i,False,False
+muhip,m u h i p,m u h i b i,True,False
+muhit,m u h i t,m u h i t i,False,False
+muhrik,m u h r i k,m u h r i i,True,False
+muhrip,m u h r i p,m u h r i b i,True,False
+muhtaʧ,m u h t a ʧ,m u h t a: ʤ ɯ,True,False
+muhtelit,m u h t e l i t,m u h t e l i t i,False,False
+muka:vemet,m u k a: v e m e t,m u k a: v e m e t i,False,False
+mukajjet,m u k a j j e t,m u k a j j e d i,True,False
+mukajjit,m u k a j j i t,m u k a j j i d i,True,False
+mukallit,m u k a l l i t,m u k a l l i d i,True,False
+muktesit,m u k t e s i t,m u k t e s i d i,True,False
+munkalip,m u n k a l i p,m u n k a l i b i,True,False
+murat,m u r a t,m u r a: d ɯ,True,False
+musa:hip,m u s a: h i p,m u s a: h i b i,True,False
+musaddak,m u s a d d a k,m u s a d d a ɯ,True,False
+musallat,m u s a l l a t,m u s a l l a t ɯ,False,False
+musluk,m u s l u k,m u s l u u,True,False
+muta:lebat,m u t a: l e b a t,m u t a: l e b a: t ɯ,False,False
+mutaassɯp,m u t a a s s ɯ p,m u t a a s s ɯ b ɯ,True,False
+mutabakat,m u t a b a k a t,m u t a b a k a t ɯ,False,False
+mutavaat,m u t a v a a t,m u t a v a a t ɯ,False,False
+mutavassɯt,m u t a v a s s ɯ t,m u t a v a s s ɯ t ɯ,False,False
+mute:met,m u t e: m e t,m u t e m e d i,True,False
+mutekit,m u t e k i t,m u t e k i d i,True,False
+mutfak,m u t f a k,m u t f a ɯ,True,False
+mutlak,m u t l a k,m u t l a ɯ,True,False
+muvafakat,m u v a f a k a t,m u a: f a k a t ɯ,False,False
+muzdarip,m u z d a r i p,m u z d a r i b i,True,False
+muʒik,m u ʒ i k,m u ʒ i i,True,False
+myba:jenet,m y b a: j e n e t,m y b a: j e n e t i,False,False
+myba:rek,m y b a: r e k,m y b a: r e i,True,False
+myddet,m y d d e t,m y d d e t i,False,False
+mydebdeb,m y d e b d e b,m y d e b d e b i,False,False
+mydekkik,m y d e k k i k,m y d e k k i k i,False,False
+mydevvenat,m y d e v v e n a t,m y d e v v e n a: t ɯ,False,False
+mydrik,m y d r i k,m y d r i i,True,False
+myebbed,m y e b b e d,m y e b b e d i,False,False
+myebbet,m y e b b e t,m y e b b e t i,False,False
+myeddep,m y e d d e p,m y e d d e b i,True,False
+myejjet,m y e j j e t,m y e j j e t i,False,False
+myejjiʧ,m y e j j i ʧ,m y e j j i ʤ i,True,False
+myfredat,m y f r e d a t,m y f r e d a: t ɯ,False,False
+myfrit,m y f r i t,m y f r i t i,False,False
+myfsit,m y f s i t,m y f s i d i,True,False
+myhejjiʧ,m y h e j j i ʧ,m y h e j j i ʧ i,False,False
+myhlet,m y h l e t,m y h l e t i,False,False
+mykejjifat,m y k e j j i f a t,m y k e j j i f a: t ɯ,False,False
+myktesebat,m y k t e s e b a t,m y k t e s e b a: t ɯ,False,False
+myktesep,m y k t e s e p,m y k t e s e b i,True,False
+mykʲafat,m y kʲ a f a t,m y kʲ a: f a: t ɯ,False,False
+myla:jemet,m y l a: j e m e t,m y l a: j e m e t i,False,False
+mylhak,m y l h a k,m y l h a k ɯ,False,False
+mylk,m y l k,m y l k y,False,False
+myltefit,m y l t e f i t,m y l t e f i t i,False,False
+mylʲakat,m y lʲ a k a t,m y lʲ a k a: t ɯ,False,False
+myma:naat,m y m a: n a a t,m y m a: n a a t ɯ,False,False
+mymbit,m y m b i t,m y m b i t i,False,False
+myna:feret,m y n a: f e r e t,m y n a: f e r e t i,False,False
+myna:fɯk,m y n a: f ɯ k,m y n a: f ɯ ɯ,True,False
+myna:kalat,m y n a: k a l a t,m y n a: k a l a t ɯ,False,False
+myna:sebat,m y n a: s e b a t,m y n a: s e b a: t ɯ,False,False
+myna:sebet,m y n a: s e b e t,m y n a: s e b e t i,False,False
+myna:sip,m y n a: s i p,m y n a: s i b i,True,False
+mynakit,m y n a k i t,m y n a k i d i,True,False
+mynasip,m y n a s i p,m y n a s i b i,True,False
+mynaʤat,m y n a ʤ a t,m y n a ʤ a: t ɯ,False,False
+mynbit,m y n b i t,m y n b i t i,False,False
+myndemiʧ,m y n d e m i ʧ,m y n d e m i ʧ i,False,False
+mynderiʧ,m y n d e r i ʧ,m y n d e r i ʧ i,False,False
+mynekkit,m y n e k k i t,m y n e k k i d i,True,False
+mynferit,m y n f e r i t,m y n f e r i d i,True,False
+mynta:habat,m y n t a: h a b a t,m y n t a: h a b a: t ɯ,False,False
+myntahab,m y n t a h a b,m y n t a h a b ɯ,False,False
+myntehap,m y n t e h a p,m y n t e h a: b ɯ,True,False
+myntesip,m y n t e s i p,m y n t e s i b i,True,False
+myra:ʤaat,m y r a: ʤ a a t,m y r a: ʤ a a t ɯ,False,False
+myrekkep,m y r e k k e p,m y r e k k e b i,True,False
+myrettebat,m y r e t t e b a t,m y r e t t e b a: t ɯ,False,False
+myrettip,m y r e t t i p,m y r e t t i b i,True,False
+myrit,m y r i t,m y r i d i,True,False
+myrtekib,m y r t e k i b,m y r t e k i b i,False,False
+myrtekip,m y r t e k i p,m y r t e k i b i,True,False
+myryvvet,m y r y v v e t,m y r y v v e t i,False,False
+myrʃid,m y r ʃ i d,m y r ʃ i d i,False,False
+myrʃit,m y r ʃ i t,m y r ʃ i t i,False,False
+mysa:it,m y s a: i t,m y s a: i d i,True,False
+mysa:vat,m y s a: v a t,m y s a: v a: t ɯ,False,False
+mysait,m y s a i t,m y s a i t i,False,False
+mysbet,m y s b e t,m y s b e t i,False,False
+mysebbep,m y s e b b e p,m y s e b b e b i,True,False
+mysebbip,m y s e b b i p,m y s e b b i b i,True,False
+mysi:bet,m y s i: b e t,m y s i: b e t i,False,False
+myskirat,m y s k i r a t,m y s k i r a: t ɯ,False,False
+mysnet,m y s n e t,m y s n e d i,True,False
+myspet,m y s p e t,m y s p e t i,False,False
+mystahak,m y s t a h a k,m y s t a h a: k ɯ,False,False
+mystantik,m y s t a n t i k,m y s t a n t i k i,False,False
+mystefid,m y s t e f i d,m y s t e f i d i,False,False
+mystehlik,m y s t e h l i k,m y s t e h l i k i,False,False
+mystenit,m y s t e n i t,m y s t e n i d i,True,False
+mytea:hit,m y t e a: h i t,m y t e a: h i d i,True,False
+myteaddid,m y t e a d d i d,m y t e a d d i d i,False,False
+myteaddit,m y t e a d d i t,m y t e a d d i t i,False,False
+myteahhit,m y t e a h h i t,m y t e a h h i d i,True,False
+myteakɯp,m y t e a k ɯ p,m y t e a k ɯ b ɯ,True,False
+myteallik,m y t e a l l i k,m y t e a l l i i,True,False
+myteferrik,m y t e f e r r i k,m y t e f e r r i i,True,False
+mytegallip,m y t e g a l l i p,m y t e g a l l i b i,True,False
+myteharrik,m y t e h a r r i k,m y t e h a r r i k i,False,False
+mytehejjiʧ,m y t e h e j j i ʧ,m y t e h e j j i ʤ i,True,False
+myteka:it,m y t e k a: i t,m y t e k a: i t i,False,False
+mytekait,m y t e k a i t,m y t e k a i d i,True,False
+mytemerrit,m y t e m e r r i t,m y t e m e r r i d i,True,False
+mytena:sip,m y t e n a: s i p,m y t e n a: s i b i,True,False
+mytera:fik,m y t e r a: f i k,m y t e r a: f i i,True,False
+myterekkip,m y t e r e k k i p,m y t e r e k k i b i,True,False
+myterettip,m y t e r e t t i p,m y t e r e d d i b i,True,False
+myteva:fɯk,m y t e v a: f ɯ k,m y t e v a: f ɯ k ɯ,False,False
+myteva:rit,m y t e v a: r i t,m y t e v a: r i d i,True,False
+mytevassɯt,m y t e v a s s ɯ t,m y t e v a s s ɯ t ɯ,False,False
+mytevellit,m y t e v e l l i t,m y t e v e l l i d i,True,False
+myteʤeddit,m y t e ʤ e d d i t,m y t e ʤ e d d i d i,True,False
+myteʤellit,m y t e ʤ e l l i t,m y t e ʤ e l l i d i,True,False
+myttefik,m y t t e f i k,m y t t e f i i,True,False
+myttehit,m y t t e h i t,m y t t e h i d i,True,False
+myza:heret,m y z a: h e r e t,m y z a: h e r e t i,False,False
+myza:kerat,m y z a: k e r a t,m y z a: k e r a: t ɯ,False,False
+myza:refat,m y z a: r e f a t,m y z a: r e f a t ɯ,False,False
+myzebzep,m y z e b z e p,m y z e b z e b i,True,False
+myzepzep,m y z e p z e p,m y z e p z e b i,True,False
+myzik,m y z i k,m y z i i,True,False
+myziʧ,m y z i ʧ,m y z i ʤ i,True,False
+myʃa:behet,m y ʃ a: b e h e t,m y ʃ a: b e h e t i,False,False
+myʃa:hit,m y ʃ a: h i t,m y ʃ a: h i d i,True,False
+myʃedded,m y ʃ e d d e d,m y ʃ e d d e d i,False,False
+myʃevvik,m y ʃ e v v i k,m y ʃ e v v i k i,False,False
+myʃfik,m y ʃ f i k,m y ʃ f i i,True,False
+myʃirijet,m y ʃ i r i j e t,m y ʃ i r i j e t i,False,False
+myʃrik,m y ʃ r i k,m y ʃ r i k i,False,False
+myʃtak,m y ʃ t a k,m y ʃ t a ɯ,True,False
+myʃtemilat,m y ʃ t e m i l a t,m y ʃ t e m i l a: t ɯ,False,False
+myʃtemilʲat,m y ʃ t e m i lʲ a t,m y ʃ t e m i lʲ a: t ɯ,False,False
+myʃterek,m y ʃ t e r e k,m y ʃ t e r e i,True,False
+myʤa:zat,m y ʤ a: z a t,m y ʤ a: z a: t ɯ,False,False
+myʤedded,m y ʤ e d d e d,m y ʤ e d d e d i,False,False
+myʤellet,m y ʤ e l l e t,m y ʤ e l l e d i,True,False
+myʤellit,m y ʤ e l l i t,m y ʤ e l l i t i,False,False
+mɯnʤɯk,m ɯ n ʤ ɯ k,m ɯ n ʤ ɯ ɯ,True,False
+mɯzrak,m ɯ z r a k,m ɯ z r a ɯ,True,False
+mɯzrap,m ɯ z r a p,m ɯ z r a b ɯ,True,False
+na:hak,n a: h a k,n a: h a k ɯ,False,False
+na:let,n a: l e t,n a: l e t i,False,False
+na:ma:lʲup,n a: m a: lʲ u p,n a: m a: lʲ u b u,True,False
+na:mysa:it,n a: m y s a: i t,n a: m y s a: i t i,False,False
+na:mysait,n a: m y s a i t,n a: m y s a i d i,True,False
+naip,n a i p,n a i b i,True,False
+nakarat,n a k a r a t,n a k a r a t ɯ,False,False
+nakavt,n a k a v t,n a k a v t ɯ,False,False
+nalbant,n a l b a n t,n a l b a n t ɯ,False,False
+namzet,n a m z e t,n a m z e t i,False,False
+nanik,n a n i k,n a n i i,True,False
+narkotik,n a r k o t i k,n a r k o t i i,True,False
+nasihat,n a s i h a t,n a s i h a t i,False,False
+nasip,n a s i p,n a s i b i,True,False
+nasp,n a s p,n a s b ɯ,True,False
+nasɯp,n a s ɯ p,n a s ɯ b ɯ,True,False
+natuk,n a t u k,n a t u u,True,False
+natyralist,n a t y r a l i s t,n a t y r a l i s t i,False,False
+nazarlɯk,n a z a r l ɯ k,n a z a r l ɯ ɯ,True,False
+nazik,n a z i k,n a z i i,True,False
+nebat,n e b a t,n e b a t ɯ,False,False
+neda:met,n e d a: m e t,n e d a: m e t i,False,False
+nedret,n e d r e t,n e d r e t i,False,False
+nefa:set,n e f a: s e t,n e f a: s e t i,False,False
+nefret,n e f r e t,n e f r e t i,False,False
+nefrit,n e f r i t,n e f r i t i,False,False
+neft,n e f t,n e f t i,False,False
+nekaat,n e k a a t,n e k a a t i,False,False
+nemelʲa:zɯmlɯk,n e m e lʲ a: z ɯ m l ɯ k,n e m e lʲ a: z ɯ m l ɯ ɯ,True,False
+nesep,n e s e p,n e s e b i,True,False
+nesiʧ,n e s i ʧ,n e s i ʤ i,True,False
+net,n e t,n e t i,False,False
+neta:jiʧ,n e t a: j i ʧ,n e t a: j i ʧ i,False,False
+nevzat,n e v z a t,n e v z a d ɯ,True,False
+neza:het,n e z a: h e t,n e z a: h e t i,False,False
+neza:ket,n e z a: k e t,n e z a: k e t i,False,False
+neza:ret,n e z a: r e t,n e z a: r e t i,False,False
+nezd,n e z d,n e z d i,False,False
+neʃet,n e ʃ e t,n e ʃ e t i,False,False
+neʤa:bet,n e ʤ a: b e t,n e ʤ a: b e t i,False,False
+neʤip,n e ʤ i p,n e ʤ i b i,True,False
+ni:met,n i: m e t,n i: m e t i,False,False
+ni:sap,n i: s a p,n i: s a b ɯ,True,False
+nifak,n i f a k,n i f a ɯ,True,False
+niha:jet,n i h a: j e t,n i h a: j e t i,False,False
+niha:vent,n i h a: v e n t,n i h a: v e n d i,True,False
+nihilist,n i h i l i s t,n i h i l i s t i,False,False
+nija:bet,n i j a: b e t,n i j a: b e t i,False,False
+nijet,n i j e t,n i j e t i,False,False
+nisap,n i s a p,n i s a b ɯ,True,False
+nisbet,n i s b e t,n i s b e t i,False,False
+nispet,n i s p e t,n i s p e t i,False,False
+nitelik,n i t e l i k,n i t e l i i,True,False
+niʃa:burek,n i ʃ a: b u r e k,n i ʃ a: b u r e i,True,False
+niʤelik,n i ʤ e l i k,n i ʤ e l i i,True,False
+nohut,n o h u t,n o h u t u,False,False
+norveʧ,n o r v e ʧ,n o r v e ʧ i,False,False
+not,n o t,n o t u,False,False
+nukut,n u k u t,n u k u t u,False,False
+nutuk,n u t u k,n u t u u,True,False
+ny:jork,n y: j o r k,n y: j o r k u,False,False
+nøbet,n ø b e t,n ø b e t i,False,False
+nɯsfet,n ɯ s f e t,n ɯ s f e t i,False,False
+o:lak,o: l a k,o: l a ɯ,True,False
+obelisk,o b e l i s k,o b e l i s k i,False,False
+od,o d,o d u,False,False
+odak,o d a k,o d a ɯ,True,False
+odalɯk,o d a l ɯ k,o d a l ɯ ɯ,True,False
+ofsajt,o f s a j t,o f s a j t ɯ,False,False
+ojaʤak,o j a ʤ a k,o j a ʤ a ɯ,True,False
+ojluk,o j l u k,o j l u u,True,False
+ojmak,o j m a k,o j m a ɯ,True,False
+ojnak,o j n a k,o j n a ɯ,True,False
+ojuk,o j u k,o j u u,True,False
+ok,o k,o k u,False,False
+okunaʤak,o k u n a ʤ a k,o k u n a ʤ a ɯ,True,False
+okutaʧ,o k u t a ʧ,o k u t a ʤ ɯ,True,False
+olamajarak,o l a m a j a r a k,o l a m a j a r a ɯ,True,False
+olanak,o l a n a k,o l a n a ɯ,True,False
+olaʤak,o l a ʤ a k,o l a ʤ a ɯ,True,False
+olimpik,o l i m p i k,o l i m p i i,True,False
+olmadɯk,o l m a d ɯ k,o l m a d ɯ ɯ,True,False
+oluk,o l u k,o l u u,True,False
+olukʧuk,o l u k ʧ u k,o l u k ʧ u u,True,False
+omlet,o m l e t,o m l e t i,False,False
+onaltɯlɯk,o n a l t ɯ l ɯ k,o n a l t ɯ l ɯ ɯ,True,False
+ondalɯk,o n d a l ɯ k,o n d a l ɯ ɯ,True,False
+oportynist,o p o r t y n i s t,o p o r t y n i s t i,False,False
+optik,o p t i k,o p t i i,True,False
+optimist,o p t i m i s t,o p t i m i s t i,False,False
+ordonat,o r d o n a t,o r d o n a t ɯ,False,False
+orkit,o r k i t,o r k i d i,True,False
+ortaaɯrlɯk,o r t a a ɯ r l ɯ k,o r t a a ɯ r l ɯ ɯ,True,False
+ortak,o r t a k,o r t a ɯ,True,False
+ortakulak,o r t a k u l a k,o r t a k u l a ɯ,True,False
+ortalɯk,o r t a l ɯ k,o r t a l ɯ ɯ,True,False
+oruʧ,o r u ʧ,o r u ʤ u,True,False
+ot,o t,o t u,False,False
+otlak,o t l a k,o t l a ɯ,True,False
+otluk,o t l u k,o t l u u,True,False
+oturak,o t u r a k,o t u r a ɯ,True,False
+oulʤuk,o u l ʤ u k,o u l ʤ u u,True,False
+ozalit,o z a l i t,o z a l i t i,False,False
+oʤak,o ʤ a k,o ʤ a ɯ,True,False
+pabuʧ,p a b u ʧ,p a b u ʤ u,True,False
+pajtak,p a j t a k,p a j t a ɯ,True,False
+pak,p a k,p a k ɯ,False,False
+paket,p a k e t,p a k e t i,False,False
+pakt,p a k t,p a k t ɯ,False,False
+palamut,p a l a m u t,p a l a m u t u,False,False
+palet,p a l e t,p a l e t i,False,False
+pamuk,p a m u k,p a m u u,True,False
+panik,p a n i k,p a n i i,True,False
+pankart,p a n k a r t,p a n k a r t ɯ,False,False
+paralɯk,p a r a l ɯ k,p a r a l ɯ ɯ,True,False
+parazit,p a r a z i t,p a r a z i t i,False,False
+paraʃyt,p a r a ʃ y t,p a r a ʃ y t y,False,False
+park,p a r k,p a r k ɯ,False,False
+parlak,p a r l a k,p a r l a ɯ,True,False
+parmak,p a r m a k,p a r m a ɯ,True,False
+pasak,p a s a k,p a s a ɯ,True,False
+pasaport,p a s a p o r t,p a s a p o r t u,False,False
+patak,p a t a k,p a t a ɯ,True,False
+patent,p a t e n t,p a t e n t i,False,False
+patik,p a t i k,p a t i i,True,False
+patlak,p a t l a k,p a t l a ɯ,True,False
+patolog,p a t o l o g,p a t o l o u,False,False
+patrik,p a t r i k,p a t r i i,True,False
+pattadak,p a t t a d a k,p a t t a d a ɯ,True,False
+pedagog,p e d a g o g,p e d a g o g u,False,False
+pejk,p e j k,p e j k i,False,False
+pek,p e k,p e k i,False,False
+peksimet,p e k s i m e t,p e k s i m e t i,False,False
+pelesenk,p e l e s e n k,p e l e s e n k i,False,False
+peltek,p e l t e k,p e l t e k i,False,False
+penʤap,p e n ʤ a p,p e n ʤ a p ɯ,False,False
+penʧ,p e n ʧ,p e n ʤ i,True,False
+perjodik,p e r j o d i k,p e r j o d i i,True,False
+peroksit,p e r o k s i t,p e r o k s i d i,True,False
+pesimist,p e s i m i s t,p e s i m i s t i,False,False
+petek,p e t e k,p e t e i,True,False
+pezevenk,p e z e v e n k,p e z e v e n g i,True,False
+peʃi:nat,p e ʃ i: n a t,p e ʃ i: n a t ɯ,False,False
+pi:rypak,p i: r y p a k,p i: r y p a k ɯ,False,False
+pigment,p i g m e n t,p i g m e n t i,False,False
+pik,p i k,p i k i,False,False
+pikap,p i k a p,p i k a b ɯ,True,False
+piknik,p i k n i k,p i k n i i,True,False
+pilebisit,p i l e b i s i t,p i l e b i s i d i,True,False
+piliʧ,p i l i ʧ,p i l i ʤ i,True,False
+pilot,p i l o t,p i l o t u,False,False
+pimpirik,p i m p i r i k,p i m p i r i i,True,False
+pingpong,p i n g p o n g,p i n g p o n g u,False,False
+pipet,p i p e t,p i p e t i,False,False
+pirensip,p i r e n s i p,p i r e n s i b i,True,False
+pirinʧ,p i r i n ʧ,p i r i n ʤ i,True,False
+pisbɯjɯk,p i s b ɯ j ɯ k,p i s b ɯ j ɯ ɯ,True,False
+pist,p i s t,p i s t i,False,False
+pitoresk,p i t o r e s k,p i t o r e s k i,False,False
+piʃik,p i ʃ i k,p i ʃ i i,True,False
+piʧ,p i ʧ,p i ʧ i,False,False
+podisyet,p o d i s y e t,p o d i s y e t i,False,False
+podysyet,p o d y s y e t,p o d y s y e t i,False,False
+polemik,p o l e m i k,p o l e m i i,True,False
+politik,p o l i t i k,p o l i t i i,True,False
+pomak,p o m a k,p o m a ɯ,True,False
+pomat,p o m a t,p o m a d ɯ,True,False
+pop,p o p,p o p u,False,False
+porsuk,p o r s u k,p o r s u u,True,False
+posbɯjɯk,p o s b ɯ j ɯ k,p o s b ɯ j ɯ ɯ,True,False
+post,p o s t,p o s t u,False,False
+postrestant,p o s t r e s t a n t,p o s t r e s t a n t ɯ,False,False
+pot,p o t,p o t u,False,False
+pratik,p r a t i k,p r a t i i,True,False
+puding,p u d i n g,p u d i n g i,False,False
+pulluk,p u l l u k,p u l l u u,True,False
+pund,p u n d,p u n d u,False,False
+punt,p u n t,p u n t u,False,False
+punʧ,p u n ʧ,p u n ʧ u,False,False
+pusat,p u s a t,p u s a t ɯ,False,False
+puset,p u s e t,p u s e t i,False,False
+put,p u t,p u t u,False,False
+puʃt,p u ʃ t,p u ʃ t u,False,False
+pyrtyk,p y r t y k,p y r t y y,True,False
+pørsyk,p ø r s y k,p ø r s y y,True,False
+pørʧykpørʧyk,p ø r ʧ y k p ø r ʧ y k,p ø r ʧ y k p ø r ʧ y y,True,False
+pɯlʲak,p ɯ lʲ a k,p ɯ lʲ a ɯ,True,False
+pɯlʲatonik,p ɯ lʲ a t o n i k,p ɯ lʲ a t o n i i,True,False
+pɯnømatik,p ɯ n ø m a t i k,p ɯ n ø m a t i i,True,False
+pɯrɯldak,p ɯ r ɯ l d a k,p ɯ r ɯ l d a ɯ,True,False
+pɯsɯrɯk,p ɯ s ɯ r ɯ k,p ɯ s ɯ r ɯ ɯ,True,False
+pɯtɯrak,p ɯ t ɯ r a k,p ɯ t ɯ r a ɯ,True,False
+ra:bet,r a: b e t,r a: b e t i,False,False
+ra:hip,r a: h i p,r a: h i b i,True,False
+ra:iʧ,r a: i ʧ,r a: i ʤ i,True,False
+ra:tip,r a: t i p,r a: t i b i,True,False
+rab,r a b,r a b b ɯ,False,False
+rahat,r a h a t,r a h a t ɯ,False,False
+rahmet,r a h m e t,r a h m e t i,False,False
+raiʧ,r a i ʧ,r a i ʤ i,True,False
+raket,r a k e t,r a k e t i,False,False
+rakik,r a k i k,r a k i i,True,False
+rakip,r a k i p,r a k i b i,True,False
+ramak,r a m a k,r a m a ɯ,True,False
+rap,r a p,r a p ɯ,False,False
+raprap,r a p r a p,r a p r a p ɯ,False,False
+rapt,r a p t,r a p t ɯ,False,False
+rasat,r a s a t,r a s a d ɯ,True,False
+rasjonalist,r a s j o n a l i s t,r a s j o n a l i s t i,False,False
+rast,r a s t,r a s t ɯ,False,False
+raunt,r a u n t,r a u n d u,True,False
+raʃetik,r a ʃ e t i k,r a ʃ e t i i,True,False
+realist,r e a l i s t,r e a l i s t i,False,False
+rebap,r e b a p,r e b a: b ɯ,True,False
+red,r e d,r e d d i,False,False
+redingot,r e d i n g o t,r e d i n g o t u,False,False
+refa:kʲat,r e f a: kʲ a t,r e f a: kʲ a t i,False,False
+refik,r e f i k,r e f i i,True,False
+regaip,r e g a i p,r e g a i b i,True,False
+reha:vet,r e h a: v e t,r e h a: v e t i,False,False
+reka:bet,r e k a: b e t,r e k a: b e t i,False,False
+reka:ket,r e k a: k e t,r e k a: k e t i,False,False
+rekʲa:ket,r e kʲ a: k e t,r e kʲ a: k e t i,False,False
+rekʲat,r e kʲ a t,r e kʲ a t ɯ,False,False
+rengʲa:renk,r e n gʲ a: r e n k,r e n gʲ a: r e n g i,True,False
+renk,r e n k,r e n g i,True,False
+rest,r e s t,r e s t i,False,False
+ret,r e t,r e d d i,True,False
+revak,r e v a k,r e v a: k ɯ,False,False
+revnak,r e v n a k,r e v n a k ɯ,False,False
+reza:let,r e z a: l e t,r e z a: l e t i,False,False
+ria:jet,r i a: j e t,r i a: j e t i,False,False
+rija:set,r i j a: s e t,r i j a: s e t i,False,False
+rija:zijat,r i j a: z i j a t,r i j a: z i j a t ɯ,False,False
+rikkat,r i k k a t,r i k k a t i,False,False
+ring,r i n g,r i n g i,False,False
+rint,r i n t,r i n d i,True,False
+risk,r i s k,r i s k i,False,False
+riva:jet,r i v a: j e t,r i v a: j e t i,False,False
+riʤat,r i ʤ a t,r i ʤ a t ɯ,False,False
+robot,r o b o t,r o b o t u,False,False
+rodajlɯnd,r o d a j l ɯ n d,r o d a j l ɯ n d ɯ,False,False
+rok,r o k,r o k u,False,False
+roket,r o k e t,r o k e t i,False,False
+rop,r o p,r o b u,True,False
+rot,r o t,r o t u,False,False
+rozet,r o z e t,r o z e t i,False,False
+ru:bap,r u: b a p,r u: b a: b ɯ,True,False
+ruhsat,r u h s a t,r u h s a t ɯ,False,False
+rutu:bet,r u t u: b e t,r u t u: b e t i,False,False
+ruzvelt,r u z v e l t,r u z v e l t i,False,False
+ry:jet,r y: j e t,r y: j e t i,False,False
+rybap,r y b a p,r y b a: b ɯ,True,False
+ryʃt,r y ʃ t,r y ʃ d y,True,False
+ryʃvet,r y ʃ v e t,r y ʃ v e t i,False,False
+rømork,r ø m o r k,r ø m o r k u,False,False
+rɯzk,r ɯ z k,r ɯ z k ɯ,False,False
+sa:aʧɯk,s a: a ʧ ɯ k,s a: a ʧ ɯ ɯ,True,False
+sa:bek,s a: b e k,s a: b e k i,False,False
+sa:bit,s a: b i t,s a: b i t i,False,False
+sa:bɯk,s a: b ɯ k,s a: b ɯ ɯ,True,False
+sa:det,s a: d e t,s a: d e t i,False,False
+sa:hip,s a: h i p,s a: h i b i,True,False
+sa:kit,s a: k i t,s a: k i t i,False,False
+sa:kɯt,s a: k ɯ t,s a: k ɯ t ɯ,False,False
+sa:lep,s a: l e p,s a: l e b i,True,False
+sa:lip,s a: l i p,s a: l i b i,True,False
+sa:lɯʤak,s a: l ɯ ʤ a k,s a: l ɯ ʤ a ɯ,True,False
+sa:nak,s a: n a k,s a: n a ɯ,True,False
+saanak,s a a n a k,s a a n a ɯ,True,False
+saat,s a a t,s a a t i,False,False
+sabuk,s a b u k,s a b u u,True,False
+sada:kʲat,s a d a: kʲ a t,s a d a: kʲ a t i,False,False
+sada:ret,s a d a: r e t,s a d a: r e t i,False,False
+saded,s a d e d,s a d e d i,False,False
+sadist,s a d i s t,s a d i s t i,False,False
+safahat,s a f a h a t,s a f a h a t ɯ,False,False
+saffet,s a f f e t,s a f f e t i,False,False
+saflɯk,s a f l ɯ k,s a f l ɯ ɯ,True,False
+sahip,s a h i p,s a h i b i,True,False
+sahiplik,s a h i p l i k,s a h i p l i i,True,False
+saik,s a i k,s a i k i,False,False
+sajaʧ,s a j a ʧ,s a j a ʤ ɯ,True,False
+sajmamazlɯk,s a j m a m a z l ɯ k,s a j m a m a z l ɯ ɯ,True,False
+sak,s a k,s a k ɯ,False,False
+saka:let,s a k a: l e t,s a k a: l e t i,False,False
+sakalɯk,s a k a l ɯ k,s a k a l ɯ ɯ,True,False
+sakat,s a k a t,s a k a t ɯ,False,False
+sakatat,s a k a t a t,s a k a t a t ɯ,False,False
+saklambaʧ,s a k l a m b a ʧ,s a k l a m b a ʤ ɯ,True,False
+salak,s a l a k,s a l a ɯ,True,False
+salisilat,s a l i s i l a t,s a l i s i l a t ɯ,False,False
+salt,s a l t,s a l t ɯ,False,False
+saltanat,s a l t a n a t,s a l t a n a: t ɯ,False,False
+saltʧɯlɯk,s a l t ʧ ɯ l ɯ k,s a l t ʧ ɯ l ɯ ɯ,True,False
+salɯnʤak,s a l ɯ n ʤ a k,s a l ɯ n ʤ a ɯ,True,False
+salʲa:hijet,s a lʲ a: h i j e t,s a lʲ a: h i j e t i,False,False
+sanat,s a n a t,s a n a t ɯ,False,False
+sandviʧ,s a n d v i ʧ,s a n d v i ʧ i,False,False
+sandɯk,s a n d ɯ k,s a n d ɯ ɯ,True,False
+sanskrit,s a n s k r i t,s a n s k r i t i,False,False
+sanɯk,s a n ɯ k,s a n ɯ ɯ,True,False
+sap,s a p,s a p ɯ,False,False
+sapɯk,s a p ɯ k,s a p ɯ ɯ,True,False
+sarahat,s a r a h a t,s a r a h a t i,False,False
+saraʧ,s a r a ʧ,s a r a ʤ ɯ,True,False
+sarkaʧ,s a r k a ʧ,s a r k a ʧ ɯ,False,False
+sarkɯk,s a r k ɯ k,s a r k ɯ ɯ,True,False
+sarmaʃɯk,s a r m a ʃ ɯ k,s a r m a ʃ ɯ ɯ,True,False
+sarmɯsak,s a r m ɯ s a k,s a r m ɯ s a ɯ,True,False
+sarnɯʧ,s a r n ɯ ʧ,s a r n ɯ ʤ ɯ,True,False
+sarsak,s a r s a k,s a r s a ɯ,True,False
+sarsɯk,s a r s ɯ k,s a r s ɯ ɯ,True,False
+sarɯk,s a r ɯ k,s a r ɯ ɯ,True,False
+sarɯmsak,s a r ɯ m s a k,s a r ɯ m s a ɯ,True,False
+sat,s a t,s a t ɯ,False,False
+satranʧ,s a t r a n ʧ,s a t r a n ʤ ɯ,True,False
+satɯlɯk,s a t ɯ l ɯ k,s a t ɯ l ɯ ɯ,True,False
+savruk,s a v r u k,s a v r u u,True,False
+sazlɯk,s a z l ɯ k,s a z l ɯ ɯ,True,False
+saʤ,s a ʤ,s a ʤ ɯ,False,False
+saʧɯk,s a ʧ ɯ k,s a ʧ ɯ ɯ,True,False
+sebat,s e b a t,s e b a: t ɯ,False,False
+sebep,s e b e p,s e b e b i,True,False
+sed,s e d,s e d i,False,False
+sefa:hat,s e f a: h a t,s e f a: h a t i,False,False
+sefa:let,s e f a: l e t,s e f a: l e t i,False,False
+sefa:ret,s e f a: r e t,s e f a: r e t i,False,False
+sejahat,s e j a h a t,s e j a h a t i,False,False
+sejit,s e j i t,s e j i d i,True,False
+sejrek,s e j r e k,s e j r e i,True,False
+sek,s e k,s e k i,False,False
+sela:nik,s e l a: n i k,s e l a: n i k i,False,False
+selyloit,s e l y l o i t,s e l y l o i t i,False,False
+selyløit,s e l y l ø i t,s e l y l o i t i,False,False
+selʲa:met,s e lʲ a: m e t,s e lʲ a: m e t i,False,False
+semerkant,s e m e r k a n t,s e m e r k a n t ɯ,False,False
+semt,s e m t,s e m t i,False,False
+sent,s e n t,s e n t i,False,False
+sentetik,s e n t e t i k,s e n t e t i i,True,False
+sepet,s e p e t,s e p e t i,False,False
+septik,s e p t i k,s e p t i i,True,False
+sera:za:t,s e r a: z a: t,s e r a: z a: t ɯ,False,False
+serap,s e r a p,s e r a b ɯ,True,False
+serbest,s e r b e s t,s e r b e s t i,False,False
+serd,s e r d,s e r d i,False,False
+sergyzeʃt,s e r g y z e ʃ t,s e r g y z e ʃ t i,False,False
+serhat,s e r h a t,s e r h a t i,False,False
+serkʲa:tip,s e r kʲ a: t i p,s e r kʲ a: t i b i,True,False
+sermest,s e r m e s t,s e r m e s t i,False,False
+sert,s e r t,s e r t i,False,False
+servet,s e r v e t,s e r v e t i,False,False
+set,s e t,s e t i,False,False
+sevap,s e v a p,s e v a: b ɯ,True,False
+sevinʧ,s e v i n ʧ,s e v i n ʤ i,True,False
+sevk,s e v k,s e v k i,False,False
+seʧenek,s e ʧ e n e k,s e ʧ e n e i,True,False
+seʧik,s e ʧ i k,s e ʧ i i,True,False
+sidik,s i d i k,s i d i i,True,False
+sihat,s i h a t,s i h a t ɯ,False,False
+sija:net,s i j a: n e t,s i j a: n e t i,False,False
+sija:set,s i j a: s e t,s i j a: s e t i,False,False
+sijatik,s i j a t i k,s i j a t i i,True,False
+sijonist,s i j o n i s t,s i j o n i s t i,False,False
+sik,s i k,s i k i,False,False
+siklet,s i k l e t,s i k l e t i,False,False
+sileʤek,s i l e ʤ e k,s i l e ʤ e i,True,False
+silik,s i l i k,s i l i i,True,False
+simit,s i m i t,s i m i t i,False,False
+sinagog,s i n a g o g,s i n a g o g u,False,False
+sinagrit,s i n a g r i t,s i n a g r i t i,False,False
+sinarit,s i n a r i t,s i n a r i t i,False,False
+sinek,s i n e k,s i n e i,True,False
+sinik,s i n i k,s i n i i,True,False
+sinʤap,s i n ʤ a p,s i n ʤ a b ɯ,True,False
+sira:jet,s i r a: j e t,s i r a: j e t i,False,False
+sirk,s i r k,s i r k i,False,False
+sirkat,s i r k a t,s i r k a t i,False,False
+sismik,s i s m i k,s i s m i i,True,False
+sistit,s i s t i t,s i s t i t i,False,False
+sit,s i t,s i t i,False,False
+sitreptokok,s i t r e p t o k o k,s i t r e p t o k o k u,False,False
+skeʧ,s k e ʧ,s k e ʧ i,False,False
+slovak,s l o v a k,s l o v a ɯ,True,False
+sohbet,s o h b e t,s o h b e t i,False,False
+sojsop,s o j s o p,s o j s o b u,True,False
+sojut,s o j u t,s o j u t u,False,False
+sojutʧuluk,s o j u t ʧ u l u k,s o j u t ʧ u l u u,True,False
+sokak,s o k a k,s o k a ɯ,True,False
+solaʧɯk,s o l a ʧ ɯ k,s o l a ʧ ɯ ɯ,True,False
+solenoit,s o l e n o i t,s o l e n o i t i,False,False
+soluk,s o l u k,s o l u u,True,False
+somut,s o m u t,s o m u t u,False,False
+sonuʧ,s o n u ʧ,s o n u ʤ u,True,False
+sop,s o p,s o p u,False,False
+sopaʤɯk,s o p a ʤ ɯ k,s o p a ʤ ɯ ɯ,True,False
+sorguʧ,s o r g u ʧ,s o r g u ʤ u,True,False
+sosjalist,s o s j a l i s t,s o s j a l i s t i,False,False
+souk,s o u k,s o u u,True,False
+sovjet,s o v j e t,s o v j e t i,False,False
+spesifik,s p e s i f i k,s p e s i f i i,True,False
+stafilʲokok,s t a f i lʲ o k o k,s t a f i lʲ o k o k u,False,False
+stand,s t a n d,s t a n d ɯ,False,False
+statik,s t a t i k,s t a t i i,True,False
+sterling,s t e r l i n g,s t e r l i n g i,False,False
+stok,s t o k,s ɯ t o k u,False,False
+stop,s t o p,s t o p u,False,False
+su:ret,s u: r e t,s u: r e t i,False,False
+sudak,s u d a k,s u d a ɯ,True,False
+sulp,s u l p,s u l b u,True,False
+sumak,s u m a k,s u m a ɯ,True,False
+sunak,s u n a k,s u n a ɯ,True,False
+supap,s u p a p,s u p a b ɯ,True,False
+surat,s u r a t,s u r a t ɯ,False,False
+suʤuk,s u ʤ u k,s u ʤ u u,True,False
+suʧ,s u ʧ,s u ʧ u,False,False
+sybut,s y b u t,s y b u t u,False,False
+syet,s y e t,s y e t i,False,False
+syhu:let,s y h u: l e t,s y h u: l e t i,False,False
+syhu:net,s y h u: n e t,s y h u: n e t i,False,False
+sykʲu:net,s y kʲ u: n e t,s y kʲ u: n e t i,False,False
+sykʲut,s y kʲ u t,s y kʲ u t u,False,False
+sylyk,s y l y k,s y l y y,True,False
+symmeteda:rik,s y m m e t e d a: r i k,s y m m e t e d a: r i i,True,False
+symsyk,s y m s y k,s y m s y y,True,False
+symyk,s y m y k,s y m y y,True,False
+synnet,s y n n e t,s y n n e t i,False,False
+syrat,s y r a t,s y r a t i,False,False
+syrek,s y r e k,s y r e i,True,False
+syrgit,s y r g i t,s y r g i t i,False,False
+syrrealist,s y r r e a l i s t,s y r r e a l i s t i,False,False
+syrtyk,s y r t y k,s y r t y y,True,False
+syrʧ,s y r ʧ,s y r ʧ y,False,False
+syt,s y t,s y t y,False,False
+syzgeʧ,s y z g e ʧ,s y z g e ʧ i,False,False
+syzyk,s y z y k,s y z y y,True,False
+søkyk,s ø k y k,s ø k y y,True,False
+sønyk,s ø n y k,s ø n y y,True,False
+sɯ:lɯk,s ɯ: l ɯ k,s ɯ: l ɯ ɯ,True,False
+sɯ:nak,s ɯ: n a k,s ɯ: n a ɯ,True,False
+sɯfat,s ɯ f a t,s ɯ f a t ɯ,False,False
+sɯhrijet,s ɯ h r i j e t,s ɯ h r i j e t i,False,False
+sɯjrɯk,s ɯ j r ɯ k,s ɯ j r ɯ ɯ,True,False
+sɯk,s ɯ k,s ɯ k ɯ,False,False
+sɯkaʧ,s ɯ k a ʧ,s ɯ k a ʧ ɯ,False,False
+sɯklɯk,s ɯ k l ɯ k,s ɯ k l ɯ ɯ,True,False
+sɯksɯk,s ɯ k s ɯ k,s ɯ k s ɯ ɯ,True,False
+sɯkɯlɯk,s ɯ k ɯ l ɯ k,s ɯ k ɯ l ɯ ɯ,True,False
+sɯkɯmlɯk,s ɯ k ɯ m l ɯ k,s ɯ k ɯ m l ɯ ɯ,True,False
+sɯkɯʃɯk,s ɯ k ɯ ʃ ɯ k,s ɯ k ɯ ʃ ɯ ɯ,True,False
+sɯlajd,s ɯ l a j d,s ɯ l a j d ɯ,False,False
+sɯnob,s ɯ n o b,s ɯ n o b u,False,False
+sɯrat,s ɯ r a t,s ɯ r a t ɯ,False,False
+sɯrnaʃɯk,s ɯ r n a ʃ ɯ k,s ɯ r n a ʃ ɯ ɯ,True,False
+sɯrp,s ɯ r p,s ɯ r p ɯ,False,False
+sɯrt,s ɯ r t,s ɯ r t ɯ,False,False
+sɯrɯk,s ɯ r ɯ k,s ɯ r ɯ ɯ,True,False
+sɯvɯk,s ɯ v ɯ k,s ɯ v ɯ ɯ,True,False
+sɯvɯʃɯk,s ɯ v ɯ ʃ ɯ k,s ɯ v ɯ ʃ ɯ ɯ,True,False
+sɯʤak,s ɯ ʤ a k,s ɯ ʤ a ɯ,True,False
+sɯʤaʤɯk,s ɯ ʤ a ʤ ɯ k,s ɯ ʤ a ʤ ɯ ɯ,True,False
+ta:bijet,t a: b i j e t,t a: b i j e t i,False,False
+ta:dilʲat,t a: d i lʲ a t,t a: d i lʲ a: t ɯ,False,False
+ta:hyt,t a: h y t,t a: h y d y,True,False
+ta:jinat,t a: j i n a t,t a: j i n a: t ɯ,False,False
+ta:kip,t a: k i p,t a: k i b i,True,False
+ta:kʲat,t a: kʲ a t,t a: kʲ a: t i,False,False
+ta:lik,t a: l i k,t a: l i k i,False,False
+ta:limat,t a: l i m a t,t a: l i m a: t ɯ,False,False
+ta:lip,t a: l i p,t a: l i b i,True,False
+ta:rɯk,t a: r ɯ k,t a: r ɯ ɯ,True,False
+taalʲlʲuk,t a a lʲ lʲ u k,t a a lʲ lʲ u u,True,False
+taammyt,t a a m m y t,t a a m m y d y,True,False
+taassup,t a a s s u p,t a a s s u b u,True,False
+taaʤʤyp,t a a ʤ ʤ y p,t a a ʤ ʤ y b y,True,False
+taba:bet,t a b a: b e t,t a b a: b e t i,False,False
+tabak,t a b a k,t a b a ɯ,True,False
+tabakʧɯk,t a b a k ʧ ɯ k,t a b a k ʧ ɯ ɯ,True,False
+tabi:lik,t a b i: l i k,t a b i: l i i,True,False
+tabiat,t a b i a t,t a b i a t ɯ,False,False
+tabip,t a b i p,t a b i b i,True,False
+tabut,t a b u t,t a b u t u,False,False
+tabɯldot,t a b ɯ l d o t,t a b ɯ l d o t u,False,False
+tad,t a d,t a d ɯ,False,False
+tagʲallyp,t a gʲ a l l y p,t a gʲ a l l y b y,True,False
+taha:ret,t a h a: r e t,t a h a: r e t i,False,False
+tahakkuk,t a h a k k u k,t a h a k k u k u,False,False
+tahdid,t a h d i d,t a h d i d i,False,False
+tahdidat,t a h d i d a t,t a h d i d a: t ɯ,False,False
+tahkik,t a h k i k,t a h k i k i,False,False
+tahnit,t a h n i t,t a h n i t i,False,False
+tahrik,t a h r i k,t a h r i k i,False,False
+tahrip,t a h r i p,t a h r i b i,True,False
+tahtapabuʧ,t a h t a p a b u ʧ,t a h t a p a b u ʤ u,True,False
+tahʃidat,t a h ʃ i d a t,t a h ʃ i d a: t ɯ,False,False
+tahʃit,t a h ʃ i t,t a h ʃ i d i,True,False
+tajlant,t a j l a n t,t a j l a n d ɯ,True,False
+tak,t a k,t a k ɯ,False,False
+takajjyt,t a k a j j y t,t a k a j j y d y,True,False
+takip,t a k i p,t a k i b i,True,False
+takjit,t a k j i t,t a k j i d i,True,False
+taklavat,t a k l a v a t,t a k l a v a t ɯ,False,False
+taklit,t a k l i t,t a k l i d i,True,False
+takrib,t a k r i b,t a k r i b i,False,False
+takrip,t a k r i p,t a k r i b i,True,False
+takrirlik,t a k r i r l i k,t a k r i r l i i,True,False
+taksit,t a k s i t,t a k s i d i,True,False
+takt,t a k t,t a k t ɯ,False,False
+taktak,t a k t a k,t a k t a ɯ,True,False
+taktik,t a k t i k,t a k t i i,True,False
+taktuk,t a k t u k,t a k t u u,True,False
+takɯnak,t a k ɯ n a k,t a k ɯ n a ɯ,True,False
+talak,t a l a k,t a l a ɯ,True,False
+talep,t a l e p,t a l e b i,True,False
+talk,t a l k,t a l k ɯ,False,False
+talʲa:kat,t a lʲ a: k a t,t a lʲ a: k a t i,False,False
+talʲak,t a lʲ a k,t a lʲ a ɯ,True,False
+tamasalak,t a m a s a l a k,t a m a s a l a ɯ,True,False
+tami:rat,t a m i: r a t,t a m i r a t ɯ,False,False
+taneʤik,t a n e ʤ i k,t a n e ʤ i i,True,False
+tank,t a n k,t a n k ɯ,False,False
+tanzifat,t a n z i f a t,t a n z i f a: t ɯ,False,False
+tanzimat,t a n z i m a t,t a n z i m a: t ɯ,False,False
+tanɯk,t a n ɯ k,t a n ɯ ɯ,True,False
+tanɯsɯzlɯk,t a n ɯ s ɯ z l ɯ k,t a n ɯ s ɯ z l ɯ ɯ,True,False
+tanʒant,t a n ʒ a n t,t a n ʒ a n t ɯ,False,False
+tapɯnak,t a p ɯ n a k,t a p ɯ n a ɯ,True,False
+tara:vet,t a r a: v e t,t a r a: v e t i,False,False
+tarak,t a r a k,t a r a ɯ,True,False
+tard,t a r d,t a r d ɯ,False,False
+taret,t a r e t,t a r e t i,False,False
+tart,t a r t,t a r t ɯ,False,False
+tartaʧ,t a r t a ʧ,t a r t a ʤ ɯ,True,False
+tasallup,t a s a l l u p,t a s a l l u b u,True,False
+tasallut,t a s a l l u t,t a s a l l u t u,False,False
+tasdik,t a s d i k,t a s d i i,True,False
+taslak,t a s l a k,t a s l a ɯ,True,False
+tasvip,t a s v i p,t a s v i b i,True,False
+tat,t a t,t a d ɯ,True,False
+tatarʤɯk,t a t a r ʤ ɯ k,t a t a r ʤ ɯ ɯ,True,False
+tatbik,t a t b i k,t a t b i i,True,False
+tatbikat,t a t b i k a t,t a t b i k a: t ɯ,False,False
+tavassut,t a v a s s u t,t a v a s s u t u,False,False
+tavuk,t a v u k,t a v u u,True,False
+tazjik,t a z j i k,t a z j i k i,False,False
+taʃak,t a ʃ a k,t a ʃ a ɯ,True,False
+taʃɯt,t a ʃ ɯ t,t a ʃ ɯ t ɯ,False,False
+taʧ,t a ʧ,t a ʤ ɯ,True,False
+te:dip,t e: d i p,t e: d i b i,True,False
+te:sit,t e: s i t,t e: s i d i,True,False
+teba:ijet,t e b a: i j e t,t e b a: i j e t i,False,False
+tebligat,t e b l i g a t,t e b l i g a t ɯ,False,False
+tebrik,t e b r i k,t e b r i i,True,False
+teda:rik,t e d a: r i k,t e d a: r i i,True,False
+teeddyp,t e e d d y p,t e e d d y b y,True,False
+teejjyt,t e e j j y t,t e e j j y d y,True,False
+teet,t e e t,t e e t i,False,False
+teferruat,t e f e r r u a t,t e f e r r u a t ɯ,False,False
+tefevvuk,t e f e v v u k,t e f e v v u k u,False,False
+tefeʤik,t e f e ʤ i k,t e f e ʤ i i,True,False
+tefrik,t e f r i k,t e f r i i,True,False
+tefrit,t e f r i t,t e f r i t i,False,False
+tehalyk,t e h a l y k,t e h a l y k y,False,False
+tehdit,t e h d i t,t e h d i d i,True,False
+tejfik,t e j f i k,t e j f i i,True,False
+tejp,t e j p,t e j b i,True,False
+tekerlek,t e k e r l e k,t e k e r l e i,True,False
+teketek,t e k e t e k,t e k e t e k i,False,False
+tekgøzlyk,t e k g ø z l y k,t e k g ø z l y y,True,False
+teklifat,t e k l i f a t,t e k l i f a: t ɯ,False,False
+teklik,t e k l i k,t e k l i i,True,False
+teknik,t e k n i k,t e k n i i,True,False
+tektyk,t e k t y k,t e k t y y,True,False
+tekzip,t e k z i p,t e k z i b i,True,False
+tekørnek,t e k ø r n e k,t e k ø r n e i,True,False
+tekʲa:yt,t e kʲ a: y t,t e kʲ a: y d y,True,False
+teldolap,t e l d o l a p,t e l d o l a b ɯ,True,False
+teleferik,t e l e f e r i k,t e l e f e r i i,True,False
+teleskop,t e l e s k o p,t e l e s k o b u,True,False
+telʤik,t e l ʤ i k,t e l ʤ i i,True,False
+telʲlʲak,t e lʲ lʲ a k,t e lʲ lʲ a ɯ,True,False
+temdit,t e m d i t,t e m d i d i,True,False
+temerryt,t e m e r r y t,t e m e r r y d y,True,False
+temevvyʧ,t e m e v v y ʧ,t e m e v v y ʧ y,False,False
+temlik,t e m l i k,t e m l i i,True,False
+tenasyp,t e n a s y p,t e n a s y b y,True,False
+tenkit,t e n k i t,t e n k i d i,True,False
+tensikʲat,t e n s i kʲ a t,t e n s i kʲ a: t ɯ,False,False
+tensip,t e n s i p,t e n s i b i,True,False
+tentyrdijot,t e n t y r d i j o t,t e n t y r d i j o t u,False,False
+terekkyp,t e r e k k y p,t e r e k k y b y,True,False
+teressyp,t e r e s s y p,t e r e s s y b y,True,False
+terettyp,t e r e t t y p,t e r e t t y b y,True,False
+terk,t e r k,t e r k i,False,False
+terkip,t e r k i p,t e r k i b i,True,False
+terlik,t e r l i k,t e r l i i,True,False
+termodinamik,t e r m o d i n a m i k,t e r m o d i n a m i i,True,False
+terslik,t e r s l i k,t e r s l i i,True,False
+tertibat,t e r t i b a t,t e r t i b a: t ɯ,False,False
+tertip,t e r t i p,t e r t i b i,True,False
+terʤiibent,t e r ʤ i i b e n t,t e r ʤ i i b e n t i,False,False
+tesa:hyp,t e s a: h y p,t e s a: h y b y,True,False
+tesa:nyt,t e s a: n y t,t e s a: n y d y,True,False
+tesaup,t e s a u p,t e s a u b u,True,False
+tesbit,t e s b i t,t e s b i t i,False,False
+tesejjyp,t e s e j j y p,t e s e j j y b y,True,False
+tesit,t e s i t,t e s i t i,False,False
+tespit,t e s p i t,t e s p i t i,False,False
+test,t e s t,t e s t i,False,False
+teta:buk,t e t a: b u k,t e t a: b u u,True,False
+tetevvyʧ,t e t e v v y ʧ,t e t e v v y ʤ y,True,False
+tetik,t e t i k,t e t i i,True,False
+tevellyt,t e v e l l y t,t e v e l l y d y,True,False
+tevlit,t e v l i t,t e v l i d i,True,False
+tevrat,t e v r a t,t e v r a t ɯ,False,False
+tevsik,t e v s i k,t e v s i i,True,False
+teza:jyt,t e z a: j y t,t e z a: j y d y,True,False
+tezajyt,t e z a j y t,t e z a j y d y,True,False
+tezebzyp,t e z e b z y p,t e z e b z y b y,True,False
+tezek,t e z e k,t e z e i,True,False
+tezjit,t e z j i t,t e z j i d i,True,False
+tezviʧ,t e z v i ʧ,t e z v i: ʧ i,False,False
+teʃdit,t e ʃ d i t,t e ʃ d i d i,True,False
+teʃeddyt,t e ʃ e d d y t,t e ʃ e d d y t y,False,False
+teʃehhyt,t e ʃ e h h y t,t e ʃ e h h y d y,True,False
+teʃrifat,t e ʃ r i f a t,t e ʃ r i f a: t ɯ,False,False
+teʃrik,t e ʃ r i k,t e ʃ r i i,True,False
+teʃvik,t e ʃ v i k,t e ʃ v i k i,False,False
+teʒdit,t e ʒ d i t,t e ʒ d i d i,True,False
+teʤeddyt,t e ʤ e d d y t,t e ʤ e d d y d y,True,False
+teʤellyt,t e ʤ e l l y t,t e ʤ e l l y d y,True,False
+teʤerryt,t e ʤ e r r y t,t e ʤ e r r y d y,True,False
+tibet,t i b e t,t i b e t i,False,False
+tifduruk,t i f d u r u k,t i f d u r u u,True,False
+tiftik,t i f t i k,t i f t i i,True,False
+tijnet,t i j n e t,t i j n e t i,False,False
+tik,t i k,t i k i,False,False
+tiksinʧ,t i k s i n ʧ,t i k s i n ʤ i,True,False
+tiktak,t i k t a k,t i k t a ɯ,True,False
+tilʲa:vet,t i lʲ a: v e t,t i lʲ a: v e t i,False,False
+tilʲavet,t i lʲ a v e t,t i lʲ a v e t i,False,False
+timurlenk,t i m u r l e n k,t i m u r l e n g i,True,False
+tipik,t i p i k,t i p i i,True,False
+tirat,t i r a t,t i r a t ɯ,False,False
+tiroit,t i r o i t,t i r o i t i,False,False
+titrek,t i t r e k,t i t r e i,True,False
+tiʤa:ret,t i ʤ a: r e t,t i ʤ a: r e t i,False,False
+tojluk,t o j l u k,t o j l u u,True,False
+tojnak,t o j n a k,t o j n a ɯ,True,False
+tok,t o k,t o k u,False,False
+tokluk,t o k l u k,t o k l u u,True,False
+tombak,t o m b a k,t o m b a ɯ,True,False
+tombalak,t o m b a l a k,t o m b a l a ɯ,True,False
+tomruk,t o m r u k,t o m r u u,True,False
+tomurʤuk,t o m u r ʤ u k,t o m u r ʤ u u,True,False
+tonik,t o n i k,t o n i i,True,False
+tonluk,t o n l u k,t o n l u u,True,False
+top,t o p,t o p u,False,False
+topak,t o p a k,t o p a ɯ,True,False
+topalak,t o p a l a k,t o p a l a ɯ,True,False
+toparlak,t o p a r l a k,t o p a r l a ɯ,True,False
+topaʧ,t o p a ʧ,t o p a ʤ ɯ,True,False
+toprak,t o p r a k,t o p r a ɯ,True,False
+topuk,t o p u k,t o p u u,True,False
+torik,t o r i k,t o r i i,True,False
+tortop,t o r t o p,t o r t o p u,False,False
+tost,t o s t,t o s t u,False,False
+tostoparlak,t o s t o p a r l a k,t o s t o p a r l a ɯ,True,False
+trenʧkot,t r e n ʧ k o t,t r e n ʧ k o t u,False,False
+trioksit,t r i o k s i t,t r i o k s i t i,False,False
+trøst,t r ø s t,t r ø s t y,False,False
+tulumʤuk,t u l u m ʤ u k,t u l u m ʤ u u,True,False
+tulʲuat,t u lʲ u a t,t u lʲ u a t ɯ,False,False
+tumturak,t u m t u r a k,t u m t u r a ɯ,True,False
+tunʧ,t u n ʧ,t u n ʤ u,True,False
+turist,t u r i s t,t u r i s t i,False,False
+turp,t u r p,t u r b u,True,False
+turunʧ,t u r u n ʧ,t u r u n ʤ u,True,False
+turup,t u r u p,t u r u b u,True,False
+tutamak,t u t a m a k,t u t a m a ɯ,True,False
+tutarak,t u t a r a k,t u t a r a ɯ,True,False
+tutsak,t u t s a k,t u t s a ɯ,True,False
+tutuk,t u t u k,t u t u u,True,False
+tuvalet,t u v a l e t,t u v a l e t i,False,False
+tuzak,t u z a k,t u z a ɯ,True,False
+tyfek,t y f e k,t y f e i,True,False
+tyjaɯrlɯk,t y j a ɯ r l ɯ k,t y j a ɯ r l ɯ ɯ,True,False
+tykyryk,t y k y r y k,t y k y r y y,True,False
+tylbent,t y l b e n t,t y l b e n t i,False,False
+tymsek,t y m s e k,t y m s e i,True,False
+tynek,t y n e k,t y n e i,True,False
+typ,t y p,t y b y,True,False
+tyrk,t y r k,t y r k y,False,False
+tyrkbank,t y r k b a n k,t y r k b a n k ɯ,False,False
+tyrkijat,t y r k i j a t,t y r k i j a: t ɯ,False,False
+tyryk,t y r y k,t y r y y,True,False
+tyvit,t y v i t,t y v i t i,False,False
+tyzyk,t y z y k,t y z y y,True,False
+tøbank,t ø b a n k,t ø b a n k ɯ,False,False
+tøhmet,t ø h m e t,t ø h m e t i,False,False
+tɯk,t ɯ k,t ɯ k ɯ,False,False
+tɯkanɯk,t ɯ k a n ɯ k,t ɯ k a n ɯ ɯ,True,False
+tɯksɯrɯk,t ɯ k s ɯ r ɯ k,t ɯ k s ɯ r ɯ ɯ,True,False
+tɯktɯk,t ɯ k t ɯ k,t ɯ k t ɯ ɯ,True,False
+tɯkɯrdak,t ɯ k ɯ r d a k,t ɯ k ɯ r d a ɯ,True,False
+tɯp,t ɯ p,t ɯ b b ɯ,True,False
+tɯpatɯp,t ɯ p a t ɯ p,t ɯ p a t ɯ p ɯ,False,False
+tɯrafik,t ɯ r a f i k,t ɯ r a f i i,True,False
+tɯrak,t ɯ r a k,t ɯ r a ɯ,True,False
+tɯrampet,t ɯ r a m p e t,t ɯ r a m p e t i,False,False
+tɯransatlantik,t ɯ r a n s a t l a n t i k,t ɯ r a n s a t l a n t i i,True,False
+tɯransit,t ɯ r a n s i t,t ɯ r a n s i t i,False,False
+tɯravmatik,t ɯ r a v m a t i k,t ɯ r a v m a t i i,True,False
+tɯriptik,t ɯ r i p t i k,t ɯ r i p t i i,True,False
+tɯrmɯk,t ɯ r m ɯ k,t ɯ r m ɯ ɯ,True,False
+tɯrtɯk,t ɯ r t ɯ k,t ɯ r t ɯ ɯ,True,False
+u:rak,u: r a k,u: r a ɯ,True,False
+ufak,u f a k,u f a ɯ,True,False
+ufaʤɯk,u f a ʤ ɯ k,u f a ʤ ɯ ɯ,True,False
+ufu:net,u f u: n e t,u f u: n e t i,False,False
+ufuk,u f u k,u f u u,True,False
+uhuvvet,u h u v v e t,u h u v v e t i,False,False
+ujak,u j a k,u j a ɯ,True,False
+ujgunluk,u j g u n l u k,u j g u n l u u,True,False
+ujkuluk,u j k u l u k,u j k u l u u,True,False
+ujruk,u j r u k,u j r u u,True,False
+ulak,u l a k,u l a ɯ,True,False
+ulaʃɯk,u l a ʃ ɯ k,u l a ʃ ɯ ɯ,True,False
+uruk,u r u k,u r u u,True,False
+usanʧ,u s a n ʧ,u s a n ʤ ɯ,True,False
+ut,u t,u t u,False,False
+uta:rit,u t a: r i t,u t a: r i t i,False,False
+utanaʤak,u t a n a ʤ a k,u t a n a ʤ a ɯ,True,False
+uzak,u z a k,u z a ɯ,True,False
+uzluk,u z l u k,u z l u u,True,False
+uzunbaʤak,u z u n b a ʤ a k,u z u n b a ʤ a ɯ,True,False
+uʃak,u ʃ a k,u ʃ a ɯ,True,False
+uʧ,u ʧ,u ʤ u,True,False
+uʧak,u ʧ a k,u ʧ a ɯ,True,False
+uʧuk,u ʧ u k,u ʧ u u,True,False
+va:rijet,v a: r i j e t,v a: r i j e t i,False,False
+va:t,v a: t,v a: d i,True,False
+va:ʤip,v a: ʤ i p,v a: ʤ i b i,True,False
+vagonet,v a g o n e t,v a g o n e t i,False,False
+vaha:met,v a h a: m e t,v a h a: m e t i,False,False
+vahdet,v a h d e t,v a h d e d i,True,False
+vahʃet,v a h ʃ e t,v a h ʃ e t i,False,False
+vait,v a i t,v a i t i,False,False
+vakit,v a k i t,v a k t i,False,False
+vakvak,v a k v a k,v a k v a ɯ,True,False
+varak,v a r a k,v a r a ɯ,True,False
+varjant,v a r j a n t,v a r j a n t ɯ,False,False
+varlɯk,v a r l ɯ k,v a r l ɯ ɯ,True,False
+vasat,v a s a t,v a s a t ɯ,False,False
+vasijet,v a s i j e t,v a s i j e t i,False,False
+vat,v a t,v a t ɯ,False,False
+vazijet,v a z i j e t,v a z i j e t i,False,False
+vaʃak,v a ʃ a k,v a ʃ a ɯ,True,False
+vefat,v e f a t,v e f a: t ɯ,False,False
+vefijat,v e f i j a t,v e f i j a t ɯ,False,False
+vekilharʧ,v e k i l h a r ʧ,v e k i l h a r ʤ ɯ,True,False
+vekʲa:let,v e kʲ a: l e t,v e kʲ a: l e t i,False,False
+velʲa:jet,v e lʲ a: j e t,v e lʲ a: j e t i,False,False
+venedik,v e n e d i k,v e n e d i i,True,False
+vera:set,v e r a: s e t,v e r a: s e t i,False,False
+vereʤek,v e r e ʤ e k,v e r e ʤ e i,True,False
+vernik,v e r n i k,v e r n i i,True,False
+vesa:ik,v e s a: i k,v e s a: i k i,False,False
+vesa:jet,v e s a: j e t,v e s a: j e t i,False,False
+vesait,v e s a i t,v e s a i t i,False,False
+veza:ret,v e z a: r e t,v e z a: r e t i,False,False
+veʒd,v e ʒ d,v e ʒ d i,False,False
+veʤaip,v e ʤ a i p,v e ʤ a i b i,True,False
+vikont,v i k o n t,v i k o n t u,False,False
+vilʲa:jet,v i lʲ a: j e t,v i lʲ a: j e t i,False,False
+vinʧ,v i n ʧ,v i n ʧ i,False,False
+volespit,v o l e s p i t,v o l e s p i t i,False,False
+volt,v o l t,v o l t u,False,False
+vurtut,v u r t u t,v u r t u t u,False,False
+vuslat,v u s l a t,v u s l a t ɯ,False,False
+vysat,v y s a t,v y s a t ɯ,False,False
+vyʤut,v y ʤ u t,v y ʤ u: d u,True,False
+vɯʤɯk,v ɯ ʤ ɯ k,v ɯ ʤ ɯ ɯ,True,False
+ylfet,y l f e t,y l f e t i,False,False
+ymit,y m i t,y m i d i,True,False
+ymmet,y m m e t,y m m e t i,False,False
+ymyk,y m y k,y m y y,True,False
+ynsijet,y n s i j e t,y n s i j e t i,False,False
+yrat,y r a t,y r a t ɯ,False,False
+yreteʧ,y r e t e ʧ,y r e t e ʤ i,True,False
+yrkek,y r k e k,y r k e i,True,False
+yrolog,y r o l o g,y r o l o u,False,False
+yslʲup,y s lʲ u p,y s lʲ u: b u,True,False
+yst,y s t,y s t y,False,False
+ysta:d,y s t a: d,y s t a: d ɯ,False,False
+ystat,y s t a t,y s t a: d ɯ,True,False
+ystybeʧ,y s t y b e ʧ,y s t y b e ʧ i,False,False
+yvejik,y v e j i k,y v e j i k i,False,False
+yvejk,y v e j k,y v e j k i,False,False
+yzynʧ,y z y n ʧ,y z y n ʤ y,True,False
+yʃengeʧ,y ʃ e n g e ʧ,y ʃ e n g e ʧ i,False,False
+yʃenʧ,y ʃ e n ʧ,y ʃ e n ʤ i,True,False
+yʤret,y ʤ r e t,y ʤ r e t i,False,False
+yʧ,y ʧ,y ʧ y,False,False
+za:bit,z a: b i t,z a: b i t i,False,False
+za:fijet,z a: f i j e t,z a: f i j e t i,False,False
+za:id,z a: i d,z a: i d i,False,False
+za:tylʤenp,z a: t y l ʤ e n p,z a: t y l ʤ e n b i,True,False
+zabɯt,z a b ɯ t,z a b t ɯ,False,False
+zahmet,z a h m e t,z a h m e t i,False,False
+zait,z a i t,z a i t i,False,False
+zambak,z a m b a k,z a m b a ɯ,True,False
+zamk,z a m k,z a m k ɯ,False,False
+zanaat,z a n a a t,z a n a a t i,False,False
+zangoʧ,z a n g o ʧ,z a n g o ʧ u,False,False
+zapt,z a p t,z a p t ɯ,False,False
+zarp,z a r p,z a r b ɯ,True,False
+zart,z a r t,z a r t ɯ,False,False
+zartzurt,z a r t z u r t,z a r t z u r t u,False,False
+zaru:ret,z a r u: r e t,z a r u: r e: t i,False,False
+zat,z a t,z a t ɯ,False,False
+zeamet,z e a m e t,z e a m e t i,False,False
+zeberʤet,z e b e r ʤ e t,z e b e r ʤ e t i,False,False
+zehap,z e h a p,z e h a: b ɯ,True,False
+zejbek,z e j b e k,z e j b e i,True,False
+zejt,z e j t,z e j t i,False,False
+zekʲa:vet,z e kʲ a: v e t,z e kʲ a: v e t i,False,False
+zekʲat,z e kʲ a t,z e kʲ a t ɯ,False,False
+zemberek,z e m b e r e k,z e m b e r e i,True,False
+zenaat,z e n a a t,z e n a a t i,False,False
+zerdyʃt,z e r d y ʃ t,z e r d y ʃ t y,False,False
+zerk,z e r k,z e r k i,False,False
+zerzevat,z e r z e v a t,z e r z e v a: t ɯ,False,False
+zevat,z e v a t,z e v a: t ɯ,False,False
+zevk,z e v k,z e v k i,False,False
+zevzek,z e v z e k,z e v z e i,True,False
+zift,z i f t,z i f t i,False,False
+zija:fet,z i j a: f e t,z i j a: f e t i,False,False
+zijnet,z i j n e t,z i j n e t i,False,False
+zikzak,z i k z a k,z i k z a ɯ,True,False
+zillet,z i l l e t,z i l l e t i,False,False
+zimmet,z i m m e t,z i m m e t i,False,False
+ziraat,z i r a a t,z i r a a t i,False,False
+zirzop,z i r z o p,z i r z o b u,True,False
+zonk,z o n k,z o n k u,False,False
+zuhurat,z u h u r a t,z u h u r a t ɯ,False,False
+zulmet,z u l m e t,z u l m e t i,False,False
+zymryt,z y m r y t,z y m r y d y,True,False
+zyrrijet,z y r r i j e t,z y r r i j e t i,False,False
+zyyrt,z y y r t,z y y r t y,False,False
+zɯlgɯt,z ɯ l g ɯ t,z ɯ l g ɯ t ɯ,False,False
+zɯndɯk,z ɯ n d ɯ k,z ɯ n d ɯ ɯ,True,False
+zɯnk,z ɯ n k,z ɯ n k ɯ,False,False
+zɯppadak,z ɯ p p a d a k,z ɯ p p a d a ɯ,True,False
+zɯpzɯp,z ɯ p z ɯ p,z ɯ p z ɯ b ɯ,True,False
+zɯrlak,z ɯ r l a k,z ɯ r l a ɯ,True,False
+zɯrnɯk,z ɯ r n ɯ k,z ɯ r n ɯ ɯ,True,False
+zɯrt,z ɯ r t,z ɯ r t ɯ,False,False
+zɯrtzɯrt,z ɯ r t z ɯ r t,z ɯ r t z ɯ r t ɯ,False,False
+zɯt,z ɯ t,z ɯ t ɯ,False,False
+øbek,ø b e k,ø b e i,True,False
+ød,ø d,ø d y,False,False
+ødlek,ø d l e k,ø d l e i,True,False
+ødynʧ,ø d y n ʧ,ø d y n ʤ y,True,False
+ølʧek,ø l ʧ e k,ø l ʧ e i,True,False
+ønajak,ø n a j a k,ø n a j a ɯ,True,False
+ønlyk,ø n l y k,ø n l y y,True,False
+øpyʤyk,ø p y ʤ y k,ø p y ʤ y y,True,False
+ørdek,ø r d e k,ø r d e i,True,False
+ørgyt,ø r g y t,ø r g y t y,False,False
+ørnek,ø r n e k,ø r n e i,True,False
+ørymʤek,ø r y m ʤ e k,ø r y m ʤ e i,True,False
+øyt,ø y t,ø y t y,False,False
+øzaɯrlɯk,ø z a ɯ r l ɯ k,ø z a ɯ r l ɯ ɯ,True,False
+øzerk,ø z e r k,ø z e r k i,False,False
+øzet,ø z e t,ø z e t i,False,False
+øzlyk,ø z l y k,ø z l y y,True,False
+øʧ,ø ʧ,ø ʤ y,True,False
+ɯrak,ɯ r a k,ɯ r a ɯ,True,False
+ɯrgat,ɯ r g a t,ɯ r g a t ɯ,False,False
+ɯrk,ɯ r k,ɯ r k ɯ,False,False
+ɯrmak,ɯ r m a k,ɯ r m a ɯ,True,False
+ɯskat,ɯ s k a t,ɯ s k a: t ɯ,False,False
+ɯslahat,ɯ s l a h a t,ɯ s l a h a t ɯ,False,False
+ɯslak,ɯ s l a k,ɯ s l a ɯ,True,False
+ɯspanak,ɯ s p a n a k,ɯ s p a n a ɯ,True,False
+ɯstɯrap,ɯ s t ɯ r a p,ɯ s t ɯ r a: b ɯ,True,False
+ɯsɯrɯk,ɯ s ɯ r ɯ k,ɯ s ɯ r ɯ ɯ,True,False
+ɯʃɯk,ɯ ʃ ɯ k,ɯ ʃ ɯ ɯ,True,False
+ɯʃɯldak,ɯ ʃ ɯ l d a k,ɯ ʃ ɯ l d a ɯ,True,False
+ɯʃɯtaʧ,ɯ ʃ ɯ t a ʧ,ɯ ʃ ɯ t a ʤ ɯ,True,False
+ʃa:d,ʃ a: d,ʃ a: d ɯ,False,False
+ʃa:hit,ʃ a: h i t,ʃ a: h i d i,True,False
+ʃa:jet,ʃ a: j e t,ʃ a: j e t i,False,False
+ʃafak,ʃ a f a k,ʃ a f a ɯ,True,False
+ʃaft,ʃ a f t,ʃ a f t ɯ,False,False
+ʃahadet,ʃ a h a d e t,ʃ a h a d e t i,False,False
+ʃahlɯk,ʃ a h l ɯ k,ʃ a h l ɯ ɯ,True,False
+ʃak,ʃ a k,ʃ a k ɯ,False,False
+ʃaka:vet,ʃ a k a: v e t,ʃ a k a: v e t i,False,False
+ʃakak,ʃ a k a k,ʃ a k a ɯ,True,False
+ʃakkadak,ʃ a k k a d a k,ʃ a k k a d a ɯ,True,False
+ʃakrak,ʃ a k r a k,ʃ a k r a ɯ,True,False
+ʃakɯrt,ʃ a k ɯ r t,ʃ a k ɯ r t ɯ,False,False
+ʃakʃak,ʃ a k ʃ a k,ʃ a k ʃ a ɯ,True,False
+ʃap,ʃ a p,ʃ a p ɯ,False,False
+ʃaplak,ʃ a p l a k,ʃ a p l a ɯ,True,False
+ʃapʃap,ʃ a p ʃ a p,ʃ a p ʃ a p ɯ,False,False
+ʃarap,ʃ a r a p,ʃ a r a b ɯ,True,False
+ʃark,ʃ a r k,ʃ a r k ɯ,False,False
+ʃarkadak,ʃ a r k a d a k,ʃ a r k a d a ɯ,True,False
+ʃarolop,ʃ a r o l o p,ʃ a r o l o b u,True,False
+ʃart,ʃ a r t,ʃ a r t ɯ,False,False
+ʃatafat,ʃ a t a f a t,ʃ a t a f a t ɯ,False,False
+ʃeamet,ʃ e a m e t,ʃ e a m e t i,False,False
+ʃebek,ʃ e b e k,ʃ e b e i,True,False
+ʃedit,ʃ e d i t,ʃ e d i d i,True,False
+ʃefaat,ʃ e f a a t,ʃ e f a a t i,False,False
+ʃefik,ʃ e f i k,ʃ e f i i,True,False
+ʃefkat,ʃ e f k a t,ʃ e f k a t i,False,False
+ʃeflik,ʃ e f l i k,ʃ e f l i i,True,False
+ʃeha:det,ʃ e h a: d e t,ʃ e h a: d e t i,False,False
+ʃehit,ʃ e h i t,ʃ e h i d i,True,False
+ʃehvet,ʃ e h v e t,ʃ e h v e t i,False,False
+ʃejhlik,ʃ e j h l i k,ʃ e j h l i i,True,False
+ʃeka:vet,ʃ e k a: v e t,ʃ e k a: v e t i,False,False
+ʃenaat,ʃ e n a a t,ʃ e n a a t i,False,False
+ʃenlik,ʃ e n l i k,ʃ e n l i i,True,False
+ʃerbet,ʃ e r b e t,ʃ e r b e t i,False,False
+ʃeriat,ʃ e r i a t,ʃ e r i a t ɯ,False,False
+ʃerik,ʃ e r i k,ʃ e r i i,True,False
+ʃevk,ʃ e v k,ʃ e v k i,False,False
+ʃezlong,ʃ e z l o n g,ʃ e z l o n g u,False,False
+ʃeʤa:t,ʃ e ʤ a: t,ʃ e ʤ a: t ɯ,False,False
+ʃiddet,ʃ i d d e t,ʃ i d d e t i,False,False
+ʃikʲa:jet,ʃ i kʲ a: j e t,ʃ i kʲ a: j e t i,False,False
+ʃilt,ʃ i l t,ʃ i l t i,False,False
+ʃimdiʤik,ʃ i m d i ʤ i k,ʃ i m d i ʤ i i,True,False
+ʃimʃek,ʃ i m ʃ e k,ʃ i m ʃ e i,True,False
+ʃipʃak,ʃ i p ʃ a k,ʃ i p ʃ a ɯ,True,False
+ʃirk,ʃ i r k,ʃ i r k i,False,False
+ʃirket,ʃ i r k e t,ʃ i r k e t i,False,False
+ʃirret,ʃ i r r e t,ʃ i r r e t i,False,False
+ʃiʃik,ʃ i ʃ i k,ʃ i ʃ i i,True,False
+ʃok,ʃ o k,ʃ o k u,False,False
+ʃort,ʃ o r t,ʃ o r t u,False,False
+ʃubat,ʃ u b a t,ʃ u b a t ɯ,False,False
+ʃurup,ʃ u r u p,ʃ u r u b u,True,False
+ʃut,ʃ u t,ʃ u t u,False,False
+ʃyhut,ʃ y h u t,ʃ y h u d u,True,False
+ʃyt,ʃ y t,ʃ y t y,False,False
+ʃøhret,ʃ ø h r e t,ʃ ø h r e t i,False,False
+ʃɯk,ʃ ɯ k,ʃ ɯ k ɯ,False,False
+ʃɯllɯk,ʃ ɯ l l ɯ k,ʃ ɯ l l ɯ ɯ,True,False
+ʃɯmarɯk,ʃ ɯ m a r ɯ k,ʃ ɯ m a r ɯ ɯ,True,False
+ʃɯppadak,ʃ ɯ p p a d a k,ʃ ɯ p p a d a ɯ,True,False
+ʃɯpʃɯp,ʃ ɯ p ʃ ɯ p,ʃ ɯ p ʃ ɯ b ɯ,True,False
+ʒant,ʒ a n t,ʒ a n t ɯ,False,False
+ʒenetik,ʒ e n e t i k,ʒ e n e t i i,True,False
+ʒeofizik,ʒ e o f i z i k,ʒ e o f i z i i,True,False
+ʒest,ʒ e s t,ʒ e s t i,False,False
+ʒet,ʒ e t,ʒ e t i,False,False
+ʒilet,ʒ i l e t,ʒ i l e t i,False,False
+ʒimnastik,ʒ i m n a s t i k,ʒ i m n a s t i i,True,False
+ʒinekolog,ʒ i n e k o l o g,ʒ i n e k o l o u,False,False
+ʒyp,ʒ y p,ʒ y p y,False,False
+ʒyt,ʒ y t,ʒ y t y,False,False
+ʤa:nip,ʤ a: n i p,ʤ a: n i b i,True,False
+ʤa:zip,ʤ a: z i p,ʤ a: z i b i,True,False
+ʤamdolap,ʤ a m d o l a p,ʤ a m d o l a b ɯ,True,False
+ʤart,ʤ a r t,ʤ a r t ɯ,False,False
+ʤartlak,ʤ a r t l a k,ʤ a r t l a ɯ,True,False
+ʤasʤavlak,ʤ a s ʤ a v l a k,ʤ a s ʤ a v l a ɯ,True,False
+ʤavlak,ʤ a v l a k,ʤ a v l a ɯ,True,False
+ʤaʤɯk,ʤ a ʤ ɯ k,ʤ a ʤ ɯ k ɯ,False,False
+ʤeberrut,ʤ e b e r r u t,ʤ e b e r r u t u,False,False
+ʤeha:let,ʤ e h a: l e t,ʤ e h a: l e t i,False,False
+ʤeht,ʤ e h t,ʤ e h t i,False,False
+ʤela:det,ʤ e l a: d e t,ʤ e l a: d e t i,False,False
+ʤelep,ʤ e l e p,ʤ e l e b i,True,False
+ʤelp,ʤ e l p,ʤ e l b i,True,False
+ʤelʲlʲat,ʤ e lʲ lʲ a t,ʤ e lʲ lʲ a d ɯ,True,False
+ʤemaat,ʤ e m a a t,ʤ e m a a t i,False,False
+ʤemijet,ʤ e m i j e t,ʤ e m i j e t i,False,False
+ʤena:bet,ʤ e n a: b e t,ʤ e n a: b e t i,False,False
+ʤenap,ʤ e n a p,ʤ e n a b ɯ,True,False
+ʤenk,ʤ e n k,ʤ e n g i,True,False
+ʤennet,ʤ e n n e t,ʤ e n n e t i,False,False
+ʤenup,ʤ e n u p,ʤ e n u b u,True,False
+ʤep,ʤ e p,ʤ e b i,True,False
+ʤerahat,ʤ e r a h a t,ʤ e r a h a t i,False,False
+ʤesa:met,ʤ e s a: m e t,ʤ e s a: m e t i,False,False
+ʤesa:ret,ʤ e s a: r e t,ʤ e s a: r e t i,False,False
+ʤevap,ʤ e v a p,ʤ e v a: b ɯ,True,False
+ʤezb,ʤ e z b,ʤ e z b i,False,False
+ʤibinlik,ʤ i b i n l i k,ʤ i b i n l i i,True,False
+ʤihet,ʤ i h e t,ʤ i h e t i,False,False
+ʤijak,ʤ i j a k,ʤ i j a ɯ,True,False
+ʤijakʤijak,ʤ i j a k ʤ i j a k,ʤ i j a k ʤ i j a ɯ,True,False
+ʤilbent,ʤ i l b e n t,ʤ i l b e n t i,False,False
+ʤilt,ʤ i l t,ʤ i l d i,True,False
+ʤina:jet,ʤ i n a: j e t,ʤ i n a: j e t i,False,False
+ʤinnet,ʤ i n n e t,ʤ i n n e t i,False,False
+ʤip,ʤ i p,ʤ i p i,False,False
+ʤivelek,ʤ i v e l e k,ʤ i v e l e i,True,False
+ʤizvit,ʤ i z v i t,ʤ i z v i t i,False,False
+ʤonkikirik,ʤ o n k i k i r i k,ʤ o n k i k i r i i,True,False
+ʤop,ʤ o p,ʤ o b u,True,False
+ʤuk,ʤ u k,ʤ u k u,False,False
+ʤumbadak,ʤ u m b a d a k,ʤ u m b a d a ɯ,True,False
+ʤup,ʤ u p,ʤ u p u,False,False
+ʤuppadak,ʤ u p p a d a k,ʤ u p p a d a ɯ,True,False
+ʤy:ret,ʤ y: r e t,ʤ y: r e t i,False,False
+ʤymbyrʤemaat,ʤ y m b y r ʤ e m a a t,ʤ y m b y r ʤ e m a a t i,False,False
+ʤyrmymeʃhut,ʤ y r m y m e ʃ h u t,ʤ y r m y m e ʃ h u d u,True,False
+ʤyʤyk,ʤ y ʤ y k,ʤ y ʤ y y,True,False
+ʤømert,ʤ ø m e r t,ʤ ø m e r t i,False,False
+ʤɯlk,ʤ ɯ l k,ʤ ɯ l k ɯ,False,False
+ʤɯnʤɯk,ʤ ɯ n ʤ ɯ k,ʤ ɯ n ʤ ɯ ɯ,True,False
+ʤɯrlak,ʤ ɯ r l a k,ʤ ɯ r l a ɯ,True,False
+ʤɯrtlak,ʤ ɯ r t l a k,ʤ ɯ r t l a ɯ,True,False
+ʤɯvɯk,ʤ ɯ v ɯ k,ʤ ɯ v ɯ ɯ,True,False
+ʧabuk,ʧ a b u k,ʧ a b u u,True,False
+ʧabuʤak,ʧ a b u ʤ a k,ʧ a b u ʤ a ɯ,True,False
+ʧabuʤaʤɯk,ʧ a b u ʤ a ʤ ɯ k,ʧ a b u ʤ a ʤ ɯ ɯ,True,False
+ʧajlak,ʧ a j l a k,ʧ a j l a ɯ,True,False
+ʧajlɯk,ʧ a j l ɯ k,ʧ a j l ɯ ɯ,True,False
+ʧakɯʃɯk,ʧ a k ɯ ʃ ɯ k,ʧ a k ɯ ʃ ɯ ɯ,True,False
+ʧalarsaat,ʧ a l a r s a a t,ʧ a l a r s a a t i,False,False
+ʧalɯk,ʧ a l ɯ k,ʧ a l ɯ ɯ,True,False
+ʧanak,ʧ a n a k,ʧ a n a ɯ,True,False
+ʧanaklɯk,ʧ a n a k l ɯ k,ʧ a n a k l ɯ ɯ,True,False
+ʧap,ʧ a p,ʧ a p ɯ,False,False
+ʧapraʃɯk,ʧ a p r a ʃ ɯ k,ʧ a p r a ʃ ɯ ɯ,True,False
+ʧaput,ʧ a p u t,ʧ a p u t u,False,False
+ʧark,ʧ a r k,ʧ a r k ɯ,False,False
+ʧarlɯk,ʧ a r l ɯ k,ʧ a r l ɯ ɯ,True,False
+ʧarmɯk,ʧ a r m ɯ k,ʧ a r m ɯ ɯ,True,False
+ʧarpɯk,ʧ a r p ɯ k,ʧ a r p ɯ ɯ,True,False
+ʧarɯk,ʧ a r ɯ k,ʧ a r ɯ ɯ,True,False
+ʧarʧabuk,ʧ a r ʧ a b u k,ʧ a r ʧ a b u u,True,False
+ʧatapat,ʧ a t a p a t,ʧ a t a p a t ɯ,False,False
+ʧatlak,ʧ a t l a k,ʧ a t l a ɯ,True,False
+ʧatɯk,ʧ a t ɯ k,ʧ a t ɯ ɯ,True,False
+ʧatɯʃɯk,ʧ a t ɯ ʃ ɯ k,ʧ a t ɯ ʃ ɯ ɯ,True,False
+ʧaʃɯt,ʧ a ʃ ɯ t,ʧ a ʃ ɯ d ɯ,True,False
+ʧejrek,ʧ e j r e k,ʧ e j r e i,True,False
+ʧek,ʧ e k,ʧ e k i,False,False
+ʧekap,ʧ e k a p,ʧ e k a b ɯ,True,False
+ʧekek,ʧ e k e k,ʧ e k e i,True,False
+ʧekeʤek,ʧ e k e ʤ e k,ʧ e k e ʤ e i,True,False
+ʧekik,ʧ e k i k,ʧ e k i k i,False,False
+ʧekirdeʤik,ʧ e k i r d e ʤ i k,ʧ e k i r d e ʤ i i,True,False
+ʧekiʧ,ʧ e k i ʧ,ʧ e k i ʤ i,True,False
+ʧekmekat,ʧ e k m e k a t,ʧ e k m e k a t ɯ,False,False
+ʧekoslovak,ʧ e k o s l o v a k,ʧ e k o s l o v a k ɯ,False,False
+ʧekʧek,ʧ e k ʧ e k,ʧ e k ʧ e i,True,False
+ʧelenk,ʧ e l e n k,ʧ e l e n g i,True,False
+ʧelik,ʧ e l i k,ʧ e l i i,True,False
+ʧeliʃik,ʧ e l i ʃ i k,ʧ e l i ʃ i i,True,False
+ʧelɯnʧ,ʧ e l ɯ n ʧ,ʧ e l ɯ n ʤ ɯ,True,False
+ʧentik,ʧ e n t i k,ʧ e n t i i,True,False
+ʧerʧøp,ʧ e r ʧ ø p,ʧ e r ʧ ø p y,False,False
+ʧevirgeʧ,ʧ e v i r g e ʧ,ʧ e v i r g e ʧ i,False,False
+ʧevrik,ʧ e v r i k,ʧ e v r i i,True,False
+ʧeʃit,ʧ e ʃ i t,ʧ e ʃ i d i,True,False
+ʧi:lik,ʧ i: l i k,ʧ i: l i i,True,False
+ʧift,ʧ i f t,ʧ i f t i,False,False
+ʧiklet,ʧ i k l e t,ʧ i k l e t i,False,False
+ʧilek,ʧ i l e k,ʧ i l e i,True,False
+ʧimdik,ʧ i m d i k,ʧ i m d i i,True,False
+ʧimenlik,ʧ i m e n l i k,ʧ i m e n l i i,True,False
+ʧinakop,ʧ i n a k o p,ʧ i n e k o p u,False,False
+ʧit,ʧ i t,ʧ i t i,False,False
+ʧitlembik,ʧ i t l e m b i k,ʧ i t l e m b i k i,False,False
+ʧizeʤek,ʧ i z e ʤ e k,ʧ i z e ʤ e i,True,False
+ʧiʧek,ʧ i ʧ e k,ʧ i ʧ e i,True,False
+ʧok,ʧ o k,ʧ o k u,False,False
+ʧokluk,ʧ o k l u k,ʧ o k l u u,True,False
+ʧolak,ʧ o l a k,ʧ o l a ɯ,True,False
+ʧoluk,ʧ o l u k,ʧ o l u u,True,False
+ʧolukʧoʤuk,ʧ o l u k ʧ o ʤ u k,ʧ o l u k ʧ o ʤ u u,True,False
+ʧomak,ʧ o m a k,ʧ o m a ɯ,True,False
+ʧorak,ʧ o r a k,ʧ o r a ɯ,True,False
+ʧorap,ʧ o r a p,ʧ o r a b ɯ,True,False
+ʧounluk,ʧ o u n l u k,ʧ o u n l u u,True,False
+ʧoʤuk,ʧ o ʤ u k,ʧ o ʤ u u,True,False
+ʧulluk,ʧ u l l u k,ʧ u l l u u,True,False
+ʧyk,ʧ y k,ʧ y k y,False,False
+ʧøkyk,ʧ ø k y k,ʧ ø k y y,True,False
+ʧømlek,ʧ ø m l e k,ʧ ø m l e i,True,False
+ʧøp,ʧ ø p,ʧ ø p y,False,False
+ʧørek,ʧ ø r e k,ʧ ø r e i,True,False
+ʧɯfɯt,ʧ ɯ f ɯ t,ʧ ɯ f ɯ t ɯ,False,False
+ʧɯkaʤak,ʧ ɯ k a ʤ a k,ʧ ɯ k a ʤ a ɯ,True,False
+ʧɯkɯk,ʧ ɯ k ɯ k,ʧ ɯ k ɯ ɯ,True,False
+ʧɯngɯrak,ʧ ɯ n g ɯ r a k,ʧ ɯ n g ɯ r a ɯ,True,False
+ʧɯplak,ʧ ɯ p l a k,ʧ ɯ p l a ɯ,True,False
+ʧɯrɯlʧɯplak,ʧ ɯ r ɯ l ʧ ɯ p l a k,ʧ ɯ r ɯ l ʧ ɯ p l a ɯ,True,False
+ʧɯtʧɯt,ʧ ɯ t ʧ ɯ t,ʧ ɯ t ʧ ɯ t ɯ,False,False
+ʤet,ʤ e t,ʤ e t i,False,True
+ʤet,ʤ e t,ʤ e d d i,True,True
+mert,m e r t,m e r t i,False,True
+mert,m e r t,m e r d i,True,True
+bent,b e n t,b e n t i,False,True
+bent,b e n t,b e n d i,True,True
+sejjat,s e j j a t,s e j j a t ɯ,False,True
+sejjat,s e j j a t,s e j j a: d ɯ,True,True
+ziljet,z i l j e t,z i l j e t i,False,True
+ziljet,z i l j e t,z i l j e d i,True,True
+mevlit,m e v l i t,m e v l i t i,False,True
+mevlit,m e v l i t,m e v l i d i,True,True
+nevmit,n e v m i t,n e v m i t i,False,True
+nevmit,n e v m i t,n e v m i d i,True,True
+teʤrit,t e ʤ r i t,t e ʤ r i t i,False,True
+teʤrit,t e ʤ r i t,t e ʤ r i d i,True,True
+temʤit,t e m ʤ i t,t e m ʤ i t i,False,True
+temʤit,t e m ʤ i t,t e m ʤ i d i,True,True
+tevhit,t e v h i t,t e v h i t i,False,True
+tevhit,t e v h i t,t e v h i d i,True,True
+hajdut,h a j d u t,h a j d u t u,False,True
+hajdut,h a j d u t,h a j d u d u,True,True
+mahdut,m a h d u t,m a h d u t u,False,True
+mahdut,m a h d u t,m a h d u d u,True,True
+nemrut,n e m r u t,n e m r u t u,False,True
+nemrut,n e m r u t,n e m r u d u,True,True
+mystefit,m y s t e f i t,m y s t e f i t i,False,True
+mystefit,m y s t e f i t,m y s t e f i d i,True,True
+muttarit,m u t t a r i t,m u t t a r i t i,False,True
+muttarit,m u t t a r i t,m u t t a r i d i,True,True
+mystebit,m y s t e b i t,m y s t e b i t i,False,True
+mystebit,m y s t e b i t,m y s t e b i d i,True,True
+mystait,m y s t a i t,m y s t a i t i,False,True
+mystait,m y s t a i t,m y s t a i d i,True,True
+ʤihat,ʤ i h a t,ʤ i h a d ɯ,True,True
+ʤihat,ʤ i h a t,ʤ i h a t ɯ,False,True
+fesat,f e s a t,f e s a t ɯ,False,True
+fesat,f e s a t,f e s a d ɯ,True,True
+hasat,h a s a t,h a s a t ɯ,False,True
+hasat,h a s a t,h a s a d ɯ,True,True
+kesat,k e s a t,k e s a t ɯ,False,True
+kesat,k e s a t,k e s a d ɯ,True,True
+makat,m a k a t,m a k a t ɯ,False,True
+makat,m a k a t,m a k a d ɯ,True,True
+masat,m a s a t,m a s a t ɯ,False,True
+masat,m a s a t,m a s a d ɯ,True,True
+mezat,m e z a t,m e z a t ɯ,False,True
+mezat,m e z a t,m e z a d ɯ,True,True
+pulat,p u l a t,p u l a t ɯ,False,True
+pulat,p u l a t,p u l a d ɯ,True,True
+tezat,t e z a t,t e z a t ɯ,False,True
+tezat,t e z a t,t e z a d ɯ,True,True
+ʤeket,ʤ e k e t,ʤ e k e d i,True,True
+ʤeket,ʤ e k e t,ʤ e k e t i,False,True
+ʤeset,ʤ e s e t,ʤ e s e t i,False,True
+ʤeset,ʤ e s e t,ʤ e s e d i,True,True
+haset,h a s e t,h a s e t i,False,True
+haset,h a s e t,h a s e d i,True,True
+medet,m e d e t,m e d e t i,False,True
+medet,m e d e t,m e d e d i,True,True
+senet,s e n e t,s e n e t i,False,True
+senet,s e n e t,s e n e d i,True,True
+velet,v e l e t,v e l e t i,False,True
+velet,v e l e t,v e l e d i,True,True
+ʧivit,ʧ i v i t,ʧ i v i t i,False,True
+ʧivit,ʧ i v i t,ʧ i v i d i,True,True
+ʤedit,ʤ e d i t,ʤ e d i t i,False,True
+ʤedit,ʤ e d i t,ʤ e d i d i,True,True
+ʤirit,ʤ i r i t,ʤ i r i t i,False,True
+ʤirit,ʤ i r i t,ʤ i r i d i,True,True
+kadit,k a d i t,k a d i t i,False,True
+kadit,k a d i t,k a d i d i,True,True
+myfit,m y f i t,m y f i t i,False,True
+myfit,m y f i t,m y f i d i,True,True
+nakit,n a k i t,n a k i t i,False,True
+nakit,n a k i t,n a k i d i,True,True
+reʃit,r e ʃ i t,r e ʃ i t i,False,True
+reʃit,r e ʃ i t,r e ʃ i d i,True,True
+ʃerit,ʃ e r i t,ʃ e r i t i,False,True
+ʃerit,ʃ e r i t,ʃ e r i d i,True,True
+tirit,t i r i t,t i r i t i,False,True
+tirit,t i r i t,t i r i d i,True,True
+lʲahit,lʲ a h i t,lʲ a h i t i,False,True
+lʲahit,lʲ a h i t,lʲ a h i d i,True,True
+tejit,t e j i t,t e j i d i,True,True
+tejit,t e j i t,t e j i t i,False,True
+hamut,h a m u t,h a m u t u,False,True
+hamut,h a m u t,h a m u d u,True,True
+mesut,m e s u t,m e s u t u,False,True
+mesut,m e s u t,m e s u d u,True,True
+velut,v e l u t,v e l u t u,False,True
+velut,v e l u t,v e l u d u,True,True
+myʤerret,m y ʤ e r r e t,m y ʤ e r r e t i,False,True
+myʤerret,m y ʤ e r r e t,m y ʤ e r r e d i,True,True
+tarassut,t a r a s s u t,t a r a s s u t u,False,True
+tarassut,t a r a s s u t,t a r a s s u d u,True,True
+tereddyt,t e r e d d y t,t e r e d d y t y,False,True
+tereddyt,t e r e d d y t,t e r e d d y d y,True,True
+mytereddit,m y t e r e d d i t,m y t e r e d d i t i,False,True
+mytereddit,m y t e r e d d i t,m y t e r e d d i d i,True,True
+sarɯkanat,s a r ɯ k a n a t,s a r ɯ k a n a t ɯ,False,True
+sarɯkanat,s a r ɯ k a n a t,s a r ɯ k a n a d ɯ,True,True
+myteza:jit,m y t e z a: j i t,m y t e z a: j i t i,False,True
+myteza:jit,m y t e z a: j i t,m y t e z a: j i d i,True,True
+mytesa:nit,m y t e s a: n i t,m y t e s a: n i t i,False,True
+mytesa:nit,m y t e s a: n i t,m y t e s a: n i d i,True,True
+ba:dat,b a: d a t,b a: d a t ɯ,False,True
+ba:dat,b a: d a t,b a: d a d ɯ,True,True
+ta:dat,t a: d a t,t a: d a t ɯ,False,True
+ta:dat,t a: d a t,t a: d a: d ɯ,True,True
+ma:bet,m a: b e t,m a: b e t i,False,True
+ma:bet,m a: b e t,m a: b e d i,True,True
+fa:sit,f a: s i t,f a: s i t i,False,True
+fa:sit,f a: s i t,f a: s i d i,True,True
+te:kit,t e: k i t,t e: k i t i,False,True
+te:kit,t e: k i t,t e: k i d i,True,True
+va:hit,v a: h i t,v a: h i t i,False,True
+va:hit,v a: h i t,v a: h i d i,True,True
+va:rit,v a: r i t,v a: r i t i,False,True
+va:rit,v a: r i t,v a: r i d i,True,True
+ra:sɯt,r a: s ɯ t,r a: s ɯ t ɯ,False,True
+ra:sɯt,r a: s ɯ t,r a: s ɯ d ɯ,True,True
+ma:hut,m a: h u t,m a: h u t u,False,True
+ma:hut,m a: h u t,m a: h u d u,True,True
+na:mert,n a: m e r t,n a: m e r t i,False,True
+na:mert,n a: m e r t,n a: m e r d i,True,True
+imdat,i m d a t,i m d a: d ɯ,True,True
+irʃat,i r ʃ a t,i r ʃ a t ɯ,False,True
+irʃat,i r ʃ a t,i r ʃ a d ɯ,True,True
+armut,a r m u t,a r m u t u,False,True
+armut,a r m u t,a r m u d u,True,True
+infirat,i n f i r a t,i n f i r a: t ɯ,False,True
+infirat,i n f i r a t,i n f i r a: d ɯ,True,True
+arnavut,a r n a v u t,a r n a v u t u,False,True
+arnavut,a r n a v u t,a r n a v u d u,True,True
+akit,a k i t,a k i t i,False,True
+akit,a k i t,a k i d i,True,True
+ijot,i j o t,i j o t u,False,True
+ijot,i j o t,i j o d u,True,True
+umut,u m u t,u m u: t u,False,True
+umut,u m u t,u m u d u,True,True
+anut,a n u t,a n u t u,False,True
+anut,a n u t,a n u d u,True,True
+avurt,a v u r t,a v u r t u,False,True
+avurt,a v u r t,a v u r d u,True,True
+inikat,i n i k a t,i n i k a: t ɯ,False,True
+inikat,i n i k a t,i n i k a: d ɯ,True,True
+ilelebet,i l e l e b e t,i l e l e b e t i,False,True
+ilelebet,i l e l e b e t,i l e l e b e d i,True,True
+aɯt,a ɯ t,a ɯ t ɯ,False,True
+aɯt,a ɯ t,a ɯ d ɯ,True,True
+gøk,g ø k,g ø k y,False,True
+gøk,g ø k,g ø y,True,True
+tetkik,t e t k i k,t e t k i k i,False,True
+tetkik,t e t k i k,t e t k i i,True,True
+benlik,b e n l i k,b e n l i k i,False,True
+benlik,b e n l i k,b e n l i i,True,True
+temellyk,t e m e l l y k,t e m e l l y y,True,True
+temellyk,t e m e l l y k,t e m e l l y k y,False,True
+salaʤak,s a l a ʤ a k,s a l a ʤ a ɯ,True,True
+salaʤak,s a l a ʤ a k,s a l a ʤ a k ɯ,False,True
+sa:lik,s a: l i k,s a: l i k i,False,True
+sa:lik,s a: l i k,s a: l i i,True,True
+ta:rik,t a: r i k,t a: r i k i,False,True
+ta:rik,t a: r i k,t a: r i i,True,True
+emlʲak,e m lʲ a k,e m lʲ a ɯ,True,True
+emlʲak,e m lʲ a k,e m lʲ a k i,False,True
+infilʲak,i n f i lʲ a k,i n f i lʲ a ɯ,True,True
+infilʲak,i n f i lʲ a k,i n f i lʲ a k i,False,True
+orak,o r a k,o r a k ɯ,False,True
+orak,o r a k,o r a ɯ,True,True
+fajrap,f a j r a p,f a j r a b ɯ,True,True
+fajrap,f a j r a p,f a j r a p ɯ,False,True
+matkap,m a t k a p,m a t k a p ɯ,False,True
+matkap,m a t k a p,m a t k a b ɯ,True,True
+ʃilep,ʃ i l e p,ʃ i l e p i,False,True
+ʃilep,ʃ i l e p,ʃ i l e b i,True,True
+aʤep,a ʤ e p,a ʤ e p i,False,True
+aʤep,a ʤ e p,a ʤ e b i,True,True
+saʧ,s a ʧ,s a ʧ ɯ,False,True
+saʧ,s a ʧ,s a ʤ ɯ,True,True
+gyʧ,g y ʧ,g y ʧ y,False,True
+gyʧ,g y ʧ,g y ʤ y,True,True
+hɯnʧ,h ɯ n ʧ,h ɯ n ʤ ɯ,True,True
+hɯnʧ,h ɯ n ʧ,h ɯ n ʧ ɯ,False,True
+tehjiʧ,t e h j i ʧ,t e h j i ʤ i,True,True
+tehjiʧ,t e h j i ʧ,t e h j i ʧ i,False,True
+terviʧ,t e r v i ʧ,t e r v i ʧ i,False,True
+terviʧ,t e r v i ʧ,t e r v i ʤ i,True,True
+mefluʧ,m e f l u ʧ,m e f l u ʧ u,False,True
+mefluʧ,m e f l u ʧ,m e f l u ʤ u,True,True
+kɯraʧ,k ɯ r a ʧ,k ɯ r a ʧ ɯ,False,True
+kɯraʧ,k ɯ r a ʧ,k ɯ r a ʤ ɯ,True,True
+revaʧ,r e v a ʧ,r e v a ʧ ɯ,False,True
+revaʧ,r e v a ʧ,r e v a ʤ ɯ,True,True
+gyveʧ,g y v e ʧ,g y v e ʧ i,False,True
+gyveʧ,g y v e ʧ,g y v e ʤ i,True,True
+tehejjyʧ,t e h e j j y ʧ,t e h e j j y ʧ y,False,True
+tehejjyʧ,t e h e j j y ʧ,t e h e j j y ʤ y,True,True
+øvynʧ,ø v y n ʧ,ø v y n ʤ y,True,True
+øvynʧ,ø v y n ʧ,ø v y n ʧ y,False,True
+ajɯraʧ,a j ɯ r a ʧ,a j r a ʧ ɯ,False,True
+ajɯraʧ,a j ɯ r a ʧ,a j ɯ r a ʤ ɯ,True,True
+i:renʧ,i: r e n ʧ,i: r e n ʧ i,False,True
+i:renʧ,i: r e n ʧ,i: r e n ʤ i,True,True
+imdat,i m d a t,i m d a t ɯ,False,True

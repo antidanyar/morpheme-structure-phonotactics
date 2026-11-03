@@ -1,0 +1,73 @@
+item,base,sr_alt,sr_reg,size,place,high,back,rounded
+ʤak,ʤ a k,ʤ a ɯ,ʤ a k ɯ,CVC,DOR,0,1,0
+zik,z i k,z i i,z i k i,CVC,DOR,1,0,0
+zyp,z y p,z y b y,z y p y,CVC,LAB,1,0,1
+hit,h i t,h i d i,h i t i,CVC,COR,1,0,0
+køʧ,k ø ʧ,k ø ʤ y,k ø ʧ y,CVC,PAL,0,0,1
+jiʧ,j i ʧ,j i ʤ i,j i ʧ i,CVC,PAL,1,0,0
+pɯk,p ɯ k,p ɯ ɯ,p ɯ k ɯ,CVC,DOR,1,1,0
+søt,s ø t,s ø d y,s ø t y,CVC,COR,0,0,1
+ʤyt,ʤ y t,ʤ y d y,ʤ y t y,CVC,COR,1,0,1
+nut,n u t,n u d u,n u t u,CVC,COR,1,1,1
+mok,m o k,m o u,m o k u,CVC,DOR,0,1,1
+mɯt,m ɯ t,m ɯ d ɯ,m ɯ t ɯ,CVC,COR,1,1,0
+nuk,n u k,n u u,n u k u,CVC,DOR,1,1,1
+nɯʧ,n ɯ ʧ,n ɯ ʤ ɯ,n ɯ ʧ ɯ,CVC,PAL,1,1,0
+tup,t u p,t u b u,t u p u,CVC,LAB,1,1,1
+dap,d a p,d a b ɯ,d a p ɯ,CVC,LAB,0,1,0
+vek,v e k,v e i,v e k i,CVC,DOR,0,0,0
+jot,j o t,j o d u,j o t u,CVC,COR,0,1,1
+poʧ,p o ʧ,p o ʤ u,p o ʧ u,CVC,PAL,0,1,1
+pet,p e t,p e d i,p e t i,CVC,COR,0,0,0
+gep,g e p,g e b i,g e p i,CVC,LAB,0,0,0
+høk,h ø k,h ø y,h ø k y,CVC,DOR,0,0,1
+fat,f a t,f a d ɯ,f a t ɯ,CVC,COR,0,1,0
+ʃyk,ʃ y k,ʃ y y,ʃ y k y,CVC,DOR,1,0,1
+nyrt,n y r t,n y r d y,n y r t y,CVCC,COR,1,0,1
+zelt,z e l t,z e l d i,z e l t i,CVCC,COR,0,0,0
+kyrp,k y r p,k y r b y,k y r p y,CVCC,LAB,1,0,1
+munʧ,m u n ʧ,m u n ʤ u,m u n ʧ u,CVCC,PAL,1,1,1
+ʤolt,ʤ o l t,ʤ o l d u,ʤ o l t u,CVCC,COR,0,1,1
+ʃɯrt,ʃ ɯ r t,ʃ ɯ r d ɯ,ʃ ɯ r t ɯ,CVCC,COR,1,1,0
+ʧint,ʧ i n t,ʧ i n d i,ʧ i n t i,CVCC,COR,1,0,0
+panʧ,p a n ʧ,p a n ʤ ɯ,p a n ʧ ɯ,CVCC,PAL,0,1,0
+hant,h a n t,h a n d ɯ,h a n t ɯ,CVCC,COR,0,1,0
+dɯrp,d ɯ r p,d ɯ r b ɯ,d ɯ r p ɯ,CVCC,LAB,1,1,0
+gønt,g ø n t,g ø n d y,g ø n t y,CVCC,COR,0,0,1
+solp,s o l p,s o l b u,s o l p u,CVCC,LAB,0,1,1
+bunt,b u n t,b u n d u,b u n t u,CVCC,COR,1,1,1
+telp,t e l p,t e l b i,t e l p i,CVCC,LAB,0,0,0
+jønʧ,j ø n ʧ,j ø n ʤ y,j ø n ʧ y,CVCC,PAL,0,0,1
+ginʧ,g i n ʧ,g i n ʤ i,g i n ʧ i,CVCC,PAL,1,0,0
+bolk,b o l k,b o l g u,b o l k u,CVCC,DOR,0,1,1
+niket,n i k e t,n i k e d i,n i k e t i,CVCVC,COR,0,0,0
+pyrk,p y r k,p y r g y,p y r k y,CVCC,DOR,1,0,1
+jaat,j a a t,j a a d ɯ,j a a t ɯ,CVCVC,COR,0,1,0
+jɯjap,j ɯ j a p,j ɯ j a b ɯ,j ɯ j a p ɯ,CVCVC,LAB,0,1,0
+ʤisip,ʤ i s i p,ʤ i s i b i,ʤ i s i p i,CVCVC,LAB,1,0,0
+gevit,g e v i t,g e v i d i,g e v i t i,CVCVC,COR,1,0,0
+bølyʧ,b ø l y ʧ,b ø l y ʤ y,b ø l y ʧ y,CVCVC,PAL,1,0,1
+vank,v a n k,v a n g ɯ,v a n k ɯ,CVCC,DOR,0,1,0
+sønk,s ø n k,s ø n g y,s ø n k y,CVCC,DOR,0,0,1
+kunup,k u n u p,k u n u b u,k u n u p u,CVCVC,LAB,1,1,1
+tyryʧ,t y r y ʧ,t y r y ʤ y,t y r y ʧ y,CVCVC,PAL,1,0,1
+pɯsɯt,p ɯ s ɯ t,p ɯ s ɯ d ɯ,p ɯ s ɯ t ɯ,CVCVC,COR,1,1,0
+heveʧ,h e v e ʧ,h e v e ʤ i,h e v e ʧ i,CVCVC,PAL,0,0,0
+sølyt,s ø l y t,s ø l y d y,s ø l y t y,CVCVC,COR,1,0,1
+gojup,g o j u p,g o j u b u,g o j u p u,CVCVC,LAB,1,1,1
+nɯrk,n ɯ r k,n ɯ r g ɯ,n ɯ r k ɯ,CVCC,DOR,1,1,0
+dunk,d u n k,d u n g u,d u n k u,CVCC,DOR,1,1,1
+helk,h e l k,h e l g i,h e l k i,CVCC,DOR,0,0,0
+tink,t i n k,t i n g i,t i n k i,CVCC,DOR,1,0,0
+bynyt,b y n y t,b y n y d y,b y n y t y,CVCVC,COR,1,0,1
+maɯʧ,m a ɯ ʧ,m a ɯ ʤ ɯ,m a ɯ ʧ ɯ,CVCVC,PAL,1,1,0
+ʧorut,ʧ o r u t,ʧ o r u d u,ʧ o r u t u,CVCVC,COR,1,1,1
+mujut,m u j u t,m u j u d u,m u j u t u,CVCVC,COR,1,1,1
+banɯk,b a n ɯ k,b a n ɯ ɯ,b a n ɯ k ɯ,CVCVC,DOR,1,1,0
+zoruk,z o r u k,z o r u u,z o r u k u,CVCVC,DOR,1,1,1
+juluk,j u l u k,j u l u u,j u l u k u,CVCVC,DOR,1,1,1
+tatak,t a t a k,t a t a ɯ,t a t a k ɯ,CVCVC,DOR,0,1,0
+dyjyk,d y j y k,d y j y y,d y j y k y,CVCVC,DOR,1,0,1
+mesek,m e s e k,m e s e i,m e s e k i,CVCVC,DOR,0,0,0
+nønyk,n ø n y k,n ø n y y,n ø n y k y,CVCVC,DOR,1,0,1
+perik,p e r i k,p e r i i,p e r i k i,CVCVC,DOR,1,0,0

@@ -1,0 +1,133 @@
+item,base,sr_alt,sr_reg,shape,long,theta,vowel
+bafe,b 'eɪ f,b 'eɪ v z,b 'eɪ f s,mono,1,0,eɪ
+beeth,b 'i θ,b 'i ð z,b 'i θ s,mono,1,1,i
+bilth,b 'ɪ l θ,b 'ɪ l ð z,b 'ɪ l θ s,mono,0,1,ɪ
+brelowth,b ɹ ə l 'oʊ θ,b ɹ ə l 'oʊ ð z,b ɹ ə l 'oʊ θ s,iamb,1,1,oʊ
+brife,b ɹ 'aɪ f,b ɹ 'aɪ v z,b ɹ 'aɪ f s,mono,1,0,aɪ
+brunlif,b ɹ 'ʌ n l ə f,b ɹ 'ʌ n l ə v z,b ɹ 'ʌ n l ə f s,trochee,0,0,ʌ
+bunf,b 'ʌ n f,b 'ʌ n v z,b 'ʌ n f s,mono,0,0,ʌ
+buwalf,b ə w 'æ l f,b ə w 'æ l v z,b ə w 'æ l f s,iamb,1,0,æ
+chiddif,ʧ 'ɪ d ə f,ʧ 'ɪ d ə v z,ʧ 'ɪ d ə f s,trochee,0,0,ɪ
+choath,ʧ 'oʊ θ,ʧ 'oʊ ð z,ʧ 'oʊ θ s,mono,1,1,oʊ
+chyth,ʧ 'aɪ θ,ʧ 'aɪ ð z,ʧ 'aɪ θ s,mono,1,1,aɪ
+cloof,k l 'ʊ f,k l 'ʊ v z,k l 'ʊ f s,mono,0,0,ʊ
+craedef,k ɹ 'eɪ d ə f,k ɹ 'eɪ d ə v z,k ɹ 'eɪ d ə f s,trochee,1,0,eɪ
+dackelth,d ə k 'ɛ l θ,d ə k 'ɛ l ð z,d ə k 'ɛ l θ s,iamb,0,1,ɛ
+deef,d 'i f,d 'i v z,d 'i f s,mono,1,0,i
+dipyth,d ə p 'aɪ θ,d ə p 'aɪ ð z,d ə p 'aɪ θ s,iamb,1,1,aɪ
+doath,d 'oʊ θ,d 'oʊ ð z,d 'oʊ θ s,mono,1,1,oʊ
+doof,d 'u f,d 'u v z,d 'u f s,mono,1,0,u
+dweeth,d w 'i θ,d w 'i ð z,d w 'i θ s,mono,1,1,i
+fiddith,f 'ɪ d ə θ,f 'ɪ d ə ð z,f 'ɪ d ə θ s,trochee,0,1,ɪ
+flodaf,f l 'oʊ d ə f,f l 'oʊ d ə v z,f l 'oʊ d ə f s,trochee,1,0,oʊ
+genurth,g ə n 'ɝ θ,g ə n 'ɝ ð z,g ə n 'ɝ θ s,iamb,0,1,ɚ
+gleef,g l 'i f,g l 'i v z,g l 'i f s,mono,1,0,i
+glersif,g l 'ɝ s ə f,g l 'ɝ s ə v z,g l 'ɝ s ə f s,trochee,0,0,ɚ
+glinof,g l ə n 'ɑ f,g l ə n 'ɑ v z,g l ə n 'ɑ f s,iamb,1,0,ɑ
+hareeth,h ə ɹ 'i θ,h ə ɹ 'i ð z,h ə ɹ 'i θ s,iamb,1,1,i
+hibof,h ə b 'ɑ f,h ə b 'ɑ v z,h ə b 'ɑ f s,iamb,1,0,ɑ
+hilayth,h ə l 'eɪ θ,h ə l 'eɪ ð z,h ə l 'eɪ θ s,iamb,1,1,eɪ
+hissyth,h ə s 'aɪ θ,h ə s 'aɪ ð z,h ə s 'aɪ θ s,iamb,1,1,aɪ
+hockith,h 'ɑ k ə θ,h 'ɑ k ə ð z,h 'ɑ k ə θ s,trochee,1,1,ɑ
+hooth,h 'u θ,h 'u ð z,h 'u θ s,mono,1,1,u
+hylith,h 'aɪ l ə θ,h 'aɪ l ə ð z,h 'aɪ l ə θ s,trochee,1,1,aɪ
+jaff,ʤ 'æ f,ʤ 'æ v z,ʤ 'æ f s,mono,1,0,æ
+jezoth,ʤ ə z 'ɑ θ,ʤ ə z 'ɑ ð z,ʤ ə z 'ɑ θ s,iamb,1,1,ɑ
+jonnif,ʤ 'ɑ n ə f,ʤ 'ɑ n ə v z,ʤ 'ɑ n ə f s,trochee,1,0,ɑ
+juckith,ʤ 'ʌ k ə θ,ʤ 'ʌ k ə ð z,ʤ 'ʌ k ə θ s,trochee,0,1,ʌ
+kairif,k 'aɪ ɹ ə f,k 'aɪ ɹ ə v z,k 'aɪ ɹ ə f s,trochee,1,0,aɪ
+kalnith,k 'æ l n ə θ,k 'æ l n ə ð z,k 'æ l n ə θ s,trochee,1,1,æ
+kanuth,k ə n 'u θ,k ə n 'u ð z,k ə n 'u θ s,iamb,1,1,u
+kenath,k ə n 'ɑ θ,k ə n 'ɑ ð z,k ə n 'ɑ θ s,iamb,1,1,ɑ
+kerf,k 'ɝ f,k 'ɝ v z,k 'ɝ f s,mono,0,0,ɚ
+kezinf,k ə z 'ɪ n f,k ə z 'ɪ n v z,k ə z 'ɪ n f s,iamb,0,0,ɪ
+krath,k ɹ 'æ θ,k ɹ 'æ ð z,k ɹ 'æ θ s,mono,1,1,æ
+kuth,k 'ʌ θ,k 'ʌ ð z,k 'ʌ θ s,mono,0,1,ʌ
+leeseth,l 'i s ə θ,l 'i s ə ð z,l 'i s ə θ s,trochee,1,1,i
+lith,l 'ɪ θ,l 'ɪ ð z,l 'ɪ θ s,mono,0,1,ɪ
+lurbith,l 'ɝ b ə θ,l 'ɝ b ə ð z,l 'ɝ b ə θ s,trochee,0,1,ɚ
+mafe,m 'eɪ f,m 'eɪ v z,m 'eɪ f s,mono,1,0,eɪ
+melaif,m ə l 'eɪ f,m ə l 'eɪ v z,m ə l 'eɪ f s,iamb,1,0,eɪ
+modith,m 'oʊ d ə θ,m 'oʊ d ə ð z,m 'oʊ d ə θ s,trochee,1,1,oʊ
+naboath,n ə b 'oʊ θ,n ə b 'oʊ ð z,n ə b 'oʊ θ s,iamb,1,1,oʊ
+nackith,n 'æ k ə θ,n 'æ k ə ð z,n 'æ k ə θ s,trochee,1,1,æ
+nadulf,n ə d 'ʌ l f,n ə d 'ʌ l v z,n ə d 'ʌ l f s,iamb,0,0,ʌ
+nagith,n 'eɪ g ə θ,n 'eɪ g ə ð z,n 'eɪ g ə θ s,trochee,1,1,eɪ
+nelgif,n 'ɛ l g ə f,n 'ɛ l g ə v z,n 'ɛ l g ə f s,trochee,0,0,ɛ
+neshif,n ə ʃ 'ɪ f,n ə ʃ 'ɪ v z,n ə ʃ 'ɪ f s,iamb,0,0,ɪ
+niff,n 'ɪ f,n 'ɪ v z,n 'ɪ f s,mono,0,0,ɪ
+nitoaf,n ə t 'oʊ f,n ə t 'oʊ v z,n ə t 'oʊ f s,iamb,1,0,oʊ
+nofe,n 'oʊ f,n 'oʊ v z,n 'oʊ f s,mono,1,0,oʊ
+palth,p 'æ l θ,p 'æ l ð z,p 'æ l θ s,mono,1,1,æ
+parth,p 'ɑ ɹ θ,p 'ɑ ɹ ð z,p 'ɑ ɹ θ s,mono,1,1,ɑ
+payth,p 'eɪ θ,p 'eɪ ð z,p 'eɪ θ s,mono,1,1,eɪ
+pelth,p 'ɛ l θ,p 'ɛ l ð z,p 'ɛ l θ s,mono,0,1,ɛ
+pernaff,p ɚ n 'æ f,p ɚ n 'æ v z,p ɚ n 'æ f s,iamb,1,0,æ
+petelf,p ə t 'ɛ l f,p ə t 'ɛ l v z,p ə t 'ɛ l f s,iamb,0,0,ɛ
+piedif,p 'i d ə f,p 'i d ə v z,p 'i d ə f s,trochee,1,0,i
+pruth,p ɹ 'ʊ θ,p ɹ 'ʊ ð z,p ɹ 'ʊ θ s,mono,0,1,ʊ
+pydith,p 'aɪ d ə θ,p 'aɪ d ə ð z,p 'aɪ d ə θ s,trochee,1,1,aɪ
+quazuf,k w ə z 'ʌ f,k w ə z 'ʌ v z,k w ə z 'ʌ f s,iamb,0,0,ʌ
+querth,k w 'ɝ θ,k w 'ɝ ð z,k w 'ɝ θ s,mono,0,1,ɚ
+reecrith,ɹ 'i k ɹ ə θ,ɹ 'i k ɹ ə ð z,ɹ 'i k ɹ ə θ s,trochee,1,1,i
+resteth,ɹ ə s t 'ɛ θ,ɹ ə s t 'ɛ ð z,ɹ ə s t 'ɛ θ s,iamb,0,1,ɛ
+rideef,ɹ ə d 'i f,ɹ ə d 'i v z,ɹ ə d 'i f s,iamb,1,0,i
+rilkuf,ɹ 'ɪ l k ə f,ɹ 'ɪ l k ə v z,ɹ 'ɪ l k ə f s,trochee,0,0,ɪ
+ristilth,ɹ ə s t 'ɪ l θ,ɹ ə s t 'ɪ l ð z,ɹ ə s t 'ɪ l θ s,iamb,0,1,ɪ
+rocith,ɹ 'oʊ s ə θ,ɹ 'oʊ s ə ð z,ɹ 'oʊ s ə θ s,trochee,1,1,oʊ
+rowf,ɹ 'oʊ f,ɹ 'oʊ v z,ɹ 'oʊ f s,mono,1,0,oʊ
+ruveth,ɹ 'u v ə θ,ɹ 'u v ə ð z,ɹ 'u v ə θ s,trochee,1,1,u
+rylif,ɹ 'aɪ l ə f,ɹ 'aɪ l ə v z,ɹ 'aɪ l ə f s,trochee,1,0,aɪ
+sailif,s 'eɪ l ə f,s 'eɪ l ə v z,s 'eɪ l ə f s,trochee,1,0,eɪ
+sakirth,s ə k 'ɝ θ,s ə k 'ɝ ð z,s ə k 'ɝ θ s,iamb,0,1,ɚ
+saustith,s 'ɑ s t ə θ,s 'ɑ s t ə ð z,s 'ɑ s t ə θ s,trochee,1,1,ɑ
+sebife,s ə b 'aɪ f,s ə b 'aɪ v z,s ə b 'aɪ f s,iamb,1,0,aɪ
+sekloaf,s ə k l 'oʊ f,s ə k l 'oʊ v z,s ə k l 'oʊ f s,iamb,1,0,oʊ
+senf,s 'ɛ n f,s 'ɛ n v z,s 'ɛ n f s,mono,0,0,ɛ
+sengith,s 'ɛ ŋ g ɪ θ,s 'ɛ ŋ g ɪ ð z,s 'ɛ ŋ g ɪ θ s,trochee,0,1,ɛ
+sepulth,s ə p 'ʌ l θ,s ə p 'ʌ l ð z,s ə p 'ʌ l θ s,iamb,0,1,ʌ
+shaddef,ʃ 'æ d ə f,ʃ 'æ d ə v z,ʃ 'æ d ə f s,trochee,1,0,æ
+shanurf,ʃ ə n 'ɝ f,ʃ ə n 'ɝ v z,ʃ ə n 'ɝ f s,iamb,0,0,ɚ
+sheduth,ʃ ə d 'ʊ θ,ʃ ə d 'ʊ ð z,ʃ ə d 'ʊ θ s,iamb,0,1,ʊ
+shekath,ʃ ə k 'æ θ,ʃ ə k 'æ ð z,ʃ ə k 'æ θ s,iamb,1,1,æ
+shenneth,ʃ 'ɛ n ə θ,ʃ 'ɛ n ə ð z,ʃ 'ɛ n ə θ s,trochee,0,1,ɛ
+shestef,ʃ 'ɛ s t ə f,ʃ 'ɛ s t ə v z,ʃ 'ɛ s t ə f s,trochee,0,0,ɛ
+shilf,ʃ 'ɪ l f,ʃ 'ɪ l v z,ʃ 'ɪ l f s,mono,0,0,ɪ
+shryth,ʃ ɹ 'aɪ θ,ʃ ɹ 'aɪ ð z,ʃ ɹ 'aɪ θ s,mono,1,1,aɪ
+shuttif,ʃ 'ʌ t ə f,ʃ 'ʌ t ə v z,ʃ 'ʌ t ə f s,trochee,0,0,ʌ
+siltith,s 'ɪ l t ə θ,s 'ɪ l t ə ð z,s 'ɪ l t ə θ s,trochee,0,1,ɪ
+sisalth,s ə s 'æ l θ,s ə s 'æ l ð z,s ə s 'æ l θ s,iamb,1,1,æ
+sistuth,s ə s t 'ʌ θ,s ə s t 'ʌ ð z,s ə s t 'ʌ θ s,iamb,0,1,ʌ
+sketh,s k 'ɛ θ,s k 'ɛ ð z,s k 'ɛ θ s,mono,0,1,ɛ
+smathe,s m 'eɪ θ,s m 'eɪ ð z,s m 'eɪ θ s,mono,1,1,eɪ
+smof,s m 'ɑ f,s m 'ɑ v z,s m 'ɑ f s,mono,1,0,ɑ
+spailith,s p 'eɪ l ə θ,s p 'eɪ l ə ð z,s p 'eɪ l ə θ s,trochee,1,1,eɪ
+sterf,s t 'ɝ f,s t 'ɝ v z,s t 'ɝ f s,mono,0,0,ɚ
+sternif,s t 'ɝ n ə f,s t 'ɝ n ə v z,s t 'ɝ n ə f s,trochee,0,0,ɚ
+stiroof,s t ə ɹ 'ʊ f,s t ə ɹ 'ʊ v z,s t ə ɹ 'ʊ f s,iamb,0,0,ʊ
+stirth,s t 'ɝ θ,s t 'ɝ ð z,s t 'ɝ θ s,mono,0,1,ɚ
+stookif,s t 'ʊ k ə f,s t 'ʊ k ə v z,s t 'ʊ k ə f s,trochee,0,0,ʊ
+suff,s 'ʌ f,s 'ʌ v z,s 'ʌ f s,mono,0,0,ʌ
+sulth,s 'ʌ l θ,s 'ʌ l ð z,s 'ʌ l θ s,mono,0,1,ʌ
+teraith,t ə ɹ 'eɪ θ,t ə ɹ 'eɪ ð z,t ə ɹ 'eɪ θ s,iamb,1,1,eɪ
+tinkafe,t ə n k 'eɪ f,t ə n k 'eɪ v z,t ə n k 'eɪ f s,iamb,1,0,eɪ
+tockif,t 'ɑ k ə f,t 'ɑ k ə v z,t 'ɑ k ə f s,trochee,1,0,ɑ
+traloof,t ɹ ə l 'u f,t ɹ ə l 'u v z,t ɹ ə l 'u f s,iamb,1,0,u
+tulpith,t 'ʌ l p ə θ,t 'ʌ l p ə ð z,t 'ʌ l p ə θ s,trochee,0,1,ʌ
+tuspith,t ə s p 'ɪ θ,t ə s p 'ɪ ð z,t ə s p 'ɪ θ s,iamb,0,1,ɪ
+volif,v 'oʊ l ə f,v 'oʊ l ə v z,v 'oʊ l ə f s,trochee,1,0,oʊ
+wageff,w ə g 'ɛ f,w ə g 'ɛ v z,w ə g 'ɛ f s,iamb,0,0,ɛ
+wath,w 'ɑ θ,w 'ɑ ð z,w 'ɑ θ s,mono,1,1,ɑ
+weebif,w 'i b ə f,w 'i b ə v z,w 'i b ə f s,trochee,1,0,i
+wof,w 'ɑ f,w 'ɑ v z,w 'ɑ f s,mono,1,0,ɑ
+wooketh,w 'ʊ k ə θ,w 'ʊ k ə ð z,w 'ʊ k ə θ s,trochee,0,1,ʊ
+wureef,w ə ɹ 'i f,w ə ɹ 'i v z,w ə ɹ 'i f s,iamb,1,0,i
+wurgith,w 'ɝ g ə θ,w 'ɝ g ə ð z,w 'ɝ g ə θ s,trochee,0,1,ɚ
+yalmif,j 'æ l m ə f,j 'æ l m ə v z,j 'æ l m ə f s,trochee,1,0,æ
+yeff,j 'ɛ f,j 'ɛ v z,j 'ɛ f s,mono,0,0,ɛ
+yesturf,j ə s t 'ɝ f,j ə s t 'ɝ v z,j ə s t 'ɝ f s,iamb,0,0,ɚ
+younif,j 'u n ə f,j 'u n ə v z,j 'u n ə f s,trochee,1,0,u
+zalf,z 'æ l f,z 'æ l v z,z 'æ l f s,mono,1,0,æ
+zife,z 'aɪ f,z 'aɪ v z,z 'aɪ f s,mono,1,0,aɪ
+zikife,z ə k 'aɪ f,z ə k 'aɪ v z,z ə k 'aɪ f s,iamb,1,0,aɪ
+zuzzeeth,z ə z 'i θ,z ə z 'i ð z,z ə z 'i θ s,iamb,1,1,i
