@@ -1,0 +1,145 @@
+grammar,item,candidate_form,missing_segment2,missing_segment3,missing_feature2,missing_feature3,possible_feature2,possible_feature3,segment_cost,feature_cost,sf_cost
+product_SR,banɯk,b a n ɯ ɯ,0,0,0,0,892,9628,0,0,0
+product_SR,bolk,b o l g u,0,2,0,0,776,7900,2,0,2
+product_SR,bunt,b u n d u,0,0,0,0,805,8332,0,0,0
+product_SR,bynyt,b y n y d y,0,2,0,0,1052,12284,2,0,2
+product_SR,bølyʧ,b ø l y ʤ y,0,0,0,0,1052,12284,0,0,0
+product_SR,dap,d a b ɯ,0,0,0,0,621,5997,0,0,0
+product_SR,dunk,d u n g u,0,2,0,0,793,8125,2,0,2
+product_SR,dyjyk,d y j y y,0,0,0,0,877,9133,0,0,0
+product_SR,dɯrp,d ɯ r b ɯ,0,0,0,0,793,8125,0,0,0
+product_SR,fat,f a d ɯ,0,1,0,0,636,6252,1,0,1
+product_SR,gep,g e b i,0,0,0,0,604,5788,0,0,0
+product_SR,gevit,g e v i d i,0,0,0,0,1020,11628,0,0,0
+product_SR,ginʧ,g i n ʤ i,0,0,0,0,805,8332,0,0,0
+product_SR,gojup,g o j u b u,0,2,0,0,988,11164,2,0,2
+product_SR,gønt,g ø n d y,0,2,0,0,805,8332,2,0,2
+product_SR,hant,h a n d ɯ,0,0,0,0,805,8332,0,0,0
+product_SR,helk,h e l g i,0,1,0,0,776,7900,1,0,1
+product_SR,heveʧ,h e v e ʤ i,0,1,0,0,1020,11628,1,0,1
+product_SR,hit,h i d i,0,0,0,0,636,6252,0,0,0
+product_SR,høk,h ø y,0,1,0,0,476,3548,1,0,1
+product_SR,jaat,j a a d ɯ,0,2,0,21,892,10156,2,21,23
+product_SR,jiʧ,j i ʤ i,0,0,0,0,636,6252,0,0,0
+product_SR,jot,j o d u,0,0,0,0,636,6252,0,0,0
+product_SR,juluk,j u l u u,0,1,0,0,892,9628,1,0,1
+product_SR,jønʧ,j ø n ʤ y,0,2,0,0,805,8332,2,0,2
+product_SR,jɯjap,j ɯ j a b ɯ,0,1,0,0,988,11164,1,0,1
+product_SR,kunup,k u n u b u,0,0,0,0,1020,11804,0,0,0
+product_SR,kyrp,k y r b y,0,2,0,0,776,7900,2,0,2
+product_SR,køʧ,k ø ʤ y,0,1,0,0,636,6252,1,0,1
+product_SR,maɯʧ,m a ɯ ʤ ɯ,0,1,0,0,892,10156,1,0,1
+product_SR,mesek,m e s e i,0,0,0,0,892,9628,0,0,0
+product_SR,mok,m o u,0,1,0,1,476,3548,1,1,2
+product_SR,mujut,m u j u d u,0,1,0,0,1020,11628,1,0,1
+product_SR,munʧ,m u n ʤ u,0,0,0,0,805,8332,0,0,0
+product_SR,mɯt,m ɯ d ɯ,0,1,0,0,636,6252,1,0,1
+product_SR,niket,n i k e d i,0,0,0,0,1037,11837,0,0,0
+product_SR,nuk,n u u,0,0,0,0,493,3821,0,0,0
+product_SR,nut,n u d u,0,0,0,0,653,6477,0,0,0
+product_SR,nyrt,n y r d y,0,2,0,0,822,8557,2,0,2
+product_SR,nønyk,n ø n y y,0,1,0,0,909,9853,1,0,1
+product_SR,nɯrk,n ɯ r g ɯ,0,2,0,0,793,8125,2,0,2
+product_SR,nɯʧ,n ɯ ʤ ɯ,0,0,0,0,653,6477,0,0,0
+product_SR,panʧ,p a n ʤ ɯ,0,0,0,0,805,8332,0,0,0
+product_SR,perik,p e r i i,0,0,0,0,892,9628,0,0,0
+product_SR,pet,p e d i,0,0,0,0,636,6252,0,0,0
+product_SR,poʧ,p o ʤ u,0,1,0,0,636,6252,1,0,1
+product_SR,pyrk,p y r g y,0,0,0,0,776,7900,0,0,0
+product_SR,pɯk,p ɯ ɯ,0,0,0,0,476,3548,0,0,0
+product_SR,pɯsɯt,p ɯ s ɯ d ɯ,0,0,0,0,1052,12284,0,0,0
+product_SR,solp,s o l b u,0,1,0,0,793,8125,1,0,1
+product_SR,sølyt,s ø l y d y,0,1,0,0,1069,12509,1,0,1
+product_SR,sønk,s ø n g y,0,2,0,0,793,8125,2,0,2
+product_SR,søt,s ø d y,0,1,0,0,653,6477,1,0,1
+product_SR,tatak,t a t a ɯ,0,0,0,0,909,9853,0,0,0
+product_SR,telp,t e l b i,0,0,0,0,793,8125,0,0,0
+product_SR,tink,t i n g i,0,0,0,0,793,8125,0,0,0
+product_SR,tup,t u b u,0,0,0,0,621,5997,0,0,0
+product_SR,tyryʧ,t y r y ʤ y,0,0,0,0,1069,12509,0,0,0
+product_SR,vank,v a n g ɯ,0,0,0,0,776,7900,0,0,0
+product_SR,vek,v e i,0,1,0,0,476,3548,1,0,1
+product_SR,zelt,z e l d i,0,0,0,0,822,8557,0,0,0
+product_SR,zik,z i i,0,0,0,0,493,3821,0,0,0
+product_SR,zoruk,z o r u u,0,0,0,0,909,9853,0,0,0
+product_SR,zyp,z y b y,0,0,0,0,621,5997,0,0,0
+product_SR,ʃyk,ʃ y y,0,0,0,0,493,3821,0,0,0
+product_SR,ʃɯrt,ʃ ɯ r d ɯ,0,0,0,0,822,8557,0,0,0
+product_SR,ʤak,ʤ a ɯ,0,0,0,0,493,3821,0,0,0
+product_SR,ʤisip,ʤ i s i b i,0,1,0,0,1037,12029,1,0,1
+product_SR,ʤolt,ʤ o l d u,0,1,0,0,822,8557,1,0,1
+product_SR,ʤyt,ʤ y d y,0,1,0,0,653,6477,1,0,1
+product_SR,ʧint,ʧ i n d i,0,0,0,0,822,8557,0,0,0
+product_SR,ʧorut,ʧ o r u d u,0,0,0,0,1069,12509,0,0,0
+stem_UR,banɯk,"b V[+back,+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] n V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] k_F",0,0,0,0,514,4544,0,0,0
+stem_UR,bolk,"b V[+back,+continuant,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal] l k_F",1,2,0,0,441,3587,3,0,3
+stem_UR,bunt,"b V[+back,+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] n t_F",0,1,0,0,455,3744,1,0,1
+stem_UR,bynyt,"b V[+continuant,+high,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal] n V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] t_F",0,2,0,0,524,4671,2,0,2
+stem_UR,bølyʧ,"b V[+continuant,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal] l V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] ʧ_F",0,0,0,0,524,4671,0,0,0
+stem_UR,dap,"d V[+back,+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] p_F",0,0,0,0,288,1861,0,0,0
+stem_UR,dunk,"d V[+back,+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] n k_F",0,2,0,0,453,3742,2,0,2
+stem_UR,dyjyk,"d V[+continuant,+high,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal] j V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] k_F",0,0,0,0,506,4358,0,0,0
+stem_UR,dɯrp,"d V[+back,+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal,-round] r p_F",0,1,0,0,453,3742,1,0,1
+stem_UR,fat,"f V[+back,+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] t_F",0,1,0,0,288,1872,1,0,1
+stem_UR,gep,"g V[+continuant,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal,-round] p_F",0,1,0,0,276,1728,1,0,1
+stem_UR,gevit,"g V[+continuant,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal,-round] v V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] t_F",0,0,0,0,504,4332,0,0,0
+stem_UR,ginʧ,"g V[+continuant,+high,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal,-round] n ʧ_F",0,2,0,0,455,3744,2,0,2
+stem_UR,gojup,"g V[+back,+continuant,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal] j V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] p_F",0,1,0,0,494,4214,1,0,1
+stem_UR,gønt,"g V[+continuant,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal] n t_F",0,1,0,0,455,3744,1,0,1
+stem_UR,hant,"h V[+back,+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] n t_F",0,0,0,0,455,3744,0,0,0
+stem_UR,helk,"h V[+continuant,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal,-round] l k_F",1,2,0,0,441,3587,3,0,3
+stem_UR,heveʧ,"h V[+continuant,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal,-round] v V[+continuant,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal,-round] ʧ_F",0,1,0,0,528,4620,1,0,1
+stem_UR,hit,"h V[+continuant,+high,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal,-round] t_F",0,1,0,0,288,1872,1,0,1
+stem_UR,høk,"h V[+continuant,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal] k_F",0,1,0,0,276,1728,1,0,1
+stem_UR,jaat,"j V[+back,+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] V[+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] t_F",0,2,0,15,386,2916,2,15,17
+stem_UR,jiʧ,"j V[+continuant,+high,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal,-round] ʧ_F",1,2,0,0,288,1872,3,0,3
+stem_UR,jot,"j V[+back,+continuant,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal] t_F",0,0,0,0,288,1872,0,0,0
+stem_UR,juluk,"j V[+back,+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] l V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] k_F",0,1,0,0,514,4544,1,0,1
+stem_UR,jønʧ,"j V[+continuant,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal] n ʧ_F",0,2,0,0,455,3744,2,0,2
+stem_UR,jɯjap,"j V[+back,+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal,-round] j V[+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] p_F",0,1,0,0,517,4489,1,0,1
+stem_UR,kunup,"k V[+back,+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] n V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] p_F",0,2,0,0,514,4544,2,0,2
+stem_UR,kyrp,"k V[+continuant,+high,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal] r p_F",0,1,0,0,441,3587,1,0,1
+stem_UR,køʧ,"k V[+continuant,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal] ʧ_F",0,1,0,0,288,1872,1,0,1
+stem_UR,maɯʧ,"m V[+back,+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] ʧ_F",0,2,0,0,363,2640,2,0,2
+stem_UR,mesek,"m V[+continuant,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal,-round] s V[+continuant,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal,-round] k_F",0,0,0,0,538,4841,0,0,0
+stem_UR,mok,"m V[+back,+continuant,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal] k_F",0,1,0,0,276,1728,1,0,1
+stem_UR,mujut,"m V[+back,+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] j V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] t_F",0,1,0,0,504,4332,1,0,1
+stem_UR,munʧ,"m V[+back,+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] n ʧ_F",0,0,0,0,455,3744,0,0,0
+stem_UR,mɯt,"m V[+back,+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal,-round] t_F",1,2,0,0,288,1872,3,0,3
+stem_UR,niket,"n V[+continuant,+high,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal,-round] k V[+continuant,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal,-round] t_F",0,0,0,0,540,4764,0,0,0
+stem_UR,nuk,"n V[+back,+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] k_F",0,1,0,0,288,1861,1,0,1
+stem_UR,nut,"n V[+back,+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] t_F",0,1,0,0,300,2016,1,0,1
+stem_UR,nyrt,"n V[+continuant,+high,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal] r t_F",0,2,0,0,467,3899,2,0,2
+stem_UR,nønyk,"n V[+continuant,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal] n V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] k_F",0,1,0,0,526,4699,1,0,1
+stem_UR,nɯrk,"n V[+back,+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal,-round] r k_F",1,3,0,0,453,3742,4,0,4
+stem_UR,nɯʧ,"n V[+back,+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal,-round] ʧ_F",1,2,0,0,300,2016,3,0,3
+stem_UR,panʧ,"p V[+back,+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] n ʧ_F",0,1,0,0,455,3744,1,0,1
+stem_UR,perik,"p V[+continuant,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal,-round] r V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] k_F",0,0,0,0,514,4544,0,0,0
+stem_UR,pet,"p V[+continuant,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal,-round] t_F",0,1,0,0,288,1872,1,0,1
+stem_UR,poʧ,"p V[+back,+continuant,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal] ʧ_F",1,2,0,0,288,1872,3,0,3
+stem_UR,pyrk,"p V[+continuant,+high,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal] r k_F",1,2,0,0,441,3587,3,0,3
+stem_UR,pɯk,"p V[+back,+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal,-round] k_F",1,2,0,0,276,1728,3,0,3
+stem_UR,pɯsɯt,"p V[+back,+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal,-round] s V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] t_F",0,0,0,0,524,4671,0,0,0
+stem_UR,solp,"s V[+back,+continuant,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal] l p_F",0,1,0,0,453,3742,1,0,1
+stem_UR,sølyt,"s V[+continuant,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal] l V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] t_F",0,1,0,0,536,4826,1,0,1
+stem_UR,sønk,"s V[+continuant,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal] n k_F",0,1,0,0,453,3742,1,0,1
+stem_UR,søt,"s V[+continuant,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal] t_F",1,2,0,0,300,2016,3,0,3
+stem_UR,tatak,"t V[+back,+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] t V[+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] k_F",0,0,0,0,550,4996,0,0,0
+stem_UR,telp,"t V[+continuant,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal,-round] l p_F",0,0,0,0,453,3742,0,0,0
+stem_UR,tink,"t V[+continuant,+high,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal,-round] n k_F",0,1,0,0,453,3742,1,0,1
+stem_UR,tup,"t V[+back,+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] p_F",0,0,0,0,288,1861,0,0,0
+stem_UR,tyryʧ,"t V[+continuant,+high,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal] r V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] ʧ_F",0,0,0,0,536,4826,0,0,0
+stem_UR,vank,"v V[+back,+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] n k_F",0,2,0,0,441,3587,2,0,2
+stem_UR,vek,"v V[+continuant,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal,-round] k_F",0,1,0,0,276,1728,1,0,1
+stem_UR,zelt,"z V[+continuant,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal,-round] l t_F",0,2,0,0,467,3899,2,0,2
+stem_UR,zik,"z V[+continuant,+high,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal,-round] k_F",0,1,0,0,288,1861,1,0,1
+stem_UR,zoruk,"z V[+back,+continuant,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal] r V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] k_F",0,1,0,0,526,4699,1,0,1
+stem_UR,zyp,"z V[+continuant,+high,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal] p_F",0,1,0,0,288,1861,1,0,1
+stem_UR,ʃyk,"ʃ V[+continuant,+high,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal] k_F",1,2,0,0,288,1861,3,0,3
+stem_UR,ʃɯrt,"ʃ V[+back,+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal,-round] r t_F",0,2,0,0,467,3899,2,0,2
+stem_UR,ʤak,"ʤ V[+back,+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round] k_F",0,1,0,0,288,1861,1,0,1
+stem_UR,ʤisip,"ʤ V[+continuant,+high,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal,-round] s V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] p_F",0,1,0,0,526,4699,1,0,1
+stem_UR,ʤolt,"ʤ V[+back,+continuant,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal] l t_F",0,2,0,0,467,3899,2,0,2
+stem_UR,ʤyt,"ʤ V[+continuant,+high,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal] t_F",0,1,0,0,300,2016,1,0,1
+stem_UR,ʧint,"ʧ V[+continuant,+high,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal,-round] n t_F",0,0,0,0,467,3899,0,0,0
+stem_UR,ʧorut,"ʧ V[+back,+continuant,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal] r V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] t_F",0,0,0,0,536,4826,0,0,0

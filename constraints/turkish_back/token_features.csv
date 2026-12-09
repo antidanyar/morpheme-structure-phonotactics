@@ -1,0 +1,91 @@
+grammar,token,valued_features
+product_SR,#,+boundary
+product_SR,a,-boundary +syllabic +sonorant -consonantal +continuant -nasal -labial -coronal -dorsal +voice -high +low +back -round -tense -stress
+product_SR,a:,-boundary +syllabic +sonorant -consonantal +continuant -nasal -labial -coronal -dorsal +voice -high +low +back -round -tense -stress +long
+product_SR,b,-boundary -syllabic -sonorant +consonantal -continuant -nasal +labial -coronal -dorsal +voice -lateral -delayed_release
+product_SR,d,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial +coronal -dorsal +voice +anterior -lateral -delayed_release
+product_SR,e,-boundary +syllabic +sonorant -consonantal +continuant -nasal -labial -coronal -dorsal +voice -high -low -back -round +tense -stress
+product_SR,e:,-boundary +syllabic +sonorant -consonantal +continuant -nasal -labial -coronal -dorsal +voice -high -low -back -round +tense -stress +long
+product_SR,f,-boundary -syllabic -sonorant +consonantal +continuant -nasal +labial -coronal -dorsal -voice -lateral -delayed_release
+product_SR,g,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial -coronal +dorsal +voice -lateral -delayed_release
+product_SR,gʲ,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial -coronal +dorsal +voice +palatalized -lateral -delayed_release
+product_SR,h,-boundary -syllabic -sonorant +consonantal +continuant -nasal -labial -coronal -dorsal -voice -lateral -delayed_release
+product_SR,i,-boundary +syllabic +sonorant -consonantal +continuant -nasal -labial -coronal -dorsal +voice +high -low -back -round +tense -stress
+product_SR,i:,-boundary +syllabic +sonorant -consonantal +continuant -nasal -labial -coronal -dorsal +voice +high -low -back -round +tense -stress +long
+product_SR,j,-boundary -syllabic +sonorant -consonantal +continuant -nasal -labial -coronal +dorsal +voice -lateral -delayed_release
+product_SR,k,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial -coronal +dorsal -voice -lateral -delayed_release
+product_SR,kʲ,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial -coronal +dorsal -voice +palatalized -lateral -delayed_release
+product_SR,l,-boundary -syllabic +sonorant +consonantal +continuant -nasal -labial +coronal -dorsal +voice +anterior +lateral -delayed_release
+product_SR,lʲ,-boundary -syllabic +sonorant +consonantal +continuant -nasal -labial +coronal -dorsal +voice +palatalized -lateral -delayed_release
+product_SR,m,-boundary -syllabic +sonorant +consonantal -continuant +nasal +labial -coronal -dorsal +voice -lateral -delayed_release
+product_SR,n,-boundary -syllabic +sonorant +consonantal -continuant +nasal -labial +coronal -dorsal +voice +anterior -lateral -delayed_release
+product_SR,o,-boundary +syllabic +sonorant -consonantal +continuant -nasal +labial -coronal -dorsal +voice -high -low +back +round +tense -stress
+product_SR,o:,-boundary +syllabic +sonorant -consonantal +continuant -nasal +labial -coronal -dorsal +voice -high -low +back +round +tense -stress +long
+product_SR,p,-boundary -syllabic -sonorant +consonantal -continuant -nasal +labial -coronal -dorsal -voice -lateral -delayed_release
+product_SR,r,-boundary -syllabic +sonorant +consonantal +continuant -nasal -labial +coronal -dorsal +voice +anterior -lateral -delayed_release
+product_SR,s,-boundary -syllabic -sonorant +consonantal +continuant -nasal -labial +coronal -dorsal -voice +anterior -lateral -delayed_release
+product_SR,t,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial +coronal -dorsal -voice +anterior -lateral -delayed_release
+product_SR,u,-boundary +syllabic +sonorant -consonantal +continuant -nasal +labial -coronal -dorsal +voice +high -low +back +round +tense -stress
+product_SR,u:,-boundary +syllabic +sonorant -consonantal +continuant -nasal +labial -coronal -dorsal +voice +high -low +back +round +tense -stress +long
+product_SR,v,-boundary -syllabic -sonorant +consonantal +continuant -nasal +labial -coronal -dorsal +voice -lateral -delayed_release
+product_SR,y,-boundary +syllabic +sonorant -consonantal +continuant -nasal -labial -coronal -dorsal +voice +high -low -back +round +tense -stress
+product_SR,y:,-boundary +syllabic +sonorant -consonantal +continuant -nasal -labial -coronal -dorsal +voice +high -low -back +round +tense -stress +long
+product_SR,z,-boundary -syllabic -sonorant +consonantal +continuant -nasal -labial +coronal -dorsal +voice +anterior -lateral -delayed_release
+product_SR,ø,-boundary +syllabic +sonorant -consonantal +continuant -nasal -labial -coronal -dorsal +voice -high -low -back +round +tense -stress
+product_SR,ɯ,-boundary +syllabic +sonorant -consonantal +continuant -nasal -labial -coronal -dorsal +voice +high -low +back -round +tense -stress
+product_SR,ɯ:,-boundary +syllabic +sonorant -consonantal +continuant -nasal -labial -coronal -dorsal +voice +high -low +back -round +tense -stress +long
+product_SR,ʃ,-boundary -syllabic -sonorant +consonantal +continuant -nasal -labial +coronal -dorsal -voice -anterior -lateral -delayed_release
+product_SR,ʒ,-boundary -syllabic -sonorant +consonantal +continuant -nasal -labial +coronal -dorsal +voice -anterior -lateral -delayed_release
+product_SR,ʤ,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial +coronal -dorsal +voice -anterior -lateral +delayed_release
+product_SR,ʧ,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial +coronal -dorsal -voice -anterior -lateral +delayed_release
+stem_UR,#,+boundary
+stem_UR,"V[+back,+continuant,+high,+long,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal]",+back +continuant +high +long +round +sonorant +syllabic +voice -boundary -consonantal -low -nasal
+stem_UR,"V[+back,+continuant,+high,+long,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal,-round]",+back +continuant +high +long +sonorant +syllabic +voice -boundary -consonantal -low -nasal -round
+stem_UR,"V[+back,+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal]",+back +continuant +high +round +sonorant +syllabic +voice -boundary -consonantal -low -nasal
+stem_UR,"V[+back,+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal,-round]",+back +continuant +high +sonorant +syllabic +voice -boundary -consonantal -low -nasal -round
+stem_UR,"V[+back,+continuant,+long,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round]",+back +continuant +long +low +sonorant +syllabic +voice -boundary -consonantal -high -nasal -round
+stem_UR,"V[+back,+continuant,+long,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal]",+back +continuant +long +round +sonorant +syllabic +voice -boundary -consonantal -high -low -nasal
+stem_UR,"V[+back,+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round]",+back +continuant +low +sonorant +syllabic +voice -boundary -consonantal -high -nasal -round
+stem_UR,"V[+back,+continuant,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal]",+back +continuant +round +sonorant +syllabic +voice -boundary -consonantal -high -low -nasal
+stem_UR,"V[+continuant,+high,+long,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal]",+continuant +high +long +round +sonorant +syllabic +voice -back -boundary -consonantal -low -nasal
+stem_UR,"V[+continuant,+high,+long,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal]",+continuant +high +long +round +sonorant +syllabic +voice -boundary -consonantal -low -nasal
+stem_UR,"V[+continuant,+high,+long,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal,-round]",+continuant +high +long +sonorant +syllabic +voice -back -boundary -consonantal -low -nasal -round
+stem_UR,"V[+continuant,+high,+long,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal,-round]",+continuant +high +long +sonorant +syllabic +voice -boundary -consonantal -low -nasal -round
+stem_UR,"V[+continuant,+high,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal]",+continuant +high +round +sonorant +syllabic +voice -back -boundary -consonantal -low -nasal
+stem_UR,"V[+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal]",+continuant +high +round +sonorant +syllabic +voice -boundary -consonantal -low -nasal
+stem_UR,"V[+continuant,+high,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-low,-nasal,-round]",+continuant +high +sonorant +syllabic +voice -back -boundary -consonantal -low -nasal -round
+stem_UR,"V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal,-round]",+continuant +high +sonorant +syllabic +voice -boundary -consonantal -low -nasal -round
+stem_UR,"V[+continuant,+long,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round]",+continuant +long +low +sonorant +syllabic +voice -boundary -consonantal -high -nasal -round
+stem_UR,"V[+continuant,+long,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal,-round]",+continuant +long +sonorant +syllabic +voice -back -boundary -consonantal -high -low -nasal -round
+stem_UR,"V[+continuant,+low,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-nasal,-round]",+continuant +low +sonorant +syllabic +voice -boundary -consonantal -high -nasal -round
+stem_UR,"V[+continuant,+round,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal]",+continuant +round +sonorant +syllabic +voice -back -boundary -consonantal -high -low -nasal
+stem_UR,"V[+continuant,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal]",+continuant +round +sonorant +syllabic +voice -boundary -consonantal -high -low -nasal
+stem_UR,"V[+continuant,+sonorant,+syllabic,+voice,-back,-boundary,-consonantal,-high,-low,-nasal,-round]",+continuant +sonorant +syllabic +voice -back -boundary -consonantal -high -low -nasal -round
+stem_UR,"V[+continuant,+sonorant,+syllabic,+voice,-boundary,-consonantal,-high,-low,-nasal,-round]",+continuant +sonorant +syllabic +voice -boundary -consonantal -high -low -nasal -round
+stem_UR,b,-boundary -syllabic -sonorant +consonantal -continuant -nasal +labial -coronal -dorsal +voice -lateral -delayed_release
+stem_UR,d,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial +coronal -dorsal +voice +anterior -lateral -delayed_release
+stem_UR,f,-boundary -syllabic -sonorant +consonantal +continuant -nasal +labial -coronal -dorsal -voice -lateral -delayed_release
+stem_UR,g,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial -coronal +dorsal +voice -lateral -delayed_release
+stem_UR,gʲ,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial -coronal +dorsal +voice +palatalized -lateral -delayed_release
+stem_UR,h,-boundary -syllabic -sonorant +consonantal +continuant -nasal -labial -coronal -dorsal -voice -lateral -delayed_release
+stem_UR,j,-boundary -syllabic +sonorant -consonantal +continuant -nasal -labial -coronal +dorsal +voice -lateral -delayed_release
+stem_UR,k,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial -coronal +dorsal -voice -lateral -delayed_release
+stem_UR,k_F,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial -coronal +dorsal -lateral -delayed_release
+stem_UR,kʲ,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial -coronal +dorsal -voice +palatalized -lateral -delayed_release
+stem_UR,l,-boundary -syllabic +sonorant +consonantal +continuant -nasal -labial +coronal -dorsal +voice +anterior +lateral -delayed_release
+stem_UR,lʲ,-boundary -syllabic +sonorant +consonantal +continuant -nasal -labial +coronal -dorsal +voice +palatalized -lateral -delayed_release
+stem_UR,m,-boundary -syllabic +sonorant +consonantal -continuant +nasal +labial -coronal -dorsal +voice -lateral -delayed_release
+stem_UR,n,-boundary -syllabic +sonorant +consonantal -continuant +nasal -labial +coronal -dorsal +voice +anterior -lateral -delayed_release
+stem_UR,p,-boundary -syllabic -sonorant +consonantal -continuant -nasal +labial -coronal -dorsal -voice -lateral -delayed_release
+stem_UR,p_F,-boundary -syllabic -sonorant +consonantal -continuant -nasal +labial -coronal -dorsal -lateral -delayed_release
+stem_UR,r,-boundary -syllabic +sonorant +consonantal +continuant -nasal -labial +coronal -dorsal +voice +anterior -lateral -delayed_release
+stem_UR,s,-boundary -syllabic -sonorant +consonantal +continuant -nasal -labial +coronal -dorsal -voice +anterior -lateral -delayed_release
+stem_UR,t,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial +coronal -dorsal -voice +anterior -lateral -delayed_release
+stem_UR,t_F,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial +coronal -dorsal +anterior -lateral -delayed_release
+stem_UR,v,-boundary -syllabic -sonorant +consonantal +continuant -nasal +labial -coronal -dorsal +voice -lateral -delayed_release
+stem_UR,z,-boundary -syllabic -sonorant +consonantal +continuant -nasal -labial +coronal -dorsal +voice +anterior -lateral -delayed_release
+stem_UR,ʃ,-boundary -syllabic -sonorant +consonantal +continuant -nasal -labial +coronal -dorsal -voice -anterior -lateral -delayed_release
+stem_UR,ʒ,-boundary -syllabic -sonorant +consonantal +continuant -nasal -labial +coronal -dorsal +voice -anterior -lateral -delayed_release
+stem_UR,ʤ,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial +coronal -dorsal +voice -anterior -lateral +delayed_release
+stem_UR,ʧ,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial +coronal -dorsal -voice -anterior -lateral +delayed_release
+stem_UR,ʧ_F,-boundary -syllabic -sonorant +consonantal -continuant -nasal -labial +coronal -dorsal -anterior -lateral +delayed_release

@@ -17,7 +17,8 @@ def learn(words, features, pad=True, tier=None, mode="sf"):
 
     A feature gram chooses one valued feature from each segment. The default
     SF model counts missing segment grams and missing feature grams together.
-    Training repetitions add no weight; repeated test violations each count.
+    Modes s and f count only segment or feature violations, respectively.
+    Repetitions in the lexicon add no weight. Each test occurrence counts.
     """
     def project(word):
         if tier is None:
@@ -37,11 +38,11 @@ def learn(words, features, pad=True, tier=None, mode="sf"):
     @lru_cache(None)
     def gram_cost(gram):
         segment_cost = 0
-        if mode != "f":  # Feature-only mode omits the segment component.
+        if mode != "f":
             segment_cost = int(gram not in segment_inventory)
 
         feature_cost = 0
-        if mode != "s":  # Segment-only mode omits the feature component.
+        if mode != "s":
             feature_choices = [features[token] for token in gram]
             for feature_gram in product(*feature_choices):
                 feature_cost += int(feature_gram not in feature_inventory)

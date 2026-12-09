@@ -87,7 +87,7 @@ def transform_turkish_ur(word, base_features, harmony, policy):
 
             retained_features = [feature for feature in original_features if feature[1:] not in remove]
             previous_vowel = original_features
-            # SF models must see the changed vowel bundle as a changed token too.
+            # Segment identity in the Turkish stem grammar is the retained vowel bundle.
             identity = "V[" + ",".join(sorted(retained_features)) + "]"
             if "_F" in token:
                 identity += "_F"

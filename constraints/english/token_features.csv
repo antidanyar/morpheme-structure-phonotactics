@@ -1,0 +1,143 @@
+grammar,token,valued_features
+product_SR,#,+boundary
+product_SR,'aɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low +back +mix_diph -boundary -rhotic +stress +primary_stress +long
+product_SR,'aʊ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low -back +mix_diph -boundary -rhotic +stress +primary_stress +long
+product_SR,'eɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low -back -mix_diph -boundary -rhotic +stress +primary_stress +long
+product_SR,'i,+tense +syllabic -consonantal +sonorant +continuant -nasal -round +high -low -back -mix_diph -boundary -rhotic +stress +primary_stress +long
+product_SR,'oʊ,+tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back -mix_diph -boundary -rhotic +stress +primary_stress +long
+product_SR,'u,+tense +syllabic -consonantal +sonorant +continuant -nasal +round +high -low +back -mix_diph -boundary -rhotic +stress +primary_stress +long
+product_SR,'æ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low -back -mix_diph -boundary -rhotic +stress +primary_stress -long
+product_SR,'ɑ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low +back -mix_diph -boundary -rhotic +stress +primary_stress +long
+product_SR,'ɔ,-tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back -mix_diph -boundary -rhotic +stress +primary_stress +long
+product_SR,'ɔɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back +mix_diph -boundary -rhotic +stress +primary_stress +long
+product_SR,'ɛ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low -back -mix_diph -boundary -rhotic +stress +primary_stress -long
+product_SR,'ɝ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low +back -mix_diph -boundary +rhotic +stress +primary_stress -long
+product_SR,'ɪ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round +high -low -back -mix_diph -boundary -rhotic +stress +primary_stress -long
+product_SR,'ʊ,-tense +syllabic -consonantal +sonorant +continuant -nasal +round +high -low +back -mix_diph -boundary -rhotic +stress +primary_stress -long
+product_SR,'ʌ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low +back -mix_diph -boundary -rhotic +stress +primary_stress -long
+product_SR,aɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low +back +mix_diph -boundary -rhotic -stress -primary_stress +long
+product_SR,aʊ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low -back +mix_diph -boundary -rhotic -stress -primary_stress +long
+product_SR,b,-syllabic +consonantal -sonorant -continuant -nasal +voice +labial -boundary
+product_SR,d,-syllabic +consonantal -sonorant -continuant -nasal +voice +coronal +anterior -strident -boundary
+product_SR,eɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low -back -mix_diph -boundary -rhotic -stress -primary_stress +long
+product_SR,f,-syllabic +consonantal -sonorant +continuant -nasal -voice +labial -boundary
+product_SR,g,-syllabic +consonantal -sonorant -continuant -nasal +voice +dorsal -boundary
+product_SR,h,-syllabic +consonantal -sonorant +continuant -nasal -voice +glottal -boundary
+product_SR,i,+tense +syllabic -consonantal +sonorant +continuant -nasal -round +high -low -back -mix_diph -boundary -rhotic -stress -primary_stress +long
+product_SR,j,-syllabic -consonantal +sonorant +continuant -nasal -lateral +high -low -back -boundary
+product_SR,k,-syllabic +consonantal -sonorant -continuant -nasal -voice +dorsal -boundary
+product_SR,l,-syllabic +consonantal +sonorant +continuant -nasal +coronal +anterior +lateral -boundary
+product_SR,m,-syllabic +consonantal +sonorant -continuant +nasal +labial -boundary
+product_SR,n,-syllabic +consonantal +sonorant -continuant +nasal +coronal +anterior -lateral -boundary
+product_SR,oʊ,+tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back -mix_diph -boundary -rhotic -stress -primary_stress +long
+product_SR,p,-syllabic +consonantal -sonorant -continuant -nasal -voice +labial -boundary
+product_SR,s,-syllabic +consonantal -sonorant +continuant -nasal -voice +coronal +anterior +strident -boundary
+product_SR,t,-syllabic +consonantal -sonorant -continuant -nasal -voice +coronal +anterior -strident -boundary
+product_SR,u,+tense +syllabic -consonantal +sonorant +continuant -nasal +round +high -low +back -mix_diph -boundary -rhotic -stress -primary_stress +long
+product_SR,v,-syllabic +consonantal -sonorant +continuant -nasal +voice +labial -boundary
+product_SR,w,-syllabic -consonantal +sonorant +continuant -nasal +labial +round -lateral +dorsal +high -low +back -boundary
+product_SR,z,-syllabic +consonantal -sonorant +continuant -nasal +voice +coronal +anterior +strident -boundary
+product_SR,æ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low -back -mix_diph -boundary -rhotic -stress -primary_stress -long
+product_SR,ð,-syllabic +consonantal -sonorant +continuant -nasal +voice +coronal +anterior -strident -boundary
+product_SR,ŋ,-syllabic +consonantal +sonorant -continuant +nasal +dorsal -boundary
+product_SR,ɑ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low +back -mix_diph -boundary -rhotic -stress -primary_stress +long
+product_SR,ɔ,-tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back -mix_diph -boundary -rhotic -stress -primary_stress +long
+product_SR,ɔɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back +mix_diph -boundary -rhotic -stress -primary_stress +long
+product_SR,ə,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low +back -mix_diph -boundary -rhotic -stress -primary_stress -long
+product_SR,ɚ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low +back -mix_diph -boundary +rhotic -stress -primary_stress -long
+product_SR,ɛ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low -back -mix_diph -boundary -rhotic -stress -primary_stress -long
+product_SR,ɪ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round +high -low -back -mix_diph -boundary -rhotic -stress -primary_stress -long
+product_SR,ɹ,-syllabic +consonantal +sonorant +continuant -nasal +coronal -anterior -strident -lateral -boundary
+product_SR,ʃ,-syllabic +consonantal -sonorant +continuant -nasal -voice +coronal -anterior +strident -boundary
+product_SR,ʊ,-tense +syllabic -consonantal +sonorant +continuant -nasal +round +high -low +back -mix_diph -boundary -rhotic -stress -primary_stress -long
+product_SR,ʒ,-syllabic +consonantal -sonorant +continuant -nasal +voice +coronal -anterior +strident -boundary
+product_SR,ʤ,-syllabic +consonantal -sonorant -continuant -nasal +voice +coronal -anterior -strident -boundary
+product_SR,ʧ,-syllabic +consonantal -sonorant -continuant -nasal -voice +coronal -anterior -strident -boundary
+product_SR,ˌaɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low +back +mix_diph -boundary -rhotic +stress -primary_stress +long
+product_SR,ˌaʊ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low -back +mix_diph -boundary -rhotic +stress -primary_stress +long
+product_SR,ˌeɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low -back -mix_diph -boundary -rhotic +stress -primary_stress +long
+product_SR,ˌi,+tense +syllabic -consonantal +sonorant +continuant -nasal -round +high -low -back -mix_diph -boundary -rhotic +stress -primary_stress +long
+product_SR,ˌoʊ,+tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back -mix_diph -boundary -rhotic +stress -primary_stress +long
+product_SR,ˌu,+tense +syllabic -consonantal +sonorant +continuant -nasal +round +high -low +back -mix_diph -boundary -rhotic +stress -primary_stress +long
+product_SR,ˌæ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low -back -mix_diph -boundary -rhotic +stress -primary_stress -long
+product_SR,ˌɑ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low +back -mix_diph -boundary -rhotic +stress -primary_stress +long
+product_SR,ˌɔ,-tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back -mix_diph -boundary -rhotic +stress -primary_stress +long
+product_SR,ˌɔɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back +mix_diph -boundary -rhotic +stress -primary_stress +long
+product_SR,ˌɛ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low -back -mix_diph -boundary -rhotic +stress -primary_stress -long
+product_SR,ˌɝ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low +back -mix_diph -boundary +rhotic +stress -primary_stress -long
+product_SR,ˌɪ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round +high -low -back -mix_diph -boundary -rhotic +stress -primary_stress -long
+product_SR,ˌʊ,-tense +syllabic -consonantal +sonorant +continuant -nasal +round +high -low +back -mix_diph -boundary -rhotic +stress -primary_stress -long
+product_SR,ˌʌ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low +back -mix_diph -boundary -rhotic +stress -primary_stress -long
+product_SR,θ,-syllabic +consonantal -sonorant +continuant -nasal -voice +coronal +anterior -strident -boundary
+stem_UR,#,+boundary
+stem_UR,'aɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low +back +mix_diph -boundary -rhotic +stress +primary_stress +long
+stem_UR,'aʊ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low -back +mix_diph -boundary -rhotic +stress +primary_stress +long
+stem_UR,'eɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low -back -mix_diph -boundary -rhotic +stress +primary_stress +long
+stem_UR,'i,+tense +syllabic -consonantal +sonorant +continuant -nasal -round +high -low -back -mix_diph -boundary -rhotic +stress +primary_stress +long
+stem_UR,'oʊ,+tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back -mix_diph -boundary -rhotic +stress +primary_stress +long
+stem_UR,'u,+tense +syllabic -consonantal +sonorant +continuant -nasal +round +high -low +back -mix_diph -boundary -rhotic +stress +primary_stress +long
+stem_UR,'æ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low -back -mix_diph -boundary -rhotic +stress +primary_stress -long
+stem_UR,'ɑ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low +back -mix_diph -boundary -rhotic +stress +primary_stress +long
+stem_UR,'ɔ,-tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back -mix_diph -boundary -rhotic +stress +primary_stress +long
+stem_UR,'ɔɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back +mix_diph -boundary -rhotic +stress +primary_stress +long
+stem_UR,'ɛ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low -back -mix_diph -boundary -rhotic +stress +primary_stress -long
+stem_UR,'ɝ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low +back -mix_diph -boundary +rhotic +stress +primary_stress -long
+stem_UR,'ɪ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round +high -low -back -mix_diph -boundary -rhotic +stress +primary_stress -long
+stem_UR,'ʊ,-tense +syllabic -consonantal +sonorant +continuant -nasal +round +high -low +back -mix_diph -boundary -rhotic +stress +primary_stress -long
+stem_UR,'ʌ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low +back -mix_diph -boundary -rhotic +stress +primary_stress -long
+stem_UR,aɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low +back +mix_diph -boundary -rhotic -stress -primary_stress +long
+stem_UR,aʊ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low -back +mix_diph -boundary -rhotic -stress -primary_stress +long
+stem_UR,b,-syllabic +consonantal -sonorant -continuant -nasal +voice +labial -boundary
+stem_UR,d,-syllabic +consonantal -sonorant -continuant -nasal +voice +coronal +anterior -strident -boundary
+stem_UR,eɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low -back -mix_diph -boundary -rhotic -stress -primary_stress +long
+stem_UR,f,-syllabic +consonantal -sonorant +continuant -nasal -voice +labial -boundary
+stem_UR,f_F,-syllabic +consonantal -sonorant +continuant -nasal +labial -boundary
+stem_UR,g,-syllabic +consonantal -sonorant -continuant -nasal +voice +dorsal -boundary
+stem_UR,h,-syllabic +consonantal -sonorant +continuant -nasal -voice +glottal -boundary
+stem_UR,i,+tense +syllabic -consonantal +sonorant +continuant -nasal -round +high -low -back -mix_diph -boundary -rhotic -stress -primary_stress +long
+stem_UR,j,-syllabic -consonantal +sonorant +continuant -nasal -lateral +high -low -back -boundary
+stem_UR,k,-syllabic +consonantal -sonorant -continuant -nasal -voice +dorsal -boundary
+stem_UR,l,-syllabic +consonantal +sonorant +continuant -nasal +coronal +anterior +lateral -boundary
+stem_UR,m,-syllabic +consonantal +sonorant -continuant +nasal +labial -boundary
+stem_UR,n,-syllabic +consonantal +sonorant -continuant +nasal +coronal +anterior -lateral -boundary
+stem_UR,oʊ,+tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back -mix_diph -boundary -rhotic -stress -primary_stress +long
+stem_UR,p,-syllabic +consonantal -sonorant -continuant -nasal -voice +labial -boundary
+stem_UR,s,-syllabic +consonantal -sonorant +continuant -nasal -voice +coronal +anterior +strident -boundary
+stem_UR,t,-syllabic +consonantal -sonorant -continuant -nasal -voice +coronal +anterior -strident -boundary
+stem_UR,u,+tense +syllabic -consonantal +sonorant +continuant -nasal +round +high -low +back -mix_diph -boundary -rhotic -stress -primary_stress +long
+stem_UR,v,-syllabic +consonantal -sonorant +continuant -nasal +voice +labial -boundary
+stem_UR,w,-syllabic -consonantal +sonorant +continuant -nasal +labial +round -lateral +dorsal +high -low +back -boundary
+stem_UR,z,-syllabic +consonantal -sonorant +continuant -nasal +voice +coronal +anterior +strident -boundary
+stem_UR,æ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low -back -mix_diph -boundary -rhotic -stress -primary_stress -long
+stem_UR,ð,-syllabic +consonantal -sonorant +continuant -nasal +voice +coronal +anterior -strident -boundary
+stem_UR,ŋ,-syllabic +consonantal +sonorant -continuant +nasal +dorsal -boundary
+stem_UR,ɑ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low +back -mix_diph -boundary -rhotic -stress -primary_stress +long
+stem_UR,ɔ,-tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back -mix_diph -boundary -rhotic -stress -primary_stress +long
+stem_UR,ɔɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back +mix_diph -boundary -rhotic -stress -primary_stress +long
+stem_UR,ə,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low +back -mix_diph -boundary -rhotic -stress -primary_stress -long
+stem_UR,ɚ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low +back -mix_diph -boundary +rhotic -stress -primary_stress -long
+stem_UR,ɛ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low -back -mix_diph -boundary -rhotic -stress -primary_stress -long
+stem_UR,ɪ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round +high -low -back -mix_diph -boundary -rhotic -stress -primary_stress -long
+stem_UR,ɹ,-syllabic +consonantal +sonorant +continuant -nasal +coronal -anterior -strident -lateral -boundary
+stem_UR,ʃ,-syllabic +consonantal -sonorant +continuant -nasal -voice +coronal -anterior +strident -boundary
+stem_UR,ʊ,-tense +syllabic -consonantal +sonorant +continuant -nasal +round +high -low +back -mix_diph -boundary -rhotic -stress -primary_stress -long
+stem_UR,ʒ,-syllabic +consonantal -sonorant +continuant -nasal +voice +coronal -anterior +strident -boundary
+stem_UR,ʤ,-syllabic +consonantal -sonorant -continuant -nasal +voice +coronal -anterior -strident -boundary
+stem_UR,ʧ,-syllabic +consonantal -sonorant -continuant -nasal -voice +coronal -anterior -strident -boundary
+stem_UR,ˌaɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low +back +mix_diph -boundary -rhotic +stress -primary_stress +long
+stem_UR,ˌaʊ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low -back +mix_diph -boundary -rhotic +stress -primary_stress +long
+stem_UR,ˌeɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low -back -mix_diph -boundary -rhotic +stress -primary_stress +long
+stem_UR,ˌi,+tense +syllabic -consonantal +sonorant +continuant -nasal -round +high -low -back -mix_diph -boundary -rhotic +stress -primary_stress +long
+stem_UR,ˌoʊ,+tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back -mix_diph -boundary -rhotic +stress -primary_stress +long
+stem_UR,ˌu,+tense +syllabic -consonantal +sonorant +continuant -nasal +round +high -low +back -mix_diph -boundary -rhotic +stress -primary_stress +long
+stem_UR,ˌæ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low -back -mix_diph -boundary -rhotic +stress -primary_stress -long
+stem_UR,ˌɑ,+tense +syllabic -consonantal +sonorant +continuant -nasal -round -high +low +back -mix_diph -boundary -rhotic +stress -primary_stress +long
+stem_UR,ˌɔ,-tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back -mix_diph -boundary -rhotic +stress -primary_stress +long
+stem_UR,ˌɔɪ,+tense +syllabic -consonantal +sonorant +continuant -nasal +round -high -low +back +mix_diph -boundary -rhotic +stress -primary_stress +long
+stem_UR,ˌɛ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low -back -mix_diph -boundary -rhotic +stress -primary_stress -long
+stem_UR,ˌɝ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low +back -mix_diph -boundary +rhotic +stress -primary_stress -long
+stem_UR,ˌɪ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round +high -low -back -mix_diph -boundary -rhotic +stress -primary_stress -long
+stem_UR,ˌʊ,-tense +syllabic -consonantal +sonorant +continuant -nasal +round +high -low +back -mix_diph -boundary -rhotic +stress -primary_stress -long
+stem_UR,ˌʌ,-tense +syllabic -consonantal +sonorant +continuant -nasal -round -high -low +back -mix_diph -boundary -rhotic +stress -primary_stress -long
+stem_UR,θ,-syllabic +consonantal -sonorant +continuant -nasal -voice +coronal +anterior -strident -boundary
+stem_UR,θ_F,-syllabic +consonantal -sonorant +continuant -nasal +coronal +anterior -strident -boundary

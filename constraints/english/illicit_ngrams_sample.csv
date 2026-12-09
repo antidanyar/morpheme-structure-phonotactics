@@ -1,0 +1,105 @@
+grammar,kind,n,sequence,item,start,candidate_window,candidate_form
+product_SR,segment,3,b 'eɪ v,bafe,0,b 'eɪ v,b 'eɪ v z
+product_SR,segment,3,b 'i ð,beeth,0,b 'i ð,b 'i ð z
+product_SR,segment,2,l ð,bilth,2,l ð,b 'ɪ l ð z
+product_SR,segment,3,'ɪ l ð,bilth,1,'ɪ l ð,b 'ɪ l ð z
+product_SR,segment,3,l ð z,bilth,2,l ð z,b 'ɪ l ð z
+product_SR,segment,3,'ʌ n l,brunlif,2,'ʌ n l,b ɹ 'ʌ n l ə v z
+product_SR,segment,3,n l ə,brunlif,3,n l ə,b ɹ 'ʌ n l ə v z
+product_SR,segment,3,ə v z,brunlif,5,ə v z,b ɹ 'ʌ n l ə v z
+product_SR,segment,3,'ʌ n v,bunf,1,'ʌ n v,b 'ʌ n v z
+product_SR,segment,3,n v z,bunf,2,n v z,b 'ʌ n v z
+product_SR,segment,3,b ə w,buwalf,0,b ə w,b ə w 'æ l v z
+product_SR,segment,3,ə w 'æ,buwalf,1,ə w 'æ,b ə w 'æ l v z
+product_SR,segment,3,w 'æ l,buwalf,2,w 'æ l,b ə w 'æ l v z
+product_SR,segment,3,ʧ 'ɪ d,chiddif,0,ʧ 'ɪ d,ʧ 'ɪ d ə v z
+product_SR,segment,3,ʧ 'oʊ ð,choath,0,ʧ 'oʊ ð,ʧ 'oʊ ð z
+product_SR,segment,2,'aɪ ð,chyth,1,'aɪ ð,ʧ 'aɪ ð z
+product_SR,segment,3,ʧ 'aɪ ð,chyth,0,ʧ 'aɪ ð,ʧ 'aɪ ð z
+product_SR,segment,3,'aɪ ð z,chyth,1,'aɪ ð z,ʧ 'aɪ ð z
+product_SR,segment,2,'ʊ v,cloof,2,'ʊ v,k l 'ʊ v z
+product_SR,segment,3,k l 'ʊ,cloof,0,k l 'ʊ,k l 'ʊ v z
+product_SR,segment,3,l 'ʊ v,cloof,1,l 'ʊ v,k l 'ʊ v z
+product_SR,segment,3,'ʊ v z,cloof,2,'ʊ v z,k l 'ʊ v z
+product_SR,segment,3,ə k 'ɛ,dackelth,1,ə k 'ɛ,d ə k 'ɛ l ð z
+product_SR,segment,3,'ɛ l ð,dackelth,3,'ɛ l ð,d ə k 'ɛ l ð z
+product_SR,segment,3,p 'aɪ ð,dipyth,2,p 'aɪ ð,d ə p 'aɪ ð z
+product_SR,segment,3,d 'oʊ ð,doath,0,d 'oʊ ð,d 'oʊ ð z
+product_SR,segment,3,d 'u v,doof,0,d 'u v,d 'u v z
+product_SR,segment,3,d w 'i,dweeth,0,d w 'i,d w 'i ð z
+product_SR,segment,3,w 'i ð,dweeth,1,w 'i ð,d w 'i ð z
+product_SR,segment,2,ə ð,fiddith,3,ə ð,f 'ɪ d ə ð z
+product_SR,segment,3,d ə ð,fiddith,2,d ə ð,f 'ɪ d ə ð z
+product_SR,segment,3,ə ð z,fiddith,3,ə ð z,f 'ɪ d ə ð z
+product_SR,segment,3,n 'ɝ ð,genurth,2,n 'ɝ ð,g ə n 'ɝ ð z
+product_SR,segment,3,'ɝ ð z,genurth,3,'ɝ ð z,g ə n 'ɝ ð z
+product_SR,segment,3,g l 'ɝ,glersif,0,g l 'ɝ,g l 'ɝ s ə v z
+product_SR,segment,3,l 'ɝ s,glersif,1,l 'ɝ s,g l 'ɝ s ə v z
+product_SR,segment,3,h ə ɹ,hareeth,0,h ə ɹ,h ə ɹ 'i ð z
+product_SR,segment,3,ə ɹ 'i,hareeth,1,ə ɹ 'i,h ə ɹ 'i ð z
+product_SR,segment,3,b 'ɑ v,hibof,2,b 'ɑ v,h ə b 'ɑ v z
+product_SR,segment,3,h ə s,hissyth,0,h ə s,h ə s 'aɪ ð z
+product_SR,segment,3,s 'aɪ ð,hissyth,2,s 'aɪ ð,h ə s 'aɪ ð z
+product_SR,segment,3,h 'ɑ k,hockith,0,h 'ɑ k,h 'ɑ k ə ð z
+product_SR,segment,3,k ə ð,hockith,2,k ə ð,h 'ɑ k ə ð z
+product_SR,segment,3,h 'u ð,hooth,0,h 'u ð,h 'u ð z
+product_SR,segment,2,'ʊ ð,pruth,2,'ʊ ð,p ɹ 'ʊ ð z
+stem_UR,segment,2,'eɪ f_F,bafe,1,'eɪ f_F,b 'eɪ f_F
+stem_UR,segment,3,b 'eɪ f_F,bafe,0,b 'eɪ f_F,b 'eɪ f_F
+stem_UR,segment,3,'eɪ f_F #,bafe,1,'eɪ f_F #,b 'eɪ f_F
+stem_UR,segment,3,b 'i θ_F,beeth,0,b 'i θ_F,b 'i θ_F
+stem_UR,segment,2,l θ_F,bilth,2,l θ_F,b 'ɪ l θ_F
+stem_UR,segment,3,'ɪ l θ_F,bilth,1,'ɪ l θ_F,b 'ɪ l θ_F
+stem_UR,segment,3,l θ_F #,bilth,2,l θ_F #,b 'ɪ l θ_F
+stem_UR,segment,3,l 'oʊ θ_F,brelowth,3,l 'oʊ θ_F,b ɹ ə l 'oʊ θ_F
+stem_UR,segment,3,ɹ 'aɪ f_F,brife,1,ɹ 'aɪ f_F,b ɹ 'aɪ f_F
+stem_UR,segment,2,ə f_F,brunlif,5,ə f_F,b ɹ 'ʌ n l ə f_F
+stem_UR,segment,3,'ʌ n l,brunlif,2,'ʌ n l,b ɹ 'ʌ n l ə f_F
+stem_UR,segment,3,n l ə,brunlif,3,n l ə,b ɹ 'ʌ n l ə f_F
+stem_UR,segment,3,l ə f_F,brunlif,4,l ə f_F,b ɹ 'ʌ n l ə f_F
+stem_UR,segment,3,ə f_F #,brunlif,5,ə f_F #,b ɹ 'ʌ n l ə f_F
+stem_UR,segment,2,n f_F,bunf,2,n f_F,b 'ʌ n f_F
+stem_UR,segment,3,'ʌ n f_F,bunf,1,'ʌ n f_F,b 'ʌ n f_F
+stem_UR,segment,3,n f_F #,bunf,2,n f_F #,b 'ʌ n f_F
+stem_UR,segment,3,b ə w,buwalf,0,b ə w,b ə w 'æ l f_F
+stem_UR,segment,3,ə w 'æ,buwalf,1,ə w 'æ,b ə w 'æ l f_F
+stem_UR,segment,3,w 'æ l,buwalf,2,w 'æ l,b ə w 'æ l f_F
+stem_UR,segment,3,'æ l f_F,buwalf,3,'æ l f_F,b ə w 'æ l f_F
+stem_UR,segment,3,ʧ 'ɪ d,chiddif,0,ʧ 'ɪ d,ʧ 'ɪ d ə f_F
+stem_UR,segment,3,d ə f_F,chiddif,2,d ə f_F,ʧ 'ɪ d ə f_F
+stem_UR,segment,3,ʧ 'oʊ θ_F,choath,0,ʧ 'oʊ θ_F,ʧ 'oʊ θ_F
+stem_UR,segment,2,'aɪ θ_F,chyth,1,'aɪ θ_F,ʧ 'aɪ θ_F
+stem_UR,segment,3,ʧ 'aɪ θ_F,chyth,0,ʧ 'aɪ θ_F,ʧ 'aɪ θ_F
+stem_UR,segment,3,'aɪ θ_F #,chyth,1,'aɪ θ_F #,ʧ 'aɪ θ_F
+stem_UR,segment,2,'ʊ f_F,cloof,2,'ʊ f_F,k l 'ʊ f_F
+stem_UR,segment,3,k l 'ʊ,cloof,0,k l 'ʊ,k l 'ʊ f_F
+stem_UR,segment,3,l 'ʊ f_F,cloof,1,l 'ʊ f_F,k l 'ʊ f_F
+stem_UR,segment,3,'ʊ f_F #,cloof,2,'ʊ f_F #,k l 'ʊ f_F
+stem_UR,segment,3,ə k 'ɛ,dackelth,1,ə k 'ɛ,d ə k 'ɛ l θ_F
+stem_UR,segment,3,'ɛ l θ_F,dackelth,3,'ɛ l θ_F,d ə k 'ɛ l θ_F
+stem_UR,segment,3,d 'i f_F,deef,0,d 'i f_F,d 'i f_F
+stem_UR,segment,3,p 'aɪ θ_F,dipyth,2,p 'aɪ θ_F,d ə p 'aɪ θ_F
+stem_UR,segment,3,d 'oʊ θ_F,doath,0,d 'oʊ θ_F,d 'oʊ θ_F
+stem_UR,segment,3,d 'u f_F,doof,0,d 'u f_F,d 'u f_F
+stem_UR,segment,3,d w 'i,dweeth,0,d w 'i,d w 'i θ_F
+stem_UR,segment,3,w 'i θ_F,dweeth,1,w 'i θ_F,d w 'i θ_F
+stem_UR,segment,2,ə θ_F,fiddith,3,ə θ_F,f 'ɪ d ə θ_F
+stem_UR,segment,3,d ə θ_F,fiddith,2,d ə θ_F,f 'ɪ d ə θ_F
+stem_UR,segment,3,ə θ_F #,fiddith,3,ə θ_F #,f 'ɪ d ə θ_F
+stem_UR,segment,2,'ɝ θ_F,genurth,3,'ɝ θ_F,g ə n 'ɝ θ_F
+stem_UR,segment,3,n 'ɝ θ_F,genurth,2,n 'ɝ θ_F,g ə n 'ɝ θ_F
+stem_UR,segment,3,'ɝ θ_F #,genurth,3,'ɝ θ_F #,g ə n 'ɝ θ_F
+stem_UR,segment,3,g l 'ɝ,glersif,0,g l 'ɝ,g l 'ɝ s ə f_F
+stem_UR,segment,3,l 'ɝ s,glersif,1,l 'ɝ s,g l 'ɝ s ə f_F
+stem_UR,segment,3,s ə f_F,glersif,3,s ə f_F,g l 'ɝ s ə f_F
+stem_UR,segment,2,'ɑ f_F,glinof,4,'ɑ f_F,g l ə n 'ɑ f_F
+stem_UR,segment,2,'ɝ f_F,kerf,1,'ɝ f_F,k 'ɝ f_F
+stem_UR,segment,2,'ʌ θ_F,kuth,1,'ʌ θ_F,k 'ʌ θ_F
+stem_UR,segment,2,'ɪ θ_F,lith,1,'ɪ θ_F,l 'ɪ θ_F
+stem_UR,segment,2,'ɪ f_F,neshif,3,'ɪ f_F,n ə ʃ 'ɪ f_F
+stem_UR,segment,2,ɹ θ_F,parth,2,ɹ θ_F,p 'ɑ ɹ θ_F
+stem_UR,segment,2,'ʊ θ_F,pruth,2,'ʊ θ_F,p ɹ 'ʊ θ_F
+stem_UR,segment,2,'ʌ f_F,quazuf,4,'ʌ f_F,k w ə z 'ʌ f_F
+stem_UR,segment,2,'ɛ θ_F,resteth,4,'ɛ θ_F,ɹ ə s t 'ɛ θ_F
+stem_UR,segment,2,ɪ θ_F,sengith,4,ɪ θ_F,s 'ɛ ŋ g ɪ θ_F
+stem_UR,segment,2,'ɛ f_F,wageff,3,'ɛ f_F,w ə g 'ɛ f_F

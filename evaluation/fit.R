@@ -3,7 +3,6 @@ library(lme4)
 library(ordinal)
 
 arguments <- commandArgs(trailingOnly = TRUE)
-# Accept the previous optional root-directory argument, but do not require it.
 if (length(arguments) > 0 && dir.exists(arguments[1])) {
   setwd(arguments[1])
   arguments <- arguments[-1]
@@ -61,7 +60,7 @@ for (case in cases) {
     coefficients <- coef(summary(model))
     write.csv(coefficients, file.path(folder, paste0(score, "_coefficients.csv")))
     print(case)
-    print(summary(model))  # Keep convergence warnings and fit summaries visible.
+    print(summary(model))
   }
 
   write.csv(do.call(rbind, metrics), file.path(folder, "metrics.csv"), row.names = FALSE)

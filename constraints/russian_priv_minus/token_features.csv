@@ -1,0 +1,87 @@
+grammar,token,valued_features
+product_SR,#,+boundary
+product_SR,a,+syll -cons +approx +son +cont -nasal +voice -high +low +back -stress -boundary -F
+product_SR,b,-syll +cons -approx -son -cont -delrel -lateral -nasal +voice +lab +back -boundary -F
+product_SR,bj,-syll +cons -approx -son -cont -delrel -lateral -nasal +voice +lab -back -boundary -F
+product_SR,ch,-syll +cons -approx -son -cont +delrel -lateral -nasal -voice +cor +strid -ant -retro -back -boundary -F
+product_SR,d,-syll +cons -approx -son -cont -delrel -lateral -nasal +voice +cor -strid +ant -retro +back -boundary -F
+product_SR,dj,-syll +cons -approx -son -cont -delrel -lateral -nasal +voice +cor -strid +ant -retro -back -boundary -F
+product_SR,e,+syll -cons +approx +son +cont -nasal +voice -high -low -back -stress -boundary -F
+product_SR,f,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +lab +back -boundary -F
+product_SR,fj,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +lab -back -boundary -F
+product_SR,g,-syll +cons -approx -son -cont -delrel -lateral -nasal +voice +dor +high -low +back -boundary -F
+product_SR,gj,-syll +cons -approx -son -cont -delrel -lateral -nasal +voice +dor +high -low -back -boundary -F
+product_SR,i,+syll -cons +approx +son +cont -nasal +voice +high -low -back -stress -boundary -F
+product_SR,j,-syll -cons +approx +son +cont -nasal +voice +cor -strid -ant -retro +high -back -boundary -F
+product_SR,k,-syll +cons -approx -son -cont -delrel -lateral -nasal -voice +dor +high -low +back -boundary -F
+product_SR,kj,-syll +cons -approx -son -cont -delrel -lateral -nasal -voice +dor +high -low -back -boundary -F
+product_SR,l,-syll +cons +approx +son +cont +lateral -nasal +voice +cor -strid +ant -retro +back -boundary -F
+product_SR,lj,-syll +cons +approx +son +cont +lateral -nasal +voice +cor -strid +ant -retro -back -boundary -F
+product_SR,m,-syll +cons -approx +son -cont -lateral +nasal +voice +lab +back -boundary -F
+product_SR,mj,-syll +cons -approx +son -cont -lateral +nasal +voice +lab -back -boundary -F
+product_SR,n,-syll +cons -approx +son -cont -lateral +nasal +voice +cor -strid +ant -retro +back -boundary -F
+product_SR,nj,-syll +cons -approx +son -cont -lateral +nasal +voice +cor -strid +ant -retro -back -boundary -F
+product_SR,o,+syll -cons +approx +son +cont -nasal +voice -high -low +back -stress -boundary -F
+product_SR,p,-syll +cons -approx -son -cont -delrel -lateral -nasal -voice +lab +back -boundary -F
+product_SR,pj,-syll +cons -approx -son -cont -delrel -lateral -nasal -voice +lab -back -boundary -F
+product_SR,r,-syll +cons +approx +son +cont -lateral -nasal +voice +cor -strid +ant -retro +back -boundary -F
+product_SR,rj,-syll +cons +approx +son +cont -lateral -nasal +voice +cor -strid +ant -retro -back -boundary -F
+product_SR,s,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +cor +strid +ant -retro +back -boundary -F
+product_SR,sh,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +cor +strid -ant +retro +back -boundary -F
+product_SR,shshj,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +cor +strid -ant -retro -back -boundary -F
+product_SR,sj,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +cor +strid +ant -retro -back -boundary -F
+product_SR,t,-syll +cons -approx -son -cont -delrel -lateral -nasal -voice +cor -strid +ant -retro +back -boundary -F
+product_SR,tj,-syll +cons -approx -son -cont -delrel -lateral -nasal -voice +cor -strid +ant -retro -back -boundary -F
+product_SR,ts,-syll +cons -approx -son -cont +delrel -lateral -nasal -voice +cor +strid +ant -retro +back -boundary -F
+product_SR,u,+syll -cons +approx +son +cont -nasal +voice +high -low +back -stress -boundary -F
+product_SR,v,-syll -cons +approx +son +cont -lateral -nasal +voice +lab +back -boundary -F
+product_SR,vj,-syll -cons +approx +son +cont -lateral -nasal +voice +lab -back -boundary -F
+product_SR,x,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +dor +high -low +back -boundary -F
+product_SR,xj,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +dor +high -low -back -boundary -F
+product_SR,z,-syll +cons -approx -son +cont +delrel -lateral -nasal +voice +cor +strid +ant -retro +back -boundary -F
+product_SR,zh,-syll +cons -approx -son +cont +delrel -lateral -nasal +voice +cor +strid -ant +retro +back -boundary -F
+product_SR,zj,-syll +cons -approx -son +cont +delrel -lateral -nasal +voice +cor +strid +ant -retro -back -boundary -F
+stem_UR,#,+boundary
+stem_UR,a,+syll -cons +approx +son +cont -nasal +voice -high +low +back -stress -boundary -F
+stem_UR,b,-syll +cons -approx -son -cont -delrel -lateral -nasal +voice +lab +back -boundary -F
+stem_UR,bj,-syll +cons -approx -son -cont -delrel -lateral -nasal +voice +lab -back -boundary -F
+stem_UR,ch,-syll +cons -approx -son -cont +delrel -lateral -nasal -voice +cor +strid -ant -retro -back -boundary -F
+stem_UR,d,-syll +cons -approx -son -cont -delrel -lateral -nasal +voice +cor -strid +ant -retro +back -boundary -F
+stem_UR,dj,-syll +cons -approx -son -cont -delrel -lateral -nasal +voice +cor -strid +ant -retro -back -boundary -F
+stem_UR,e,+syll -cons +approx +son +cont -nasal +voice -high -low -back -stress -boundary -F
+stem_UR,e_flt,+syll -cons +approx +son +cont -nasal +voice -high -low -back -stress -boundary
+stem_UR,f,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +lab +back -boundary -F
+stem_UR,fj,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +lab -back -boundary -F
+stem_UR,g,-syll +cons -approx -son -cont -delrel -lateral -nasal +voice +dor +high -low +back -boundary -F
+stem_UR,gj,-syll +cons -approx -son -cont -delrel -lateral -nasal +voice +dor +high -low -back -boundary -F
+stem_UR,i,+syll -cons +approx +son +cont -nasal +voice +high -low -back -stress -boundary -F
+stem_UR,j,-syll -cons +approx +son +cont -nasal +voice +cor -strid -ant -retro +high -back -boundary -F
+stem_UR,k,-syll +cons -approx -son -cont -delrel -lateral -nasal -voice +dor +high -low +back -boundary -F
+stem_UR,kj,-syll +cons -approx -son -cont -delrel -lateral -nasal -voice +dor +high -low -back -boundary -F
+stem_UR,l,-syll +cons +approx +son +cont +lateral -nasal +voice +cor -strid +ant -retro +back -boundary -F
+stem_UR,lj,-syll +cons +approx +son +cont +lateral -nasal +voice +cor -strid +ant -retro -back -boundary -F
+stem_UR,m,-syll +cons -approx +son -cont -lateral +nasal +voice +lab +back -boundary -F
+stem_UR,mj,-syll +cons -approx +son -cont -lateral +nasal +voice +lab -back -boundary -F
+stem_UR,n,-syll +cons -approx +son -cont -lateral +nasal +voice +cor -strid +ant -retro +back -boundary -F
+stem_UR,nj,-syll +cons -approx +son -cont -lateral +nasal +voice +cor -strid +ant -retro -back -boundary -F
+stem_UR,o,+syll -cons +approx +son +cont -nasal +voice -high -low +back -stress -boundary -F
+stem_UR,o_flt,+syll -cons +approx +son +cont -nasal +voice -high -low +back -stress -boundary
+stem_UR,p,-syll +cons -approx -son -cont -delrel -lateral -nasal -voice +lab +back -boundary -F
+stem_UR,pj,-syll +cons -approx -son -cont -delrel -lateral -nasal -voice +lab -back -boundary -F
+stem_UR,r,-syll +cons +approx +son +cont -lateral -nasal +voice +cor -strid +ant -retro +back -boundary -F
+stem_UR,rj,-syll +cons +approx +son +cont -lateral -nasal +voice +cor -strid +ant -retro -back -boundary -F
+stem_UR,s,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +cor +strid +ant -retro +back -boundary -F
+stem_UR,sh,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +cor +strid -ant +retro +back -boundary -F
+stem_UR,shshj,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +cor +strid -ant -retro -back -boundary -F
+stem_UR,sj,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +cor +strid +ant -retro -back -boundary -F
+stem_UR,t,-syll +cons -approx -son -cont -delrel -lateral -nasal -voice +cor -strid +ant -retro +back -boundary -F
+stem_UR,tj,-syll +cons -approx -son -cont -delrel -lateral -nasal -voice +cor -strid +ant -retro -back -boundary -F
+stem_UR,ts,-syll +cons -approx -son -cont +delrel -lateral -nasal -voice +cor +strid +ant -retro +back -boundary -F
+stem_UR,u,+syll -cons +approx +son +cont -nasal +voice +high -low +back -stress -boundary -F
+stem_UR,v,-syll -cons +approx +son +cont -lateral -nasal +voice +lab +back -boundary -F
+stem_UR,vj,-syll -cons +approx +son +cont -lateral -nasal +voice +lab -back -boundary -F
+stem_UR,x,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +dor +high -low +back -boundary -F
+stem_UR,xj,-syll +cons -approx -son +cont +delrel -lateral -nasal -voice +dor +high -low -back -boundary -F
+stem_UR,z,-syll +cons -approx -son +cont +delrel -lateral -nasal +voice +cor +strid +ant -retro +back -boundary -F
+stem_UR,zh,-syll +cons -approx -son +cont +delrel -lateral -nasal +voice +cor +strid -ant +retro +back -boundary -F
+stem_UR,zj,-syll +cons -approx -son +cont +delrel -lateral -nasal +voice +cor +strid +ant -retro -back -boundary -F

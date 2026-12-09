@@ -1,0 +1,7 @@
+name,selection,policy,harmony,stress,paper
+english,english,voice_under,none,retained,True
+russian_priv_minus,russian_priv_minus,priv_minus,none,retained,True
+russian_priv_plus,russian_priv_plus,priv_plus,none,retained,False
+turkish_back,turkish_back,voice_under,disharmony_back,retained,False
+turkish_back_round,turkish_back_round,voice_under,disharmony_aware,retained,True
+turkish_full,turkish_full,voice_under,full,retained,False

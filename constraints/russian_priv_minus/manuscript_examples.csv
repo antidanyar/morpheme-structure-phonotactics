@@ -1,0 +1,24 @@
+grammar,kind,n,sequence,item,start,candidate_window,candidate_form
+product_SR,segment,2,g zh,"[""багожб"", ""b-a-g-zh-b-a""]",2,g zh,b a g zh b a
+product_SR,segment,3,a g zh,"[""багожб"", ""b-a-g-zh-b-a""]",1,a g zh,b a g zh b a
+product_SR,feature,3,+dor -ant +lab,"[""багожб"", ""b-a-g-zh-b-a""]",2,g zh b,b a g zh b a
+product_SR,feature,3,+dor +retro +lab,"[""багожб"", ""b-a-g-zh-b-a""]",2,g zh b,b a g zh b a
+product_SR,segment,3,g zh b,"[""багожб"", ""b-a-g-zh-b-a""]",2,g zh b,b a g zh b a
+product_SR,segment,3,# b v,"[""бев"", ""b-v-a""]",-1,# b v,b v a
+stem_UR,segment,2,o_flt zh,"[""багожб"", ""b-a-g-zh-b-a""]",3,o_flt zh,b a g o_flt zh b
+stem_UR,segment,3,g o_flt zh,"[""багожб"", ""b-a-g-zh-b-a""]",2,g o_flt zh,b a g o_flt zh b
+stem_UR,segment,3,o_flt zh b,"[""багожб"", ""b-a-g-zh-b-a""]",3,o_flt zh b,b a g o_flt zh b
+stem_UR,feature,3,+retro +lab +boundary,"[""багожб"", ""b-a-g-zh-b-a""]",4,zh b #,b a g o_flt zh b
+stem_UR,segment,3,zh b #,"[""багожб"", ""b-a-g-zh-b-a""]",4,zh b #,b a g o_flt zh b
+stem_UR,segment,2,b e_flt,"[""бев"", ""b-v-a""]",0,b e_flt,b e_flt v
+stem_UR,segment,3,# b e_flt,"[""бев"", ""b-v-a""]",-1,# b e_flt,b e_flt v
+stem_UR,segment,3,b e_flt v,"[""бев"", ""b-v-a""]",0,b e_flt v,b e_flt v
+stem_UR,segment,2,o_flt sh,"[""пошн"", ""p-sh-n-a""]",1,o_flt sh,p o_flt sh n
+stem_UR,segment,3,# p o_flt,"[""пошн"", ""p-sh-n-a""]",-1,# p o_flt,p o_flt sh n
+stem_UR,segment,3,p o_flt sh,"[""пошн"", ""p-sh-n-a""]",0,p o_flt sh,p o_flt sh n
+stem_UR,segment,3,o_flt sh n,"[""пошн"", ""p-sh-n-a""]",1,o_flt sh n,p o_flt sh n
+stem_UR,feature,3,+retro +son +boundary,"[""пошн"", ""p-sh-n-a""]",2,sh n #,p o_flt sh n
+stem_UR,feature,3,+retro +nasal +boundary,"[""пошн"", ""p-sh-n-a""]",2,sh n #,p o_flt sh n
+stem_UR,segment,3,sh n #,"[""пошн"", ""p-sh-n-a""]",2,sh n #,p o_flt sh n
+stem_UR,segment,3,p sh o_flt,"[""пшон"", ""p-sh-n-a""]",0,p sh o_flt,p sh o_flt n
+stem_UR,segment,3,sh o_flt n,"[""пшон"", ""p-sh-n-a""]",1,sh o_flt n,p sh o_flt n

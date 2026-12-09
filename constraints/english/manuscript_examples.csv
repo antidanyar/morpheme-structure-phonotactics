@@ -1,0 +1,13 @@
+grammar,kind,n,sequence,item,start,candidate_window,candidate_form
+product_SR,segment,3,b 'eɪ v,bafe,0,b 'eɪ v,b 'eɪ v z
+product_SR,segment,3,'ʌ n l,brunlif,2,'ʌ n l,b ɹ 'ʌ n l ə v z
+product_SR,segment,3,n l ə,brunlif,3,n l ə,b ɹ 'ʌ n l ə v z
+product_SR,segment,3,ə v z,brunlif,5,ə v z,b ɹ 'ʌ n l ə v z
+stem_UR,segment,2,'eɪ f_F,bafe,1,'eɪ f_F,b 'eɪ f_F
+stem_UR,segment,3,b 'eɪ f_F,bafe,0,b 'eɪ f_F,b 'eɪ f_F
+stem_UR,segment,3,'eɪ f_F #,bafe,1,'eɪ f_F #,b 'eɪ f_F
+stem_UR,segment,2,ə f_F,brunlif,5,ə f_F,b ɹ 'ʌ n l ə f_F
+stem_UR,segment,3,'ʌ n l,brunlif,2,'ʌ n l,b ɹ 'ʌ n l ə f_F
+stem_UR,segment,3,n l ə,brunlif,3,n l ə,b ɹ 'ʌ n l ə f_F
+stem_UR,segment,3,l ə f_F,brunlif,4,l ə f_F,b ɹ 'ʌ n l ə f_F
+stem_UR,segment,3,ə f_F #,brunlif,5,ə f_F #,b ɹ 'ʌ n l ə f_F

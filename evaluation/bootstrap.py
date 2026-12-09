@@ -73,7 +73,6 @@ def evaluate(trials, scores, reps=2000):
             ranking[column] = scores[raw_column]
     point = correlations(scores.to_numpy(), means["mean"].to_numpy(), ranking.to_numpy())
 
-    # Store response sums and counts in participant-by-item matrices.
     speakers = sorted(trials.speaker.unique())
     speaker_ids = pd.Categorical(trials.speaker, categories=speakers).codes
     item_ids = pd.Categorical(trials.item, categories=means.index).codes
@@ -139,7 +138,7 @@ def auc_bootstrap(trials, predictions, comparisons, unit="item", cluster="family
     responses = trials.y.to_numpy()
     assert set(responses) <= {0, 1}
 
-    # Bin tied predictions once so bootstrap draws do not need to sort again.
+    # Fix score ties before resampling so every draw uses the same ordering.
     score_groups = []
     for column in predictions:
         rounded = rank_values(predictions[column].to_numpy())

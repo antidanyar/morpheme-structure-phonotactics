@@ -1,0 +1,221 @@
+grammar,kind,n,sequence,item,start,candidate_window,candidate_form
+product_SR,segment,3,b d v,"[""бабдев"", ""b-a-b-d-v-a""]",2,b d v,b a b d v a
+product_SR,segment,3,a b v,"[""бабов"", ""b-a-b-v-a""]",1,a b v,b a b v a
+product_SR,segment,3,b d a,"[""бабод"", ""b-a-b-d-a""]",2,b d a,b a b d a
+product_SR,segment,2,g zh,"[""багожб"", ""b-a-g-zh-b-a""]",2,g zh,b a g zh b a
+product_SR,segment,3,a g zh,"[""багожб"", ""b-a-g-zh-b-a""]",1,a g zh,b a g zh b a
+product_SR,feature,3,+dor -ant +lab,"[""багожб"", ""b-a-g-zh-b-a""]",2,g zh b,b a g zh b a
+product_SR,feature,3,+dor +retro +lab,"[""багожб"", ""b-a-g-zh-b-a""]",2,g zh b,b a g zh b a
+product_SR,segment,3,g zh b,"[""багожб"", ""b-a-g-zh-b-a""]",2,g zh b,b a g zh b a
+product_SR,feature,3,+dor -ant +nasal,"[""багожн"", ""b-a-g-zh-n-a""]",2,g zh n,b a g zh n a
+product_SR,feature,3,+dor +retro +nasal,"[""багожн"", ""b-a-g-zh-n-a""]",2,g zh n,b a g zh n a
+product_SR,segment,3,g zh n,"[""багожн"", ""b-a-g-zh-n-a""]",2,g zh n,b a g zh n a
+product_SR,segment,3,a d b,"[""бадоб"", ""b-a-d-b-a""]",1,a d b,b a d b a
+product_SR,segment,3,a zh b,"[""бажеб"", ""b-a-zh-b-a""]",1,a zh b,b a zh b a
+product_SR,feature,3,-son +dor +strid,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+delrel +dor +strid,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+strid +dor +strid,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -syll -approx,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -syll -son,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -syll +delrel,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -syll +strid,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro +cons -approx,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro +cons -son,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro +cons +delrel,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro +cons +strid,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -approx -approx,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -approx -son,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -approx +delrel,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -approx +strid,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -son -approx,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -son -son,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -son +delrel,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -son +strid,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -cont -approx,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -cont -son,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -cont +delrel,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -cont +strid,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -delrel -approx,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -delrel -son,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -delrel +delrel,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -delrel +strid,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -lateral -approx,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -lateral -son,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -lateral +delrel,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro -lateral +strid,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro +dor -approx,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro +dor -son,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro +dor +delrel,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,feature,3,+retro +dor +strid,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,segment,3,zh g z,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh g z,b a zh g z a
+product_SR,segment,2,l r,"[""бажелр"", ""b-a-zh-l-r-a""]",3,l r,b a zh l r a
+product_SR,segment,3,a zh l,"[""бажелр"", ""b-a-zh-l-r-a""]",1,a zh l,b a zh l r a
+product_SR,feature,3,+delrel +lateral -syll,"[""бажелр"", ""b-a-zh-l-r-a""]",2,zh l r,b a zh l r a
+product_SR,segment,3,zh l r,"[""бажелр"", ""b-a-zh-l-r-a""]",2,zh l r,b a zh l r a
+product_SR,segment,3,l r a,"[""бажелр"", ""b-a-zh-l-r-a""]",3,l r a,b a zh l r a
+product_SR,segment,3,a zh z,"[""бажзом"", ""b-a-zh-z-m-a""]",1,a zh z,b a zh z m a
+product_SR,segment,3,zh z m,"[""бажзом"", ""b-a-zh-z-m-a""]",2,zh z m,b a zh z m a
+product_SR,segment,3,zh g a,"[""бажог"", ""b-a-zh-g-a""]",2,zh g a,b a zh g a
+product_SR,segment,3,z g v,"[""базгов"", ""b-a-z-g-v-a""]",2,z g v,b a z g v a
+product_SR,segment,3,z g zh,"[""базогж"", ""b-a-z-g-zh-a""]",2,z g zh,b a z g zh a
+product_SR,segment,3,g zh a,"[""базогж"", ""b-a-z-g-zh-a""]",3,g zh a,b a z g zh a
+product_SR,segment,3,z m v,"[""базомв"", ""b-a-z-m-v-a""]",2,z m v,b a z m v a
+product_SR,segment,3,z m n,"[""базомн"", ""b-a-z-m-n-a""]",2,z m n,b a z m n a
+product_SR,segment,3,z n r,"[""базонр"", ""b-a-z-n-r-a""]",2,z n r,b a z n r a
+product_SR,segment,3,z r n,"[""базрен"", ""b-a-z-r-n-a""]",2,z r n,b a z r n a
+product_SR,segment,3,l d r,"[""балдер"", ""b-a-l-d-r-a""]",2,l d r,b a l d r a
+product_SR,segment,3,a l z,"[""балозр"", ""b-a-l-z-r-a""]",1,a l z,b a l z r a
+product_SR,segment,3,l z r,"[""балозр"", ""b-a-l-z-r-a""]",2,l z r,b a l z r a
+product_SR,segment,3,a l r,"[""балор"", ""b-a-l-r-a""]",1,a l r,b a l r a
+product_SR,segment,3,l p r,"[""балпор"", ""b-a-l-p-r-a""]",2,l p r,b a l p r a
+product_SR,segment,3,a l sh,"[""балшом"", ""b-a-l-sh-m-a""]",1,a l sh,b a l sh m a
+product_SR,segment,3,l sh m,"[""балшом"", ""b-a-l-sh-m-a""]",2,l sh m,b a l sh m a
+product_SR,segment,3,a m n,"[""бамен"", ""b-a-m-n-a""]",1,a m n,b a m n a
+product_SR,segment,2,m g,"[""бамогр"", ""b-a-m-g-r-a""]",2,m g,b a m g r a
+product_SR,segment,3,a m g,"[""бамогр"", ""b-a-m-g-r-a""]",1,a m g,b a m g r a
+product_SR,segment,3,m g r,"[""бамогр"", ""b-a-m-g-r-a""]",2,m g r,b a m g r a
+product_SR,segment,3,n g v,"[""бангев"", ""b-a-n-g-v-a""]",2,n g v,b a n g v a
+product_SR,segment,3,n p m,"[""банпом"", ""b-a-n-p-m-a""]",2,n p m,b a n p m a
+product_SR,segment,2,f v,"[""бапфев"", ""b-a-p-f-v-a""]",3,f v,b a p f v a
+product_SR,segment,3,a p f,"[""бапфев"", ""b-a-p-f-v-a""]",1,a p f,b a p f v a
+product_SR,segment,3,p f v,"[""бапфев"", ""b-a-p-f-v-a""]",2,p f v,b a p f v a
+product_SR,segment,3,f v a,"[""бапфев"", ""b-a-p-f-v-a""]",3,f v a,b a p f v a
+product_SR,segment,2,p x,"[""бапхов"", ""b-a-p-x-v-a""]",2,p x,b a p x v a
+product_SR,segment,3,a p x,"[""бапхов"", ""b-a-p-x-v-a""]",1,a p x,b a p x v a
+product_SR,segment,3,p x v,"[""бапхов"", ""b-a-p-x-v-a""]",2,p x v,b a p x v a
+product_SR,segment,3,r f m,"[""барофм"", ""b-a-r-f-m-a""]",2,r f m,b a r f m a
+product_SR,segment,2,f p,"[""бафпер"", ""b-a-f-p-r-a""]",2,f p,b a f p r a
+product_SR,segment,2,ch l,"[""бафчел"", ""b-a-f-ch-l-a""]",3,ch l,b a f ch l a
+product_SR,segment,2,ch p,"[""бахочп"", ""b-a-x-ch-p-a""]",3,ch p,b a x ch p a
+product_SR,segment,2,x sh,"[""бахшоч"", ""b-a-x-sh-ch-a""]",2,x sh,b a x sh ch a
+product_SR,segment,2,sh ch,"[""бахшоч"", ""b-a-x-sh-ch-a""]",3,sh ch,b a x sh ch a
+product_SR,segment,2,ts n,"[""бацонр"", ""b-a-ts-n-r-a""]",2,ts n,b a ts n r a
+product_SR,segment,2,ch f,"[""бачефш"", ""b-a-ch-f-sh-a""]",2,ch f,b a ch f sh a
+product_SR,segment,2,ch sh,"[""бачеш"", ""b-a-ch-sh-a""]",2,ch sh,b a ch sh a
+product_SR,segment,2,sh s,"[""башес"", ""b-a-sh-s-a""]",2,sh s,b a sh s a
+product_SR,segment,2,sh x,"[""битшох"", ""bj-i-t-sh-x-a""]",3,sh x,bj i t sh x a
+product_SR,segment,2,f x,"[""бифхоф"", ""bj-i-f-x-f-a""]",2,f x,bj i f x f a
+product_SR,segment,2,ch r,"[""бичерн"", ""bj-i-ch-r-n-a""]",2,ch r,bj i ch r n a
+product_SR,segment,2,p v,"[""бунпов"", ""b-u-n-p-v-a""]",3,p v,b u n p v a
+product_SR,segment,2,ts f,"[""буцефх"", ""b-u-ts-f-x-a""]",2,ts f,b u ts f x a
+product_SR,segment,2,zh v,"[""гжев"", ""g-zh-v-a""]",1,zh v,g zh v a
+stem_UR,segment,2,d e_flt,"[""бабдев"", ""b-a-b-d-v-a""]",3,d e_flt,b a b d e_flt v
+stem_UR,segment,3,b d e_flt,"[""бабдев"", ""b-a-b-d-v-a""]",2,b d e_flt,b a b d e_flt v
+stem_UR,segment,3,d e_flt v,"[""бабдев"", ""b-a-b-d-v-a""]",3,d e_flt v,b a b d e_flt v
+stem_UR,segment,3,b o_flt v,"[""бабов"", ""b-a-b-v-a""]",2,b o_flt v,b a b o_flt v
+stem_UR,segment,3,b o_flt d,"[""бабод"", ""b-a-b-d-a""]",2,b o_flt d,b a b o_flt d
+stem_UR,segment,2,g e_flt,"[""багеб"", ""b-a-g-b-a""]",2,g e_flt,b a g e_flt b
+stem_UR,segment,2,e_flt b,"[""багеб"", ""b-a-g-b-a""]",3,e_flt b,b a g e_flt b
+stem_UR,segment,3,a g e_flt,"[""багеб"", ""b-a-g-b-a""]",1,a g e_flt,b a g e_flt b
+stem_UR,segment,3,g e_flt b,"[""багеб"", ""b-a-g-b-a""]",2,g e_flt b,b a g e_flt b
+stem_UR,segment,3,e_flt b #,"[""багеб"", ""b-a-g-b-a""]",3,e_flt b #,b a g e_flt b
+stem_UR,segment,2,o_flt zh,"[""багожб"", ""b-a-g-zh-b-a""]",3,o_flt zh,b a g o_flt zh b
+stem_UR,segment,3,g o_flt zh,"[""багожб"", ""b-a-g-zh-b-a""]",2,g o_flt zh,b a g o_flt zh b
+stem_UR,segment,3,o_flt zh b,"[""багожб"", ""b-a-g-zh-b-a""]",3,o_flt zh b,b a g o_flt zh b
+stem_UR,feature,3,+retro +lab +boundary,"[""багожб"", ""b-a-g-zh-b-a""]",4,zh b #,b a g o_flt zh b
+stem_UR,segment,3,zh b #,"[""багожб"", ""b-a-g-zh-b-a""]",4,zh b #,b a g o_flt zh b
+stem_UR,segment,3,o_flt zh n,"[""багожн"", ""b-a-g-zh-n-a""]",3,o_flt zh n,b a g o_flt zh n
+stem_UR,feature,3,+retro +son +boundary,"[""багожн"", ""b-a-g-zh-n-a""]",4,zh n #,b a g o_flt zh n
+stem_UR,feature,3,+retro +nasal +boundary,"[""багожн"", ""b-a-g-zh-n-a""]",4,zh n #,b a g o_flt zh n
+stem_UR,segment,3,zh n #,"[""багожн"", ""b-a-g-zh-n-a""]",4,zh n #,b a g o_flt zh n
+stem_UR,segment,3,d o_flt b,"[""бадоб"", ""b-a-d-b-a""]",2,d o_flt b,b a d o_flt b
+stem_UR,segment,3,zh e_flt b,"[""бажеб"", ""b-a-zh-b-a""]",2,zh e_flt b,b a zh e_flt b
+stem_UR,segment,2,e_flt g,"[""бажегз"", ""b-a-zh-g-z-a""]",3,e_flt g,b a zh e_flt g z
+stem_UR,segment,3,zh e_flt g,"[""бажегз"", ""b-a-zh-g-z-a""]",2,zh e_flt g,b a zh e_flt g z
+stem_UR,segment,3,e_flt g z,"[""бажегз"", ""b-a-zh-g-z-a""]",3,e_flt g z,b a zh e_flt g z
+stem_UR,segment,3,g z #,"[""бажегз"", ""b-a-zh-g-z-a""]",4,g z #,b a zh e_flt g z
+stem_UR,segment,2,l r,"[""бажелр"", ""b-a-zh-l-r-a""]",4,l r,b a zh e_flt l r
+stem_UR,segment,3,zh e_flt l,"[""бажелр"", ""b-a-zh-l-r-a""]",2,zh e_flt l,b a zh e_flt l r
+stem_UR,segment,3,e_flt l r,"[""бажелр"", ""b-a-zh-l-r-a""]",3,e_flt l r,b a zh e_flt l r
+stem_UR,segment,3,l r #,"[""бажелр"", ""b-a-zh-l-r-a""]",4,l r #,b a zh e_flt l r
+stem_UR,segment,3,a zh z,"[""бажзом"", ""b-a-zh-z-m-a""]",1,a zh z,b a zh z o_flt m
+stem_UR,segment,3,zh z o_flt,"[""бажзом"", ""b-a-zh-z-m-a""]",2,zh z o_flt,b a zh z o_flt m
+stem_UR,segment,3,z o_flt m,"[""бажзом"", ""b-a-zh-z-m-a""]",3,z o_flt m,b a zh z o_flt m
+stem_UR,segment,2,o_flt g,"[""бажог"", ""b-a-zh-g-a""]",3,o_flt g,b a zh o_flt g
+stem_UR,segment,3,zh o_flt g,"[""бажог"", ""b-a-zh-g-a""]",2,zh o_flt g,b a zh o_flt g
+stem_UR,segment,3,o_flt g #,"[""бажог"", ""b-a-zh-g-a""]",3,o_flt g #,b a zh o_flt g
+stem_UR,segment,2,o_flt z,"[""бажоз"", ""b-a-zh-z-a""]",3,o_flt z,b a zh o_flt z
+stem_UR,segment,3,zh o_flt z,"[""бажоз"", ""b-a-zh-z-a""]",2,zh o_flt z,b a zh o_flt z
+stem_UR,segment,3,o_flt z #,"[""бажоз"", ""b-a-zh-z-a""]",3,o_flt z #,b a zh o_flt z
+stem_UR,segment,3,z g o_flt,"[""базгов"", ""b-a-z-g-v-a""]",2,z g o_flt,b a z g o_flt v
+stem_UR,segment,3,g o_flt v,"[""базгов"", ""b-a-z-g-v-a""]",3,g o_flt v,b a z g o_flt v
+stem_UR,segment,3,z o_flt g,"[""базогв"", ""b-a-z-g-v-a""]",2,z o_flt g,b a z o_flt g v
+stem_UR,segment,3,o_flt g v,"[""базогв"", ""b-a-z-g-v-a""]",3,o_flt g v,b a z o_flt g v
+stem_UR,segment,3,g v #,"[""базогв"", ""b-a-z-g-v-a""]",4,g v #,b a z o_flt g v
+stem_UR,segment,2,g zh,"[""базогж"", ""b-a-z-g-zh-a""]",4,g zh,b a z o_flt g zh
+stem_UR,segment,3,o_flt g zh,"[""базогж"", ""b-a-z-g-zh-a""]",3,o_flt g zh,b a z o_flt g zh
+stem_UR,feature,3,+dor -ant +boundary,"[""базогж"", ""b-a-z-g-zh-a""]",4,g zh #,b a z o_flt g zh
+stem_UR,feature,3,+dor +retro +boundary,"[""базогж"", ""b-a-z-g-zh-a""]",4,g zh #,b a z o_flt g zh
+stem_UR,segment,3,g zh #,"[""базогж"", ""b-a-z-g-zh-a""]",4,g zh #,b a z o_flt g zh
+stem_UR,segment,3,o_flt m v,"[""базомв"", ""b-a-z-m-v-a""]",3,o_flt m v,b a z o_flt m v
+stem_UR,segment,3,m v #,"[""базомв"", ""b-a-z-m-v-a""]",4,m v #,b a z o_flt m v
+stem_UR,segment,3,o_flt m n,"[""базомн"", ""b-a-z-m-n-a""]",3,o_flt m n,b a z o_flt m n
+stem_UR,segment,3,o_flt n r,"[""базонр"", ""b-a-z-n-r-a""]",3,o_flt n r,b a z o_flt n r
+stem_UR,segment,2,r e_flt,"[""базрен"", ""b-a-z-r-n-a""]",3,r e_flt,b a z r e_flt n
+stem_UR,segment,3,z r e_flt,"[""базрен"", ""b-a-z-r-n-a""]",2,z r e_flt,b a z r e_flt n
+stem_UR,segment,3,r e_flt n,"[""базрен"", ""b-a-z-r-n-a""]",3,r e_flt n,b a z r e_flt n
+stem_UR,segment,2,o_flt f,"[""балоф"", ""b-a-l-f-a""]",3,o_flt f,b a l o_flt f
+stem_UR,segment,2,m e_flt,"[""бамев"", ""b-a-m-v-a""]",2,m e_flt,b a m e_flt v
+stem_UR,segment,2,n e_flt,"[""банег"", ""b-a-n-g-a""]",2,n e_flt,b a n e_flt g
+stem_UR,segment,2,e_flt z,"[""банез"", ""b-a-n-z-a""]",3,e_flt z,b a n e_flt z
+stem_UR,segment,2,e_flt p,"[""банеп"", ""b-a-n-p-a""]",3,e_flt p,b a n e_flt p
+stem_UR,segment,2,f e_flt,"[""бапфев"", ""b-a-p-f-v-a""]",3,f e_flt,b a p f e_flt v
+stem_UR,segment,2,p x,"[""бапхов"", ""b-a-p-x-v-a""]",2,p x,b a p x o_flt v
+stem_UR,segment,2,o_flt sh,"[""барошр"", ""b-a-r-sh-r-a""]",3,o_flt sh,b a r o_flt sh r
+stem_UR,feature,3,+retro +approx +boundary,"[""барошр"", ""b-a-r-sh-r-a""]",4,sh r #,b a r o_flt sh r
+stem_UR,feature,3,+retro +cont +boundary,"[""барошр"", ""b-a-r-sh-r-a""]",4,sh r #,b a r o_flt sh r
+stem_UR,segment,2,x e_flt,"[""бархем"", ""b-a-r-x-m-a""]",3,x e_flt,b a r x e_flt m
+stem_UR,segment,2,e_flt m,"[""бархем"", ""b-a-r-x-m-a""]",4,e_flt m,b a r x e_flt m
+stem_UR,feature,3,+delrel -ant +boundary,"[""батофш"", ""b-a-t-f-sh-a""]",4,f sh #,b a t o_flt f sh
+stem_UR,feature,3,+delrel +retro +boundary,"[""батофш"", ""b-a-t-f-sh-a""]",4,f sh #,b a t o_flt f sh
+stem_UR,feature,3,-voice +retro +boundary,"[""батофш"", ""b-a-t-f-sh-a""]",4,f sh #,b a t o_flt f sh
+stem_UR,segment,2,f p,"[""бафпер"", ""b-a-f-p-r-a""]",2,f p,b a f p e_flt r
+stem_UR,segment,2,p e_flt,"[""бафпер"", ""b-a-f-p-r-a""]",3,p e_flt,b a f p e_flt r
+stem_UR,segment,2,o_flt ch,"[""бахочп"", ""b-a-x-ch-p-a""]",3,o_flt ch,b a x o_flt ch p
+stem_UR,segment,2,ch p,"[""бахочп"", ""b-a-x-ch-p-a""]",4,ch p,b a x o_flt ch p
+stem_UR,segment,2,x sh,"[""бахшоч"", ""b-a-x-sh-ch-a""]",2,x sh,b a x sh o_flt ch
+stem_UR,segment,2,e_flt sh,"[""бацешм"", ""b-a-ts-sh-m-a""]",3,e_flt sh,b a ts e_flt sh m
+stem_UR,segment,2,ts o_flt,"[""бацонр"", ""b-a-ts-n-r-a""]",2,ts o_flt,b a ts o_flt n r
+stem_UR,segment,2,e_flt f,"[""бачефш"", ""b-a-ch-f-sh-a""]",3,e_flt f,b a ch e_flt f sh
+stem_UR,segment,2,e_flt s,"[""башес"", ""b-a-sh-s-a""]",3,e_flt s,b a sh e_flt s
+stem_UR,segment,2,sh ch,"[""башчеф"", ""b-a-sh-ch-f-a""]",2,sh ch,b a sh ch e_flt f
+stem_UR,segment,2,b e_flt,"[""бев"", ""b-v-a""]",0,b e_flt,b e_flt v
+stem_UR,segment,2,e_flt d,"[""бед"", ""b-d-a""]",1,e_flt d,b e_flt d
+stem_UR,feature,3,+high +dor -ant,"[""бигжез"", ""bj-i-g-zh-z-a""]",1,i g zh,bj i g zh e_flt z
+stem_UR,feature,3,+high +dor +retro,"[""бигжез"", ""bj-i-g-zh-z-a""]",1,i g zh,bj i g zh e_flt z
+stem_UR,feature,3,-back +dor -ant,"[""бигжез"", ""bj-i-g-zh-z-a""]",1,i g zh,bj i g zh e_flt z
+stem_UR,feature,3,-back +dor +retro,"[""бигжез"", ""bj-i-g-zh-z-a""]",1,i g zh,bj i g zh e_flt z
+stem_UR,segment,2,l e_flt,"[""билеф"", ""bj-i-l-f-a""]",2,l e_flt,bj i l e_flt f
+stem_UR,feature,3,+high +lateral +retro,"[""билшел"", ""bj-i-l-sh-l-a""]",1,i l sh,bj i l sh e_flt l
+stem_UR,feature,3,+strid -ant +boundary,"[""бипошч"", ""bj-i-p-sh-ch-a""]",4,sh ch #,bj i p o_flt sh ch
+stem_UR,feature,3,-ant -ant +boundary,"[""бипошч"", ""bj-i-p-sh-ch-a""]",4,sh ch #,bj i p o_flt sh ch
+stem_UR,feature,3,+retro +delrel +boundary,"[""бипошч"", ""bj-i-p-sh-ch-a""]",4,sh ch #,bj i p o_flt sh ch
+stem_UR,feature,3,+retro +strid +boundary,"[""бипошч"", ""bj-i-p-sh-ch-a""]",4,sh ch #,bj i p o_flt sh ch
+stem_UR,feature,3,+retro -ant +boundary,"[""бипошч"", ""bj-i-p-sh-ch-a""]",4,sh ch #,bj i p o_flt sh ch
+stem_UR,segment,2,t e_flt,"[""битев"", ""bj-i-t-v-a""]",2,t e_flt,bj i t e_flt v
+stem_UR,segment,2,f x,"[""бифхоф"", ""bj-i-f-x-f-a""]",2,f x,bj i f x o_flt f
+stem_UR,segment,2,f v,"[""бичефв"", ""bj-i-ch-f-v-a""]",4,f v,bj i ch e_flt f v
+stem_UR,segment,2,o_flt p,"[""бичопх"", ""bj-i-ch-p-x-a""]",3,o_flt p,bj i ch o_flt p x
+stem_UR,segment,2,ch f,"[""бичфов"", ""bj-i-ch-f-v-a""]",2,ch f,bj i ch f o_flt v
+stem_UR,segment,2,ch sh,"[""бичшот"", ""bj-i-ch-sh-t-a""]",2,ch sh,bj i ch sh o_flt t
+stem_UR,feature,3,+high -ant +retro,"[""бичшот"", ""bj-i-ch-sh-t-a""]",1,i ch sh,bj i ch sh o_flt t
+stem_UR,feature,3,+high +retro +delrel,"[""бужзог"", ""b-u-zh-z-g-a""]",1,u zh z,b u zh z o_flt g
+stem_UR,feature,3,+high +retro +strid,"[""бужзог"", ""b-u-zh-z-g-a""]",1,u zh z,b u zh z o_flt g
+stem_UR,segment,2,z e_flt,"[""бузен"", ""b-u-z-n-a""]",2,z e_flt,b u z e_flt n
+stem_UR,feature,3,+high +retro -ant,"[""бушчоп"", ""b-u-sh-ch-p-a""]",1,u sh ch,b u sh ch o_flt p
+stem_UR,feature,3,+retro -ant +back,"[""бушчоп"", ""b-u-sh-ch-p-a""]",2,sh ch o_flt,b u sh ch o_flt p
+stem_UR,feature,3,+strid +retro +boundary,"[""гажезж"", ""g-a-zh-z-zh-a""]",4,z zh #,g a zh e_flt z zh
+stem_UR,feature,3,+retro +lateral +boundary,"[""гачешл"", ""g-a-ch-sh-l-a""]",4,sh l #,g a ch e_flt sh l
+stem_UR,feature,3,+retro -cons +boundary,"[""гожв"", ""g-zh-v-a""]",2,zh v #,g o_flt zh v
+stem_UR,feature,3,+low -ant +retro,"[""жачшех"", ""zh-a-ch-sh-x-a""]",1,a ch sh,zh a ch sh e_flt x
+stem_UR,feature,3,+boundary -ant +delrel,"[""жзег"", ""zh-z-g-a""]",-1,# zh z,zh z e_flt g
+stem_UR,feature,3,+boundary -ant +strid,"[""жзег"", ""zh-z-g-a""]",-1,# zh z,zh z e_flt g
+stem_UR,feature,3,+boundary +retro +delrel,"[""жзег"", ""zh-z-g-a""]",-1,# zh z,zh z e_flt g
+stem_UR,feature,3,+boundary +retro +strid,"[""жзег"", ""zh-z-g-a""]",-1,# zh z,zh z e_flt g
+stem_UR,feature,3,+retro +dor +boundary,"[""жугожг"", ""zh-u-g-zh-g-a""]",4,zh g #,zh u g o_flt zh g
+stem_UR,feature,3,+retro +high +boundary,"[""жугожг"", ""zh-u-g-zh-g-a""]",4,zh g #,zh u g o_flt zh g
+stem_UR,feature,3,+retro -low +boundary,"[""жугожг"", ""zh-u-g-zh-g-a""]",4,zh g #,zh u g o_flt zh g
+stem_UR,feature,3,-ant +retro +boundary,"[""кихочш"", ""kj-i-x-ch-sh-a""]",4,ch sh #,kj i x o_flt ch sh
+stem_UR,feature,3,+boundary +nasal +lab,"[""мбев"", ""m-b-v-a""]",-1,# m b,m b e_flt v
+stem_UR,feature,3,+boundary -ant -ant,"[""чшен"", ""ch-sh-n-a""]",-1,# ch sh,ch sh e_flt n
+stem_UR,feature,3,+boundary -ant +retro,"[""чшен"", ""ch-sh-n-a""]",-1,# ch sh,ch sh e_flt n

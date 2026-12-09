@@ -1,0 +1,9 @@
+setup,grammar,licensed,lexical_witness,witness_window,unlicensed,nonce_item,nonce_window
+english,stem_UR,'eɪ f #,s 'eɪ f,'eɪ f #,'eɪ f_F #,bafe,'eɪ f_F #
+english,stem_UR,'aɪ f_F #,l 'aɪ f,'aɪ f_F #,ə f_F #,brunlif,ə f_F #
+english,product_SR,ɪ v z,'æ d ə t ɪ v,ɪ v z,ə v z,brunlif,ə v z
+russian_priv_minus,stem_UR,sh n,брюшнотифозный,sh n,sh n #,"[""пошн"", ""p-sh-n-a""]",sh n #
+russian_priv_minus,stem_UR,+retro +nasal,автодорожник,zh nj,+retro +nasal +boundary,"[""пошн"", ""p-sh-n-a""]",sh n #
+russian_priv_minus,stem_UR,o_flt n #,козон,o_flt n #,o_flt sh n,"[""пошн"", ""p-sh-n-a""]",o_flt sh n
+turkish_back_round,stem_UR,"t V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] p_F",kutup,"t V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] p_F","n V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] p_F",kunup,"n V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] p_F"
+turkish_back_round,stem_UR,"n V[+back,+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] p_F",ʤenup,"n V[+back,+continuant,+high,+round,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] p_F","n V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] p_F",kunup,"n V[+continuant,+high,+sonorant,+syllabic,+voice,-boundary,-consonantal,-low,-nasal] p_F"

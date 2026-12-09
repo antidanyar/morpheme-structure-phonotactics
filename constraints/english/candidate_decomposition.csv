@@ -1,0 +1,265 @@
+grammar,item,candidate_form,missing_segment2,missing_segment3,missing_feature2,missing_feature3,possible_feature2,possible_feature3,segment_cost,feature_cost,sf_cost
+product_SR,bafe,b 'eɪ v z,0,1,0,0,354,2530,1,0,1
+product_SR,beeth,b 'i ð z,0,1,0,0,406,3126,1,0,1
+product_SR,bilth,b 'ɪ l ð z,1,2,0,0,480,3738,3,0,3
+product_SR,brelowth,b ɹ ə l 'oʊ ð z,0,0,0,0,806,8262,0,0,0
+product_SR,brife,b ɹ 'aɪ v z,0,0,0,0,466,4018,0,0,0
+product_SR,brunlif,b ɹ 'ʌ n l ə v z,0,3,0,0,835,7922,3,0,3
+product_SR,bunf,b 'ʌ n v z,0,2,0,0,442,3250,2,0,2
+product_SR,buwalf,b ə w 'æ l v z,0,3,0,0,858,8962,3,0,3
+product_SR,chiddif,ʧ 'ɪ d ə v z,0,2,0,0,708,6980,2,0,2
+product_SR,choath,ʧ 'oʊ ð z,0,1,0,0,440,3480,1,0,1
+product_SR,chyth,ʧ 'aɪ ð z,1,2,0,0,440,3480,3,0,3
+product_SR,cloof,k l 'ʊ v z,1,3,0,0,442,3754,4,0,4
+product_SR,craedef,k ɹ 'eɪ d ə v z,0,1,0,0,786,8178,1,0,1
+product_SR,dackelth,d ə k 'ɛ l ð z,1,3,0,0,770,7100,4,0,4
+product_SR,deef,d 'i v z,0,0,0,0,388,2820,0,0,0
+product_SR,dipyth,d ə p 'aɪ ð z,1,2,0,0,696,6488,3,0,3
+product_SR,doath,d 'oʊ ð z,0,1,0,0,440,3480,1,0,1
+product_SR,doof,d 'u v z,0,1,0,0,388,2820,1,0,1
+product_SR,dweeth,d w 'i ð z,0,2,0,0,618,6010,2,0,2
+product_SR,fiddith,f 'ɪ d ə ð z,1,2,0,0,726,7286,3,0,3
+product_SR,flodaf,f l 'oʊ d ə v z,0,1,0,0,762,7882,1,0,1
+product_SR,genurth,g ə n 'ɝ ð z,0,2,0,0,694,6742,2,0,2
+product_SR,gleef,g l 'i v z,0,0,0,0,442,3754,0,0,0
+product_SR,glersif,g l 'ɝ s ə v z,0,3,0,0,762,7882,3,0,3
+product_SR,glinof,g l ə n 'ɑ v z,0,0,0,0,730,7354,0,0,0
+product_SR,hareeth,h ə ɹ 'i ð z,0,2,0,0,726,7286,2,0,2
+product_SR,hibof,h ə b 'ɑ v z,0,1,0,0,610,5602,1,0,1
+product_SR,hilayth,h ə l 'eɪ ð z,0,0,0,0,694,6742,0,0,0
+product_SR,hissyth,h ə s 'aɪ ð z,1,3,0,0,726,7286,4,0,4
+product_SR,hockith,h 'ɑ k ə ð z,1,3,0,0,662,6198,4,0,4
+product_SR,hooth,h 'u ð z,0,1,0,0,406,3126,1,0,1
+product_SR,hylith,h 'aɪ l ə ð z,1,2,0,0,694,6742,3,0,3
+product_SR,jaff,ʤ 'æ v z,0,1,0,0,388,2820,1,0,1
+product_SR,jezoth,ʤ ə z 'ɑ ð z,0,1,0,0,760,7640,1,0,1
+product_SR,jonnif,ʤ 'ɑ n ə v z,0,1,0,0,676,6436,1,0,1
+product_SR,juckith,ʤ 'ʌ k ə ð z,1,3,0,0,696,6488,4,0,4
+product_SR,kairif,k 'aɪ ɹ ə v z,0,1,0,0,674,6626,1,0,1
+product_SR,kalnith,k 'æ l n ə ð z,1,3,0,0,775,7030,4,0,4
+product_SR,kanuth,k ə n 'u ð z,0,1,0,0,694,6742,1,0,1
+product_SR,kenath,k ə n 'ɑ ð z,0,1,0,0,694,6742,1,0,1
+product_SR,kerf,k 'ɝ v z,0,0,0,0,354,2530,0,0,0
+product_SR,kezinf,k ə z 'ɪ n v z,0,1,0,0,762,7378,1,0,1
+product_SR,krath,k ɹ 'æ ð z,0,1,0,0,518,4678,1,0,1
+product_SR,kuth,k 'ʌ ð z,0,2,0,0,406,3126,2,0,2
+product_SR,leeseth,l 'i s ə ð z,1,2,0,0,743,7463,3,0,3
+product_SR,lith,l 'ɪ ð z,0,2,0,0,423,3303,2,0,2
+product_SR,lurbith,l 'ɝ b ə ð z,1,2,0,0,679,6343,3,0,3
+product_SR,mafe,m 'eɪ v z,0,1,0,0,337,2385,1,0,1
+product_SR,melaif,m ə l 'eɪ v z,0,0,0,0,625,5953,0,0,0
+product_SR,modith,m 'oʊ d ə ð z,1,2,0,0,709,7109,3,0,3
+product_SR,naboath,n ə b 'oʊ ð z,0,2,0,0,679,6343,2,0,2
+product_SR,nackith,n 'æ k ə ð z,1,2,0,0,679,6343,3,0,3
+product_SR,nadulf,n ə d 'ʌ l v z,0,1,0,0,779,7555,1,0,1
+product_SR,nagith,n 'eɪ g ə ð z,1,3,0,0,679,6343,4,0,4
+product_SR,nelgif,n 'ɛ l g ə v z,0,5,0,0,715,6147,5,0,5
+product_SR,neshif,n ə ʃ 'ɪ v z,0,2,0,0,691,6803,2,0,2
+product_SR,niff,n 'ɪ v z,0,1,0,0,371,2675,1,0,1
+product_SR,nitoaf,n ə t 'oʊ v z,0,1,0,0,691,6803,1,0,1
+product_SR,nofe,n 'oʊ v z,0,1,0,0,371,2675,1,0,1
+product_SR,palth,p 'æ l ð z,1,2,0,0,480,3738,3,0,3
+product_SR,parth,p 'ɑ ɹ ð z,0,2,0,0,506,4126,2,0,2
+product_SR,payth,p 'eɪ ð z,0,1,0,0,406,3126,1,0,1
+product_SR,pelth,p 'ɛ l ð z,1,2,0,0,480,3738,3,0,3
+product_SR,pernaff,p ɚ n 'æ v z,0,1,0,0,642,6114,1,0,1
+product_SR,petelf,p ə t 'ɛ l v z,0,0,0,0,762,7378,0,0,0
+product_SR,piedif,p 'i d ə v z,0,1,0,0,674,6626,1,0,1
+product_SR,pruth,p ɹ 'ʊ ð z,1,3,0,0,518,4678,4,0,4
+product_SR,pydith,p 'aɪ d ə ð z,1,2,0,0,726,7286,3,0,3
+product_SR,quazuf,k w ə z 'ʌ v z,0,2,0,0,858,9066,2,0,2
+product_SR,querth,k w 'ɝ ð z,0,1,0,0,590,5566,1,0,1
+product_SR,reecrith,ɹ 'i k ɹ ə ð z,1,2,0,0,808,7320,3,0,3
+product_SR,resteth,ɹ ə s t 'ɛ ð z,0,1,0,0,860,8280,1,0,1
+product_SR,rideef,ɹ ə d 'i v z,0,1,0,0,708,6980,1,0,1
+product_SR,rilkuf,ɹ 'ɪ l k ə v z,0,1,0,0,732,6308,1,0,1
+product_SR,ristilth,ɹ ə s t 'ɪ l ð z,1,2,0,0,934,8860,3,0,3
+product_SR,rocith,ɹ 'oʊ s ə ð z,1,3,0,0,760,7640,4,0,4
+product_SR,rowf,ɹ 'oʊ v z,0,0,0,0,388,2820,0,0,0
+product_SR,ruveth,ɹ 'u v ə ð z,1,2,0,0,696,6488,3,0,3
+product_SR,rylif,ɹ 'aɪ l ə v z,0,1,0,0,676,6436,1,0,1
+product_SR,sailif,s 'eɪ l ə v z,0,1,0,0,676,6436,1,0,1
+product_SR,sakirth,s ə k 'ɝ ð z,0,2,0,0,696,6488,2,0,2
+product_SR,saustith,s 'ɑ s t ə ð z,1,3,0,0,860,8280,4,0,4
+product_SR,sebife,s ə b 'aɪ v z,0,1,0,0,644,5892,1,0,1
+product_SR,sekloaf,s ə k l 'oʊ v z,0,0,0,0,732,6276,0,0,0
+product_SR,senf,s 'ɛ n v z,0,1,0,0,476,3572,1,0,1
+product_SR,sengith,s 'ɛ ŋ g ɪ ð z,0,3,0,0,736,6072,3,0,3
+product_SR,sepulth,s ə p 'ʌ l ð z,1,3,0,0,770,7100,4,0,4
+product_SR,shaddef,ʃ 'æ d ə v z,0,1,0,0,708,6980,1,0,1
+product_SR,shanurf,ʃ ə n 'ɝ v z,0,0,0,0,676,6436,0,0,0
+product_SR,sheduth,ʃ ə d 'ʊ ð z,1,4,0,0,760,7640,5,0,5
+product_SR,shekath,ʃ ə k 'æ ð z,0,2,0,0,696,6488,2,0,2
+product_SR,shenneth,ʃ 'ɛ n ə ð z,1,3,0,0,728,7064,4,0,4
+product_SR,shestef,ʃ 'ɛ s t ə v z,0,2,0,0,808,7620,2,0,2
+product_SR,shilf,ʃ 'ɪ l v z,0,0,0,0,476,3572,0,0,0
+product_SR,shryth,ʃ ɹ 'aɪ ð z,1,2,0,0,540,5020,3,0,3
+product_SR,shuttif,ʃ 'ʌ t ə v z,0,1,0,0,708,6980,1,0,1
+product_SR,siltith,s 'ɪ l t ə ð z,1,2,0,0,834,7800,3,0,3
+product_SR,sisalth,s ə s 'æ l ð z,1,2,0,0,834,8220,3,0,3
+product_SR,sistuth,s ə s t 'ʌ ð z,0,2,0,0,860,8280,2,0,2
+product_SR,sketh,s k 'ɛ ð z,0,2,0,0,488,4360,2,0,2
+product_SR,smathe,s m 'eɪ ð z,0,2,0,0,462,4030,2,0,2
+product_SR,smof,s m 'ɑ v z,0,1,0,0,410,3466,1,0,1
+product_SR,spailith,s p 'eɪ l ə ð z,1,2,0,0,776,7976,3,0,3
+product_SR,sterf,s t 'ɝ v z,0,1,0,0,488,4360,1,0,1
+product_SR,sternif,s t 'ɝ n ə v z,0,1,0,0,776,7976,1,0,1
+product_SR,stiroof,s t ə ɹ 'ʊ v z,1,3,0,0,808,8520,4,0,4
+product_SR,stirth,s t 'ɝ ð z,0,2,0,0,540,5020,2,0,2
+product_SR,stookif,s t 'ʊ k ə v z,0,4,0,0,744,7432,4,0,4
+product_SR,suff,s 'ʌ v z,0,1,0,0,388,2820,1,0,1
+product_SR,sulth,s 'ʌ l ð z,1,2,0,0,514,4060,3,0,3
+product_SR,teraith,t ə ɹ 'eɪ ð z,0,1,0,0,760,7640,1,0,1
+product_SR,tinkafe,t ə n k 'eɪ v z,0,1,0,0,732,6308,1,0,1
+product_SR,tockif,t 'ɑ k ə v z,0,1,0,0,644,5892,1,0,1
+product_SR,traloof,t ɹ ə l 'u v z,0,1,0,0,776,7976,1,0,1
+product_SR,tulpith,t 'ʌ l p ə ð z,1,3,0,0,784,6904,4,0,4
+product_SR,tuspith,t ə s p 'ɪ ð z,0,2,0,0,808,7320,2,0,2
+product_SR,volif,v 'oʊ l ə v z,0,1,0,0,642,6114,1,0,1
+product_SR,wageff,w ə g 'ɛ v z,0,2,0,0,695,6327,2,0,2
+product_SR,wath,w 'ɑ ð z,0,0,0,0,491,4011,0,0,0
+product_SR,weebif,w 'i b ə v z,0,3,0,0,695,6327,3,0,3
+product_SR,wof,w 'ɑ v z,0,1,0,0,439,3255,1,0,1
+product_SR,wooketh,w 'ʊ k ə ð z,1,4,0,0,747,6923,5,0,5
+product_SR,wureef,w ə ɹ 'i v z,0,2,0,0,759,7511,2,0,2
+product_SR,wurgith,w 'ɝ g ə ð z,1,4,0,0,747,6923,5,0,5
+product_SR,yalmif,j 'æ l m ə v z,0,4,0,0,707,5892,4,0,4
+product_SR,yeff,j 'ɛ v z,0,1,0,0,388,2820,1,0,1
+product_SR,yesturf,j ə s t 'ɝ v z,0,2,0,0,808,7620,2,0,2
+product_SR,younif,j 'u n ə v z,0,1,0,0,676,6436,1,0,1
+product_SR,zalf,z 'æ l v z,0,1,0,0,476,3572,1,0,1
+product_SR,zife,z 'aɪ v z,0,1,0,0,388,2820,1,0,1
+product_SR,zikife,z ə k 'aɪ v z,0,2,0,0,644,5892,2,0,2
+product_SR,zuzzeeth,z ə z 'i ð z,0,3,0,0,760,7640,3,0,3
+stem_UR,bafe,b 'eɪ f_F,1,2,0,0,255,1151,3,0,3
+stem_UR,beeth,b 'i θ_F,0,1,0,0,289,1441,1,0,1
+stem_UR,bilth,b 'ɪ l θ_F,1,2,0,0,370,2674,3,0,3
+stem_UR,brelowth,b ɹ ə l 'oʊ θ_F,0,1,0,0,689,6561,1,0,1
+stem_UR,brife,b ɹ 'aɪ f_F,0,1,0,0,367,2607,1,0,1
+stem_UR,brunlif,b ɹ 'ʌ n l ə f_F,1,4,0,0,736,6527,5,0,5
+stem_UR,bunf,b 'ʌ n f_F,1,2,0,0,350,2366,3,0,3
+stem_UR,buwalf,b ə w 'æ l f_F,0,4,0,0,766,8078,4,0,4
+stem_UR,chiddif,ʧ 'ɪ d ə f_F,1,3,0,0,609,5569,4,0,4
+stem_UR,choath,ʧ 'oʊ θ_F,0,1,0,0,323,1763,1,0,1
+stem_UR,chyth,ʧ 'aɪ θ_F,1,2,0,0,323,1763,3,0,3
+stem_UR,cloof,k l 'ʊ f_F,1,3,0,0,343,2359,4,0,4
+stem_UR,craedef,k ɹ 'eɪ d ə f_F,1,2,0,0,687,6767,3,0,3
+stem_UR,dackelth,d ə k 'ɛ l θ_F,1,3,0,0,660,6036,4,0,4
+stem_UR,deef,d 'i f_F,0,1,0,0,289,1409,1,0,1
+stem_UR,dipyth,d ə p 'aɪ θ_F,1,2,0,0,579,4803,3,0,3
+stem_UR,doath,d 'oʊ θ_F,0,1,0,0,323,1763,1,0,1
+stem_UR,doof,d 'u f_F,0,1,0,0,289,1409,1,0,1
+stem_UR,dweeth,d w 'i θ_F,0,2,0,0,501,4245,2,0,2
+stem_UR,fiddith,f 'ɪ d ə θ_F,1,2,0,0,609,5569,3,0,3
+stem_UR,flodaf,f l 'oʊ d ə f_F,1,2,0,0,663,6471,3,0,3
+stem_UR,genurth,g ə n 'ɝ θ_F,1,2,0,0,577,5041,3,0,3
+stem_UR,gleef,g l 'i f_F,0,0,0,0,343,2359,0,0,0
+stem_UR,glersif,g l 'ɝ s ə f_F,1,4,0,0,663,6471,5,0,5
+stem_UR,glinof,g l ə n 'ɑ f_F,1,2,0,0,631,5959,3,0,3
+stem_UR,hareeth,h ə ɹ 'i θ_F,0,2,0,0,609,5569,2,0,2
+stem_UR,hibof,h ə b 'ɑ f_F,1,2,0,0,511,4223,3,0,3
+stem_UR,hilayth,h ə l 'eɪ θ_F,0,1,0,0,577,5041,1,0,1
+stem_UR,hissyth,h ə s 'aɪ θ_F,1,3,0,0,609,5569,4,0,4
+stem_UR,hockith,h 'ɑ k ə θ_F,1,3,0,0,545,4513,4,0,4
+stem_UR,hooth,h 'u θ_F,0,1,0,0,289,1441,1,0,1
+stem_UR,hylith,h 'aɪ l ə θ_F,1,2,0,0,577,5041,3,0,3
+stem_UR,jaff,ʤ 'æ f_F,0,1,0,0,289,1409,1,0,1
+stem_UR,jezoth,ʤ ə z 'ɑ θ_F,0,2,0,0,643,5923,2,0,2
+stem_UR,jonnif,ʤ 'ɑ n ə f_F,1,2,0,0,577,5041,3,0,3
+stem_UR,juckith,ʤ 'ʌ k ə θ_F,1,3,0,0,579,4803,4,0,4
+stem_UR,kairif,k 'aɪ ɹ ə f_F,1,2,0,0,575,5215,3,0,3
+stem_UR,kalnith,k 'æ l n ə θ_F,1,3,0,0,658,5329,4,0,4
+stem_UR,kanuth,k ə n 'u θ_F,0,1,0,0,577,5041,1,0,1
+stem_UR,kenath,k ə n 'ɑ θ_F,0,1,0,0,577,5041,1,0,1
+stem_UR,kerf,k 'ɝ f_F,1,2,0,0,255,1151,3,0,3
+stem_UR,kezinf,k ə z 'ɪ n f_F,1,3,0,0,670,6494,4,0,4
+stem_UR,krath,k ɹ 'æ θ_F,0,1,0,0,401,2961,1,0,1
+stem_UR,kuth,k 'ʌ θ_F,1,2,0,0,289,1441,3,0,3
+stem_UR,leeseth,l 'i s ə θ_F,1,2,0,0,626,5746,3,0,3
+stem_UR,lith,l 'ɪ θ_F,1,2,0,0,306,1602,3,0,3
+stem_UR,lurbith,l 'ɝ b ə θ_F,1,2,0,0,562,4658,3,0,3
+stem_UR,mafe,m 'eɪ f_F,1,2,0,0,238,1022,3,0,3
+stem_UR,melaif,m ə l 'eɪ f_F,1,2,0,0,526,4558,3,0,3
+stem_UR,modith,m 'oʊ d ə θ_F,1,2,0,0,592,5392,3,0,3
+stem_UR,naboath,n ə b 'oʊ θ_F,0,2,0,0,562,4658,2,0,2
+stem_UR,nackith,n 'æ k ə θ_F,1,2,0,0,562,4658,3,0,3
+stem_UR,nadulf,n ə d 'ʌ l f_F,0,1,0,0,687,6671,1,0,1
+stem_UR,nagith,n 'eɪ g ə θ_F,1,3,0,0,562,4658,4,0,4
+stem_UR,nelgif,n 'ɛ l g ə f_F,1,5,0,0,616,4768,6,0,6
+stem_UR,neshif,n ə ʃ 'ɪ f_F,1,4,0,0,592,5392,5,0,5
+stem_UR,niff,n 'ɪ f_F,1,2,0,0,272,1280,3,0,3
+stem_UR,nitoaf,n ə t 'oʊ f_F,0,2,0,0,592,5392,2,0,2
+stem_UR,nofe,n 'oʊ f_F,0,1,0,0,272,1280,1,0,1
+stem_UR,palth,p 'æ l θ_F,1,2,0,0,370,2674,3,0,3
+stem_UR,parth,p 'ɑ ɹ θ_F,1,2,0,0,395,2955,3,0,3
+stem_UR,payth,p 'eɪ θ_F,0,1,0,0,289,1441,1,0,1
+stem_UR,pelth,p 'ɛ l θ_F,1,2,0,0,370,2674,3,0,3
+stem_UR,pernaff,p ɚ n 'æ f_F,0,2,0,0,543,4719,2,0,2
+stem_UR,petelf,p ə t 'ɛ l f_F,0,0,0,0,670,6494,0,0,0
+stem_UR,piedif,p 'i d ə f_F,1,2,0,0,575,5215,3,0,3
+stem_UR,pruth,p ɹ 'ʊ θ_F,1,3,0,0,401,2961,4,0,4
+stem_UR,pydith,p 'aɪ d ə θ_F,1,2,0,0,609,5569,3,0,3
+stem_UR,quazuf,k w ə z 'ʌ f_F,1,3,0,0,759,7655,4,0,4
+stem_UR,querth,k w 'ɝ θ_F,1,2,0,0,473,3801,3,0,3
+stem_UR,reecrith,ɹ 'i k ɹ ə θ_F,1,2,0,0,691,5603,3,0,3
+stem_UR,resteth,ɹ ə s t 'ɛ θ_F,1,2,0,0,743,6563,3,0,3
+stem_UR,rideef,ɹ ə d 'i f_F,0,2,0,0,609,5569,2,0,2
+stem_UR,rilkuf,ɹ 'ɪ l k ə f_F,1,2,0,0,633,4929,3,0,3
+stem_UR,ristilth,ɹ ə s t 'ɪ l θ_F,1,2,0,0,824,7796,3,0,3
+stem_UR,rocith,ɹ 'oʊ s ə θ_F,1,3,0,0,643,5923,4,0,4
+stem_UR,rowf,ɹ 'oʊ f_F,0,1,0,0,289,1409,1,0,1
+stem_UR,ruveth,ɹ 'u v ə θ_F,1,2,0,0,579,4803,3,0,3
+stem_UR,rylif,ɹ 'aɪ l ə f_F,1,2,0,0,577,5041,3,0,3
+stem_UR,sailif,s 'eɪ l ə f_F,1,2,0,0,577,5041,3,0,3
+stem_UR,sakirth,s ə k 'ɝ θ_F,1,2,0,0,579,4803,3,0,3
+stem_UR,saustith,s 'ɑ s t ə θ_F,1,3,0,0,743,6563,4,0,4
+stem_UR,sebife,s ə b 'aɪ f_F,0,1,0,0,545,4513,1,0,1
+stem_UR,sekloaf,s ə k l 'oʊ f_F,0,0,0,0,633,4881,0,0,0
+stem_UR,senf,s 'ɛ n f_F,1,2,0,0,384,2688,3,0,3
+stem_UR,sengith,s 'ɛ ŋ g ɪ θ_F,1,3,0,0,619,4387,4,0,4
+stem_UR,sepulth,s ə p 'ʌ l θ_F,1,3,0,0,660,6036,4,0,4
+stem_UR,shaddef,ʃ 'æ d ə f_F,1,2,0,0,609,5569,3,0,3
+stem_UR,shanurf,ʃ ə n 'ɝ f_F,1,2,0,0,577,5041,3,0,3
+stem_UR,sheduth,ʃ ə d 'ʊ θ_F,1,4,0,0,643,5923,5,0,5
+stem_UR,shekath,ʃ ə k 'æ θ_F,0,2,0,0,579,4803,2,0,2
+stem_UR,shenneth,ʃ 'ɛ n ə θ_F,1,3,0,0,611,5363,4,0,4
+stem_UR,shestef,ʃ 'ɛ s t ə f_F,1,3,0,0,709,6209,4,0,4
+stem_UR,shilf,ʃ 'ɪ l f_F,0,1,0,0,384,2688,1,0,1
+stem_UR,shryth,ʃ ɹ 'aɪ θ_F,1,2,0,0,423,3303,3,0,3
+stem_UR,shuttif,ʃ 'ʌ t ə f_F,1,2,0,0,609,5569,3,0,3
+stem_UR,siltith,s 'ɪ l t ə θ_F,1,2,0,0,717,6083,3,0,3
+stem_UR,sisalth,s ə s 'æ l θ_F,1,2,0,0,724,7156,3,0,3
+stem_UR,sistuth,s ə s t 'ʌ θ_F,1,2,0,0,743,6563,3,0,3
+stem_UR,sketh,s k 'ɛ θ_F,1,2,0,0,371,2675,3,0,3
+stem_UR,smathe,s m 'eɪ θ_F,0,2,0,0,345,2361,2,0,2
+stem_UR,smof,s m 'ɑ f_F,1,2,0,0,311,2103,3,0,3
+stem_UR,spailith,s p 'eɪ l ə θ_F,1,2,0,0,659,6275,3,0,3
+stem_UR,sterf,s t 'ɝ f_F,1,2,0,0,389,2949,3,0,3
+stem_UR,sternif,s t 'ɝ n ə f_F,1,2,0,0,677,6581,3,0,3
+stem_UR,stiroof,s t ə ɹ 'ʊ f_F,1,3,0,0,709,7109,4,0,4
+stem_UR,stirth,s t 'ɝ θ_F,1,2,0,0,423,3303,3,0,3
+stem_UR,stookif,s t 'ʊ k ə f_F,1,5,0,0,645,6053,6,0,6
+stem_UR,suff,s 'ʌ f_F,1,2,0,0,289,1409,3,0,3
+stem_UR,sulth,s 'ʌ l θ_F,1,2,0,0,404,2996,3,0,3
+stem_UR,teraith,t ə ɹ 'eɪ θ_F,0,1,0,0,643,5923,1,0,1
+stem_UR,tinkafe,t ə n k 'eɪ f_F,1,3,0,0,633,4929,4,0,4
+stem_UR,tockif,t 'ɑ k ə f_F,1,2,0,0,545,4513,3,0,3
+stem_UR,traloof,t ɹ ə l 'u f_F,0,1,0,0,677,6581,1,0,1
+stem_UR,tulpith,t 'ʌ l p ə θ_F,1,3,0,0,667,5219,4,0,4
+stem_UR,tuspith,t ə s p 'ɪ θ_F,1,2,0,0,691,5635,3,0,3
+stem_UR,volif,v 'oʊ l ə f_F,1,2,0,0,543,4719,3,0,3
+stem_UR,wageff,w ə g 'ɛ f_F,1,3,0,0,596,4948,4,0,4
+stem_UR,wath,w 'ɑ θ_F,0,0,0,0,374,2246,0,0,0
+stem_UR,weebif,w 'i b ə f_F,1,3,0,0,596,4948,4,0,4
+stem_UR,wof,w 'ɑ f_F,1,2,0,0,340,1796,3,0,3
+stem_UR,wooketh,w 'ʊ k ə θ_F,1,4,0,0,630,5238,5,0,5
+stem_UR,wureef,w ə ɹ 'i f_F,0,3,0,0,660,6100,3,0,3
+stem_UR,wurgith,w 'ɝ g ə θ_F,1,4,0,0,630,5238,5,0,5
+stem_UR,yalmif,j 'æ l m ə f_F,1,4,0,0,608,4529,5,0,5
+stem_UR,yeff,j 'ɛ f_F,1,2,0,0,289,1409,3,0,3
+stem_UR,yesturf,j ə s t 'ɝ f_F,1,3,0,0,709,6209,4,0,4
+stem_UR,younif,j 'u n ə f_F,1,2,0,0,577,5041,3,0,3
+stem_UR,zalf,z 'æ l f_F,0,2,0,0,384,2688,2,0,2
+stem_UR,zife,z 'aɪ f_F,0,1,0,0,289,1409,1,0,1
+stem_UR,zikife,z ə k 'aɪ f_F,0,2,0,0,545,4513,2,0,2
+stem_UR,zuzzeeth,z ə z 'i θ_F,0,4,0,0,643,5923,4,0,4

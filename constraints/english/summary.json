@@ -1,0 +1,64 @@
+{
+  "name": "english",
+  "selection": "english",
+  "policy": "voice_under",
+  "harmony": "none",
+  "stress": "retained",
+  "paper": true,
+  "scored_items": 132,
+  "stored_scores_checked": true,
+  "grammars": {
+    "product_SR": {
+      "training_forms": 19628,
+      "candidate_forms": 132,
+      "licensed": {
+        "segment2": 1938,
+        "segment3": 11922,
+        "feature2": 1919,
+        "feature3": 76429
+      },
+      "missing_occurrences": {
+        "segment2": 37,
+        "segment3": 220,
+        "feature2": 0,
+        "feature3": 0
+      },
+      "feature_projections": {
+        "2": 84347,
+        "3": 779692
+      },
+      "sample_types": {
+        "segment2": 5,
+        "segment3": 40,
+        "feature2": 0,
+        "feature3": 0
+      }
+    },
+    "stem_UR": {
+      "training_forms": 9814,
+      "candidate_forms": 132,
+      "licensed": {
+        "segment2": 1933,
+        "segment3": 11250,
+        "feature2": 1919,
+        "feature3": 76216
+      },
+      "missing_occurrences": {
+        "segment2": 92,
+        "segment3": 282,
+        "feature2": 0,
+        "feature3": 0
+      },
+      "feature_projections": {
+        "2": 70209,
+        "3": 584686
+      },
+      "sample_types": {
+        "segment2": 19,
+        "segment3": 40,
+        "feature2": 0,
+        "feature3": 0
+      }
+    }
+  }
+}

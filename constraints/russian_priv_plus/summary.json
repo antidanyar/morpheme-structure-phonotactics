@@ -1,0 +1,64 @@
+{
+  "name": "russian_priv_plus",
+  "selection": "russian_priv_plus",
+  "policy": "priv_plus",
+  "harmony": "none",
+  "stress": "retained",
+  "paper": false,
+  "scored_items": 3211,
+  "stored_scores_checked": true,
+  "grammars": {
+    "product_SR": {
+      "training_forms": 41126,
+      "candidate_forms": 3211,
+      "licensed": {
+        "segment2": 1049,
+        "segment3": 9087,
+        "feature2": 1295,
+        "feature3": 45516
+      },
+      "missing_occurrences": {
+        "segment2": 1188,
+        "segment3": 5577,
+        "feature2": 0,
+        "feature3": 26829
+      },
+      "feature_projections": {
+        "2": 2343133,
+        "3": 23931719
+      },
+      "sample_types": {
+        "segment2": 20,
+        "segment3": 40,
+        "feature2": 0,
+        "feature3": 40
+      }
+    },
+    "stem_UR": {
+      "training_forms": 20562,
+      "candidate_forms": 3211,
+      "licensed": {
+        "segment2": 1114,
+        "segment3": 9238,
+        "feature2": 1356,
+        "feature3": 47236
+      },
+      "missing_occurrences": {
+        "segment2": 2848,
+        "segment3": 9050,
+        "feature2": 365,
+        "feature3": 188065
+      },
+      "feature_projections": {
+        "2": 2382079,
+        "3": 24431124
+      },
+      "sample_types": {
+        "segment2": 40,
+        "segment3": 40,
+        "feature2": 1,
+        "feature3": 40
+      }
+    }
+  }
+}

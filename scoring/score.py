@@ -3,54 +3,29 @@ import json
 import sys
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 
 from phonotactics import learn
 from representations import exception_features, transform_turkish_ur
 
 ROOT = Path(__file__).resolve().parents[1]
-MAIN_CASES = [
+CASES = [
     "english", "russian_priv_minus", "russian_priv_plus",
-    "turkish_back", "turkish_back_round",
+    "turkish_back", "turkish_back_round", "turkish_full",
 ]
 TURKISH_HARMONY = {
     "turkish_back": "disharmony_back",
     "turkish_back_round": "disharmony_aware",
     "turkish_full": "full",
-    "turkish_blanket_back": "back",
-    "turkish_no_vacillators": "disharmony_aware",
-    "turkish_random_half": "disharmony_aware",
 }
-LEXICAL_CONTROLS = ["turkish_no_vacillators", "turkish_random_half"]
-ALL_CASES = MAIN_CASES + ["turkish_full", "turkish_blanket_back"] + LEXICAL_CONTROLS
 
 
-def select_lexicon(lexicon, case, output_folder):
-    """Select English majority variants or the requested Turkish lexical control."""
+def select_lexicon(lexicon, case):
+    """Select English majority variants."""
     if case == "english":
         majority_rows = lexicon.groupby("key", sort=True).mass.idxmax()
         return lexicon.loc[majority_rows].copy()
-    if case not in LEXICAL_CONTROLS:
-        return lexicon
-
-    keys = sorted(lexicon.loc[lexicon.vacillator, "key"].unique())
-    if case == "turkish_no_vacillators":
-        selected = lexicon.loc[~lexicon.vacillator].copy()
-        assignments = ["excluded"] * len(keys)
-    else:
-        # One reproducible draw: 52 alternating and 51 nonalternating entries.
-        shuffled_keys = np.random.default_rng(20261103).permutation(keys)
-        alternating_keys = set(shuffled_keys[:52])
-        desired_alternation = lexicon.key.isin(alternating_keys)
-        keep = ~lexicon.vacillator | lexicon.alt.eq(desired_alternation)
-        selected = lexicon.loc[keep].copy()
-        assignments = ["alternating" if key in alternating_keys else "nonalternating" for key in keys]
-
-    pd.DataFrame({"key": keys, "assignment": assignments}).to_csv(
-        output_folder / "assignments.csv", index=False
-    )
-    return selected
+    return lexicon
 
 
 def mark_final_consonant(word):
@@ -113,7 +88,7 @@ def run(case, surface_models):
     inventory = json.loads((input_folder / "features.json").read_text())
     features = {token: tuple(values) for token, values in inventory.items()}
 
-    lexicon = select_lexicon(lexicon, case, output_folder)
+    lexicon = select_lexicon(lexicon, case)
     lexicon.to_csv(output_folder / "training_pairs.csv", index=False)
     for column in ["base", "deriv"]:
         lexicon[column] = lexicon[column].map(lambda word: tuple(word.split()))
@@ -121,9 +96,9 @@ def run(case, surface_models):
         items[column] = items[column].map(lambda word: tuple(word.split()))
     surface_features, ur_features = prepare_urs(lexicon, items, features, case)
 
-    # Reuse identical Turkish SR grammars, but not grammars with different lexicons.
+    # Reuse the shared Turkish SR grammar.
     surface_key = case
-    if language == "turkish" and case not in LEXICAL_CONTROLS:
+    if language == "turkish":
         surface_key = "turkish_shared"
     if surface_key not in surface_models:
         surface_words = list(lexicon.base) + list(lexicon.deriv)
@@ -156,8 +131,8 @@ def run(case, surface_models):
 
 if __name__ == "__main__":
     requested = sys.argv[1:]
-    cases = ALL_CASES if requested == ["all"] else requested or MAIN_CASES
+    cases = CASES if requested == ["all"] else requested or CASES
     surface_models = {}
     for case in cases:
-        assert case in ALL_CASES, "Unknown case: " + case
+        assert case in CASES, "Unknown case: " + case
         run(case, surface_models)
